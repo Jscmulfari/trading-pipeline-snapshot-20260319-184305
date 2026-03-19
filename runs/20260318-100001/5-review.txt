@@ -1,0 +1,5 @@
+**Error principal:** convicción alta para un long **no activo**.
+
+**Mejora principal:** hacer el reporte completamente binario y coherente.
+
+**Regla accionable:** si el long **no está activo**, el output final debe ser **sin setup actual / convicción 0 / BLOCK**.

@@ -1,0 +1,5 @@
+**Error principal:** intentar validar riesgo sin datos suficientes para **entry, stop y TP**.
+
+**Mejora principal:** definir esto como **bloqueo por falta de datos críticos**, no como evaluación de setup.
+
+**Regla accionable:** si faltan **entry, stop o TP verificables** por rate limit, el caso queda **BLOCK automático** hasta completar esos datos.

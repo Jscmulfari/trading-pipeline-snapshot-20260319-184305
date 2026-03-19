@@ -1,0 +1,5 @@
+**Error principal:** convicción alta con un trigger que **no existe en mercado actual**.
+
+**Mejora principal:** dejar de presentar este long como setup y tratarlo solo como condición futura.
+
+**Regla accionable:** si el trigger **no existe en mercado actual**, el trade se marca **sin setup actual**, **convicción 0** y **sin revisión operativa** hasta cambio real de contexto.

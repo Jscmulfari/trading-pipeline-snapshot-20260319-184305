@@ -1,0 +1,1 @@
+BLOCK. Sizing: 0 USD / 0%. Motivo: rate limit/API error; sin lectura válida del setup, se bloquea.

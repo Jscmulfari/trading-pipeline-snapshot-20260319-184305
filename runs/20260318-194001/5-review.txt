@@ -1,0 +1,5 @@
+**Error principal:** seguir planteando ejecución futura de un trade que **no existe ahora**.
+
+**Mejora principal:** hacer el flujo coherente: si no existe trade, no existe plan de ejecución.
+
+**Regla accionable:** si el trade **no existe ahora**, el review termina en **no-trade / BLOCK** y no incluye pasos de Execution.

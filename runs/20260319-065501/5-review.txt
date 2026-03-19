@@ -1,0 +1,5 @@
+**Error principal:** seguir manteniendo Execution cuando el plan queda **cada vez más fuera de contexto**.
+
+**Mejora principal:** cancelar formalmente el plan y dejar de reescribirlo.
+
+**Regla accionable:** si BTC **se aleja más** y el setup queda **más fuera de contexto**, el flujo termina en **BLOCK / no-trade** sin Execution.

@@ -1,0 +1,5 @@
+**Error principal:** mantener **convicción alta** cuando el **trigger no está activo**.
+
+**Mejora principal:** limpiar el plan y dejar solo el estado operativo real, sin narrativa extra de squeeze.
+
+**Regla accionable:** si el **trigger no está activo**, el trade se marca **sin setup actual**, **convicción 0** y **BLOCK total** hasta reclaim + defensa confirmada.

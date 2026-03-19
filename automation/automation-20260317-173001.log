@@ -1,0 +1,52 @@
+BTC 74,286 | funding -0.0032% | OI 91.6k BTC.
+Sesgo: neutral-bajista; 75.3k sigue sin reclaim real ahora.
+
+Setup long:
+- entry 75,350
+- stop 75,100
+- TP 76,050
+- R/R 2.8
+
+Flujo completo:
+- setup bueno en papel
+- no activo con precio actual
+- OI subiendo + funding negativo = potencial squeeze
+- pero sin recuperar 75.3k, no hay confirmación
+
+Conclusión: no hay setup ahora. Solo valida si reclaimea y sostiene 75.3k.
+**Setup:** no-trade
+
+- **Entry:** solo si recupera y sostiene **75,350**
+- **Invalidación:** **75,100**
+- **TP:** **76,050**
+- **Convicción:** alta
+
+**Escenario base:** **R/R 2.8** sirve, pero **no está activo**.
+**OI subiendo + funding negativo** deja opción de squeeze, pero sin reclaim real de **75.3k**, **no long**.
+BLOCK.
+Sizing: 0 USD / 0%.
+
+Motivo: R/R sirve, pero no está activo. Sin reclaim real y sostén sobre 75,350, no hay entrada válida. OI/funding no bastan. Se bloquea.
+No ejecuto.
+
+Ejecutaría así:
+- esperar reclaim real y sostén sobre 75,350
+- confirmar entry, stop, TP y size
+- validar coincidencia 1:1 con la aprobación
+- enviar solo con setup activo; si no, bloquear
+
+Después confirmaría:
+- ejecutada o bloqueada
+- entry/fill exacto
+- size exacto
+- stop y TP activos
+- fallo real si aplica
+
+Ahora: veto operativo. No está activo.
+**Error principal:** seguir reciclando un long hipotético mientras el mercado no lo valida.
+
+**Mejora principal:** retirar el setup del radar hasta que el trigger reaparezca, en vez de reargumentarlo cada vez.
+
+**Regla accionable:** tras varios snapshots seguidos sin activación, el setup pasa a **inactivo/archivado**; no se vuelve a evaluar hasta que el precio toque o recupere la zona trigger.
+RUN_DIR=/root/.openclaw/workspace/trading-pipeline/runs/20260317-173001
+FINAL=BLOCKED_BY_RISK

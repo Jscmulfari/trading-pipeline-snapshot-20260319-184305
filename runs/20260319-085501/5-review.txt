@@ -1,0 +1,5 @@
+**Error principal:** seguir incluyendo Execution cuando el setup sigue **muy lejos y muerto**.
+
+**Mejora principal:** cortar el review en la invalidez actual y dejar de cargar niveles viejos.
+
+**Regla accionable:** si BTC está **muy lejos** y no hay **reclaim real**, el flujo termina en **BLOCK / no-trade**; el setup viejo queda **cancelado**.

@@ -1,0 +1,68 @@
+{
+  "ts": "2026-03-19T18:31:02.188617+00:00",
+  "sourceEventTs": "2026-03-19T18:31:02.146653+00:00",
+  "eventType": "critical_error",
+  "payload": {
+    "report": true,
+    "type": "agent_heartbeat",
+    "summary": "OK 5/5 activos",
+    "active": 5,
+    "rateLimited": 0,
+    "down": 0,
+    "agents": [
+      {
+        "agentId": "trading-agent-1",
+        "role": "Market",
+        "status": "active",
+        "reason": "probe_ok",
+        "evidence": [
+          "OK",
+          "[tools] tools.profile (coding) allowlist contains unknown entries (apply_patch, image). These entries are shipped core tools but unavailable in the current runtime/provider/model/config."
+        ]
+      },
+      {
+        "agentId": "trading-agent-2",
+        "role": "Strategy",
+        "status": "active",
+        "reason": "probe_ok",
+        "evidence": [
+          "OK",
+          "[tools] tools.profile (coding) allowlist contains unknown entries (apply_patch, image). These entries are shipped core tools but unavailable in the current runtime/provider/model/config."
+        ]
+      },
+      {
+        "agentId": "trading-agent-3",
+        "role": "Risk",
+        "status": "active",
+        "reason": "probe_ok",
+        "evidence": [
+          "OK",
+          "[tools] tools.profile (coding) allowlist contains unknown entries (apply_patch, image). These entries are shipped core tools but unavailable in the current runtime/provider/model/config."
+        ]
+      },
+      {
+        "agentId": "trading-agent-4",
+        "role": "Execution",
+        "status": "active",
+        "reason": "probe_ok",
+        "evidence": [
+          "OK",
+          "[tools] tools.profile (coding) allowlist contains unknown entries (apply_patch, image). These entries are shipped core tools but unavailable in the current runtime/provider/model/config."
+        ]
+      },
+      {
+        "agentId": "trading-agent-5",
+        "role": "Review",
+        "status": "active",
+        "reason": "probe_ok",
+        "evidence": [
+          "OK",
+          "[tools] tools.profile (coding) allowlist contains unknown entries (apply_patch, image). These entries are shipped core tools but unavailable in the current runtime/provider/model/config."
+        ]
+      }
+    ]
+  },
+  "deliveryMode": "runtime-readable-outbox",
+  "pushToDiscordChatAvailable": false,
+  "reason": "message_tool_not_available_in_current_runtime"
+}

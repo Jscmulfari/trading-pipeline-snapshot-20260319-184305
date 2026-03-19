@@ -1,0 +1,5 @@
+**Error principal:** seguir manteniendo Execution cuando el long está **roto por contexto**.
+
+**Mejora principal:** cerrar el review al repetir ese diagnóstico y dejar el plan cancelado.
+
+**Regla accionable:** si el long está **roto por contexto**, el flujo termina en **BLOCK / no-trade** y el setup queda **cancelado**, sin Execution.

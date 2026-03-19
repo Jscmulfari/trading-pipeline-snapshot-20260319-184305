@@ -1,0 +1,47 @@
+BTC 72,262 | funding -0.0049% | OI 91.4k BTC.
+Sesgo: bajista/weak; 75.3k no está reclaimed ahora.
+
+Setup long:
+- entry 75,350
+- stop 75,100
+- TP 76,050
+- R/R 2.8
+
+Flujo completo:
+- en papel: bueno
+- en mercado actual: inválido
+- trigger operativo roto por contexto
+
+Conclusión: no hay setup ahora. Solo revalida si recupera y sostiene 75.3k.
+**Setup:** no-trade
+
+- **Entry:** solo si recupera y sostiene **75,350**
+- **Invalidación:** **75,100**
+- **TP:** **76,050**
+- **Convicción:** alta
+
+**Escenario base:** el setup está **invalidado por contexto**.
+BTC en **72,262**, sesgo **bajista/weak**, demasiado lejos del reclaim.
+Sin recuperación real de **75.3k**, **no trade**.
+BLOCK. Sizing: 0 USD / 0%. Motivo: invalidado por contexto; BTC 72,262, sesgo bajista y demasiado lejos de 75,350. Sin recuperación real de 75.3k, no hay trade.
+No ejecuto.
+
+Ejecutaría así:
+- esperar recuperación real de 75.3k
+- confirmar entry, stop, TP y size
+- validar coincidencia 1:1 con la aprobación
+- enviar solo si vuelve a haber trade válido; si no, bloquear
+
+Después confirmaría:
+- ejecutada o bloqueada
+- entry/fill exacto
+- size exacto
+- stop y TP activos
+- fallo real si aplica
+**Error principal:** seguir usando niveles de un setup ya **invalidado por contexto**.
+
+**Mejora principal:** borrar ese plan del flujo y no esperar su “reactivación” automática.
+
+**Regla accionable:** si un setup queda **invalidado por contexto**, sus niveles dejan de ser operativos; el próximo trade debe partir de **un plan nuevo desde cero**.
+RUN_DIR=/root/.openclaw/workspace/trading-pipeline/runs/20260318-134501
+FINAL=BLOCKED_BY_RISK

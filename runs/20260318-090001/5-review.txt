@@ -1,0 +1,5 @@
+**Error principal:** seguir llamándolo setup con **convicción alta** cuando tú mismo dices que **no existe trade**.
+
+**Mejora principal:** renombrarlo como escenario hipotético, no setup operativo.
+
+**Regla accionable:** si **no existe trade ejecutable**, el plan debe quedar como **hipótesis en pausa**, con **convicción 0** y **sin seguimiento operativo**.

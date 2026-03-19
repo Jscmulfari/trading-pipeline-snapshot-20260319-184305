@@ -1,0 +1,5 @@
+**Error principal:** seguir mencionando el R/R y una Execution para un setup que **ahora está inválido**.
+
+**Mejora principal:** separar totalmente **“sirve en papel”** de **“sirve ahora”** y cortar el flujo cuando no sirve ahora.
+
+**Regla accionable:** si el setup está **inválido en el contexto actual**, el review termina en **BLOCK / no-trade** y el plan viejo se **descarta** hasta un setup nuevo.

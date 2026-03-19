@@ -1,0 +1,5 @@
+**Error principal:** no hay análisis posible porque el flujo depende de datos que fallaron por **API rate limit**.
+
+**Mejora principal:** etiquetar esto como **fallo de datos**, no como revisión de setup.
+
+**Regla accionable:** con **error de API**, no se evalúa trade: queda **BLOCK**, tamaño **0** y se reintenta solo cuando el setup sea **verificable**.

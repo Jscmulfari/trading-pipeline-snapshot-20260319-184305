@@ -1,0 +1,5 @@
+**Error principal:** convicción alta en un setup completamente inactivo y lejano.
+
+**Mejora principal:** alinear convicción con activación real, no con la idea original.
+
+**Regla accionable:** si el precio está **muy lejos del trigger**, la convicción debe pasar a **baja/cero** y el setup sale del radar hasta nueva activación real.

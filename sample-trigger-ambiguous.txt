@@ -1,0 +1,5 @@
+BTC posible long si aguanta arriba, pero quizá conviene esperar confirmación.
+- entry: 75350
+- invalidación: 75100
+- take profit: 76050
+- contexto: duda, rango sucio

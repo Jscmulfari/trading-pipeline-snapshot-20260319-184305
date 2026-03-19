@@ -1,0 +1,5 @@
+**Error principal:** seguir tratándolo como setup cuando el trigger **ni existe** en este contexto.
+
+**Mejora principal:** cancelar el seguimiento y esperar una estructura nueva de verdad.
+
+**Regla accionable:** si el trigger **no existe en el contexto actual**, el trade se **descarta** y no vuelve al flujo hasta nuevo setup completo.

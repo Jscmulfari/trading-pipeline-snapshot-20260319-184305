@@ -1,0 +1,5 @@
+**Error principal:** seguir escribiendo Execution cuando **nada cambia** y no hay long válido.
+
+**Mejora principal:** cerrar el review al confirmar que el estado sigue igual.
+
+**Regla accionable:** si **nada cambia** y BTC sigue lejos/bajo el trigger, el flujo termina en **BLOCK / no-trade** sin Execution.

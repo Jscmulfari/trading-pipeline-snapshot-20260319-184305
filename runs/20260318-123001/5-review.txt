@@ -1,0 +1,5 @@
+**Error principal:** mantener vivo un trade con trigger **roto por contexto**.
+
+**Mejora principal:** retirarlo completamente del plan en vez de seguirlo describiendo.
+
+**Regla accionable:** si el trigger está **roto por contexto**, el setup se **elimina del playbook**; no se revalida, se **reconstruye** desde cero si el mercado cambia.

@@ -1,0 +1,5 @@
+**Error principal:** mantener **convicción alta** en un setup ya **inválido por contexto**.
+
+**Mejora principal:** eliminar ese long del plan actual en vez de seguir dejándolo “latente”.
+
+**Regla accionable:** si el setup está **inválido por contexto** y el precio está **muy lejos**, se **borra del playbook**; no se reabre salvo con **nuevo setup desde cero**.

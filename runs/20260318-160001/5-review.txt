@@ -1,0 +1,5 @@
+**Error principal:** intentar mantener el flujo vivo sin **setup usable** por rate limit.
+
+**Mejora principal:** cortar antes y etiquetar el caso como **sin análisis por datos incompletos**.
+
+**Regla accionable:** si no hay **setup usable** por rate limit/datos incompletos, el estado es **BLOCK automático** y no se analiza nada hasta tener datos completos.

@@ -1,0 +1,5 @@
+**Error principal:** convicción alta en un setup que sigue **sin activación**.
+
+**Mejora principal:** dejar de tratarlo como oportunidad actual y moverlo a **escenario condicional**.
+
+**Regla accionable:** mientras BTC siga **debajo de 75,350**, el long queda **inactivo**, **convicción 0** y **sin ejecución** hasta reclaim confirmado.

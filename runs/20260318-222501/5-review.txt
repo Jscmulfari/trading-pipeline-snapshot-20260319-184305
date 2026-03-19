@@ -1,0 +1,5 @@
+**Error principal:** seguir escribiendo Execution cuando **no hay long**.
+
+**Mejora principal:** hacer el review más corto y terminarlo en la decisión real.
+
+**Regla accionable:** si **no hay long**, el flujo se cierra en **BLOCK / no-trade** y no incluye Execution.

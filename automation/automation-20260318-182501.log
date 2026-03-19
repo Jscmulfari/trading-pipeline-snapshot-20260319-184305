@@ -1,0 +1,46 @@
+BTC 71,600 | funding +0.0066% | OI 86.5k BTC.
+Sesgo: neutral-bajista; 75.3k sigue lejos, reclaim no existe ahora.
+
+Setup long:
+- entry 75,350
+- stop 75,100
+- TP 76,050
+- R/R 2.8
+
+Flujo completo:
+- en papel: bueno
+- en mercado actual: inválido
+- trigger operativo roto por contexto
+
+Conclusión: no hay setup ahora. Solo revalida si recupera y sostiene 75.3k.
+**Setup:** no-trade
+
+- **Entry:** solo si recupera y sostiene **75,350**
+- **Invalidación:** **75,100**
+- **TP:** **76,050**
+- **Convicción:** alta
+
+**Escenario base:** nada cambia: **75.3k sigue lejos** y el reclaim **no existe**.
+El setup continúa **inválido por contexto**.
+BLOCK. Sizing: 0 USD / 0%. Motivo: 75,350 sigue lejos, el reclaim no existe y el setup continúa inválido por contexto.
+No ejecuto.
+
+Ejecutaría así:
+- esperar reclaim real de 75,350
+- confirmar entry, stop, TP y size
+- validar coincidencia 1:1 con la aprobación
+- enviar solo si el setup vuelve a ser válido; si no, bloquear
+
+Después confirmaría:
+- ejecutada o bloqueada
+- entry/fill exacto
+- size exacto
+- stop y TP activos
+- fallo real si aplica
+**Error principal:** seguir revisando un setup que continúa **inválido por contexto**.
+
+**Mejora principal:** cerrar el caso y dejar de esperar que “vuelva a ser válido”.
+
+**Regla accionable:** si **nada cambia** y el setup sigue **inválido**, se **saca del flujo** hasta que aparezca un **setup nuevo**.
+RUN_DIR=/root/.openclaw/workspace/trading-pipeline/runs/20260318-182501
+FINAL=BLOCKED_BY_RISK

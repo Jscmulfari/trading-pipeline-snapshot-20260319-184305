@@ -1,0 +1,5 @@
+**Error principal:** seguir añadiendo Execution cuando **nada cambia** y el long sigue inválido.
+
+**Mejora principal:** cerrar el review en cuanto confirmas el mismo diagnóstico.
+
+**Regla accionable:** si **nada cambia** y el long **sigue inválido por contexto**, el flujo termina en **BLOCK / no-trade** sin Execution.

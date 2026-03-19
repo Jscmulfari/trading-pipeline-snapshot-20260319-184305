@@ -1,0 +1,5 @@
+**Error principal:** seguir incluyendo **Execution** cuando no existe setup operativo.
+
+**Mejora principal:** cerrar el flujo en cuanto confirmas **sin reclaim real = no trade**.
+
+**Regla accionable:** si **75,350** sigue lejos y no hay **reclaim real**, el review termina en **BLOCK / no-trade** y no se redacta **Execution**.

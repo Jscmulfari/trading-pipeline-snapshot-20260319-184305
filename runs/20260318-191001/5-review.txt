@@ -1,0 +1,5 @@
+**Error principal:** mantener un plan de ejecución para un setup **roto por contexto**.
+
+**Mejora principal:** cortar el flujo en la conclusión/risk y no proyectar una ejecución hipotética.
+
+**Regla accionable:** si el setup está **roto por contexto**, no se escribe **Execution**; se cierra como **no-trade** y listo.

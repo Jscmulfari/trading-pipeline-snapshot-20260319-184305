@@ -1,0 +1,9 @@
+**Setup:** no-trade
+
+- **Entry:** solo si recupera y sostiene **75,350**
+- **Invalidación:** **75,100**
+- **TP:** **76,050**
+- **Convicción:** alta
+
+**Escenario base:** contexto **bajista/weak** y trigger **muy lejos**.
+Ese long ya no aplica aquí. **No trade** hasta nueva recuperación real de **75.3k**.

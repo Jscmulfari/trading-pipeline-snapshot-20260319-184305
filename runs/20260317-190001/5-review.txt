@@ -1,0 +1,5 @@
+**Error principal:** seguir llamando “setup” a algo que no está activo.
+
+**Mejora principal:** moverlo de plan operativo a **watchlist** hasta reclaim real.
+
+**Regla accionable:** si BTC está **bajo 75,350**, el long no existe; queda **watchlist + BLOCK** hasta **reclaim y sostén confirmado**.

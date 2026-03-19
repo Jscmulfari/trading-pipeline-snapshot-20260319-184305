@@ -1,0 +1,13 @@
+{
+  "ts": "2026-03-19T17:46:09.819776+00:00",
+  "riskTier": "balanced",
+  "inputQty": 0.001,
+  "scaledQty": 0.001,
+  "minRewardRiskRequired": 1.5,
+  "rewardRiskObserved": 1.69975186,
+  "decision": "approve",
+  "accepted": true,
+  "entry": 69557.5,
+  "takeProfit": 71270.0,
+  "stopLoss": 68550.0
+}

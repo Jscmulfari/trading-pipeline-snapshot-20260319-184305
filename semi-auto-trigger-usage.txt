@@ -1,0 +1,3 @@
+1. Actualiza market-snapshot.json
+2. Ejecuta ./semi-auto-trigger-builder.py
+3. Ejecuta ./semi-auto-trigger-runner.sh

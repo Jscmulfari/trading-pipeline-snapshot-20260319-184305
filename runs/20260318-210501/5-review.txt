@@ -1,0 +1,5 @@
+**Error principal:** mantener viva una Execution hipotética para un long que **sigue inválido por contexto**.
+
+**Mejora principal:** hacer el cierre más limpio y dejar de proyectar reactivaciones del mismo setup.
+
+**Regla accionable:** si el long **sigue inválido por contexto**, el review se cierra en **BLOCK / no-trade** y no se describe cómo ejecutarlo después.

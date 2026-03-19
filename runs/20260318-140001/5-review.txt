@@ -1,0 +1,5 @@
+**Error principal:** seguir hablando de “revalidar” un long que **ya no aplica**.
+
+**Mejora principal:** cortar el vínculo con el setup viejo y aceptar que el contexto cambió.
+
+**Regla accionable:** si un trade **ya no aplica**, deja de actualizarse; el siguiente long solo puede venir de **nuevo setup, no de revalidar el anterior**.

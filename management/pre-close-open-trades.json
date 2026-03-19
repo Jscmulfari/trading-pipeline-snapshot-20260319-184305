@@ -1,0 +1,17 @@
+[
+  {
+    "tradeId": "cc49ce07-de1e-4cf5-94a2-e94e7d8d7cbd",
+    "orderId": "cc49ce07-de1e-4cf5-94a2-e94e7d8d7cbd",
+    "symbol": "BTCUSDT",
+    "side": "Buy",
+    "entry": 71291.23,
+    "takeProfit": 71719,
+    "stopLoss": 71077.36,
+    "qty": 0.001,
+    "positionIdx": 1,
+    "status": "OPEN",
+    "source": "bybit-demo-order",
+    "openedAt": "2026-03-18T22:13:38.476Z",
+    "riskTier": "balanced"
+  }
+]

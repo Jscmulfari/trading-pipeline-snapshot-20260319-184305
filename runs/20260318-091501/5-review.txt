@@ -1,0 +1,5 @@
+**Error principal:** convicción alta en un setup que **sigue sin activarse**.
+
+**Mejora principal:** mostrar menos plan y más estado: no activo, punto.
+
+**Regla accionable:** si el setup **sigue sin activarse**, se reporta solo como **no activo / BLOCK / convicción 0** hasta recuperación y defensa reales.

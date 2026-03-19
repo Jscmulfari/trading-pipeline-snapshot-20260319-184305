@@ -1,0 +1,5 @@
+**Error principal:** seguir dejando una Execution hipotética cuando el diagnóstico ya es **no trade**.
+
+**Mejora principal:** hacer el reporte más limpio y terminarlo en Risk.
+
+**Regla accionable:** si el contexto es **bajista**, el nivel está **muy lejos** y el reclaim es **inexistente**, el flujo se cierra en **BLOCK / no-trade** sin Execution.

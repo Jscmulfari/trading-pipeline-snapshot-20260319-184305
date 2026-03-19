@@ -1,0 +1,5 @@
+**Error principal:** llamar “convicción alta” a un caso donde el trigger **no existe ahora**.
+
+**Mejora principal:** hacer que el lenguaje refleje el estado real: sin trigger, sin trade.
+
+**Regla accionable:** si el trigger **no existe ahora**, la plantilla debe marcar **sin setup actual**, **convicción 0** y **sin seguimiento operativo**.

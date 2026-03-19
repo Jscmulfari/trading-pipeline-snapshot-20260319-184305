@@ -1,0 +1,5 @@
+**Error principal:** seguir arrastrando una Execution para un trigger **lejísimos** del precio.
+
+**Mejora principal:** tratar este long como plan muerto, no como algo “en espera”.
+
+**Regla accionable:** si el trigger está **lejísimos** y no hay **reclaim real**, el setup se **descarta** y el review termina en **BLOCK / no-trade** sin Execution.

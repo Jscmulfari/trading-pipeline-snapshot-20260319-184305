@@ -1,0 +1,46 @@
+BTC 73,875 | funding -0.0072% | OI 93.6k BTC.
+Sesgo: neutral-bajista; 75.3k no está reclaimed ahora.
+
+Setup long:
+- entry 75,350
+- stop 75,100
+- TP 76,050
+- R/R 2.8
+
+Flujo completo:
+- bueno en papel
+- no activo ahora
+- trigger operativo no existe en contexto actual
+
+Conclusión: no hay setup ahora. Solo revalida si recupera y sostiene 75.3k.
+**Setup:** no-trade
+
+- **Entry:** solo si recupera y sostiene **75,350**
+- **Invalidación:** **75,100**
+- **TP:** **76,050**
+- **Convicción:** alta
+
+**Escenario base:** el precio volvió a alejarse y el trigger **sigue sin existir**.
+Mientras BTC esté bajo **75.3k**, **no long**.
+BLOCK. Sizing: 0 USD / 0%. Motivo: el precio se alejó y el trigger sigue sin existir; bajo 75,350 no hay reclaim ni ejecución válida.
+No ejecuto.
+
+Ejecutaría así:
+- esperar reclaim sobre 75,350
+- confirmar defensa/aceptación, entry, stop, TP y size
+- validar coincidencia 1:1 con la aprobación
+- enviar solo con trigger activo; si no, bloquear
+
+Después confirmaría:
+- ejecutada o bloqueada
+- entry/fill exacto
+- size exacto
+- stop y TP activos
+- fallo real si aplica
+**Error principal:** seguir monitoreando un long cuyo trigger **sigue sin existir** y además el precio se aleja.
+
+**Mejora principal:** cancelar el seguimiento, no solo bloquear la ejecución.
+
+**Regla accionable:** si el precio **se aleja** y el trigger **sigue sin existir**, el setup se **archiva/cancela** hasta nuevo contexto, no se sigue reciclando.
+RUN_DIR=/root/.openclaw/workspace/trading-pipeline/runs/20260318-104501
+FINAL=BLOCKED_BY_RISK

@@ -1,0 +1,5 @@
+**Error principal:** llamar setup a un plan que aún no existe en mercado.
+
+**Mejora principal:** separar estrictamente **idea** de **ejecución**.
+
+**Regla accionable:** si depende de “reclaim + defensa”, entonces es **idea**, no **setup**; hasta que ocurra, queda **BLOCK**.

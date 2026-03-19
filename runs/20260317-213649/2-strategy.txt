@@ -1,0 +1,9 @@
+**Setup:** long agresivo
+
+- **Entry:** market **74,747**
+- **Invalidación:** perder el low inmediato / fallo de sostén intradía
+- **TP:** hacia el siguiente nivel de aceptación arriba del rango
+- **Convicción:** media-baja
+
+**Escenario base:** funding negativo da leve apoyo al long, pero la entrada es **en medio de rango**, no en confirmación limpia.
+Se puede tomar como **táctico/agresivo**, pero no es el mejor spot.

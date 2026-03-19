@@ -1,0 +1,5 @@
+**Error principal:** aprobar un setup cuya condición clave sigue ambigua: “sostiene rápido / aceptación” no está definida.
+
+**Mejora principal:** convertir esa validación en criterio objetivo y mecánico antes del APPROVE.
+
+**Regla accionable:** no se aprueba ningún trade si la confirmación depende de palabras vagas; **“sostén/aceptación” debe traducirse a una condición exacta** o vuelve a **BLOCK**.

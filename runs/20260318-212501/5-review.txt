@@ -1,0 +1,5 @@
+**Error principal:** seguir incluyendo un plan de Execution cuando el contexto ya deja claro el **no-trade**.
+
+**Mejora principal:** hacer el flujo binario y cerrar tras Risk.
+
+**Regla accionable:** si el contexto es **bajista** y el trigger está **muy lejos**, el review termina en **BLOCK / no-trade**, sin Execution.

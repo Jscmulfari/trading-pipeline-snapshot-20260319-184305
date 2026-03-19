@@ -1,0 +1,5 @@
+**Error principal:** seguir reciclando un long cuyo trigger ya no existe operativamente.
+
+**Mejora principal:** darlo por cancelado y dejar de monitorearlo como opción vigente.
+
+**Regla accionable:** si el precio **se aleja más** y el trigger **no existe operativamente**, el setup se **cancela**; solo vuelve con **nuevo análisis completo**.

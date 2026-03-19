@@ -1,0 +1,5 @@
+**Error principal:** seguir tratando como relevante un setup repetidamente no activo.
+
+**Mejora principal:** cerrar el ciclo antes: dejar de reevaluar lo mismo hasta que cambie el precio.
+
+**Regla accionable:** si el setup permanece **no activo** en chequeos consecutivos, se **pausa su revisión** hasta que BTC vuelva a la zona de activación.

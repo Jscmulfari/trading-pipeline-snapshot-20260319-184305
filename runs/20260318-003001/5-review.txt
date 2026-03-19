@@ -1,0 +1,5 @@
+**Error principal:** llamar “convicción alta” a un setup ya invalidado por contexto.
+
+**Mejora principal:** cancelar formalmente el plan en vez de seguirlo arrastrando.
+
+**Regla accionable:** si el contexto **invalida el trigger operativo**, el setup se **cierra** y no se vuelve a citar hasta hacer **nuevo análisis completo**.

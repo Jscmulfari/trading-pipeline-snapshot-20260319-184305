@@ -1,0 +1,5 @@
+**Error principal:** convicción alta en una operación no activa.
+
+**Mejora principal:** degradar esto a observación, no a setup.
+
+**Regla accionable:** si el long **no está activo**, se reporta como **observación/watchlist**, no como setup; convicción operativa = **0**.

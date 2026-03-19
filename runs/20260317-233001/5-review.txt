@@ -1,0 +1,5 @@
+**Error principal:** mantener **convicción alta** pese a que el trade no tiene activación real.
+
+**Mejora principal:** alinear la convicción con el estado operativo actual, no con el R/R teórico.
+
+**Regla accionable:** si no hay **reclaim real + sostén sobre 75,350**, la convicción operativa pasa a **0** y el long queda **fuera del plan activo**.

@@ -1,0 +1,5 @@
+**Error principal:** no existe lectura válida del setup por **rate limit/API error**.
+
+**Mejora principal:** etiquetar el caso como **fallo de lectura/verificación**, no como análisis operativo.
+
+**Regla accionable:** si no hay **lectura válida del setup**, el estado es **BLOCK por verificación** hasta restaurar datos completos y confiables.

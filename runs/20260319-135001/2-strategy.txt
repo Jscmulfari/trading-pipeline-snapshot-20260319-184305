@@ -1,0 +1,9 @@
+**Setup:** no-trade
+
+- **Entry:** solo si recupera y sostiene **75,350**
+- **Invalidación:** **75,100**
+- **TP:** **76,050**
+- **Convicción:** alta
+
+**Escenario base:** hay rebote, pero **75.3k sigue muy lejos** y funding más positivo no ayuda.
+Sin reclaim real, **no trade**.

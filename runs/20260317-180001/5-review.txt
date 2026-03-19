@@ -1,0 +1,5 @@
+**Error principal:** sostener **convicción alta** en un setup que sigue **inactivo**.
+
+**Mejora principal:** eliminar la narrativa de squeeze mientras no exista trigger real.
+
+**Regla accionable:** después de varios chequeos sin reclaim, el setup queda **archivado**; no se reevalúa hasta que BTC **recupere y defienda 75,350**.

@@ -1,0 +1,29 @@
+BTC 71,356 | funding +0.0015% | OI 86.0k BTC.
+Sesgo: bajista; 75.3k sigue lejos, reclaim no existe ahora.
+
+Setup long:
+- entry 75,350
+- stop 75,100
+- TP 76,050
+- R/R 2.8
+
+Flujo completo:
+- en papel: bueno
+- en mercado actual: inválido
+- trigger operativo roto por contexto
+
+Conclusión: no hay setup ahora. Solo revalida si recupera y sostiene 75.3k.
+**Setup:** no-trade
+
+- **Entry:** solo si recupera y sostiene **75,350**
+- **Invalidación:** **75,100**
+- **TP:** **76,050**
+- **Convicción:** alta
+
+**Escenario base:** sigue siendo **mercado bajista** y el nivel clave está **muy lejos**.
+El long **sigue inválido por contexto**.
+BLOCK. Sizing: 0 USD / 0%. Motivo: mercado bajista, nivel clave muy lejos y long inválido por contexto.
+⚠️ API rate limit reached. Please try again later.
+⚠️ API rate limit reached. Please try again later.
+RUN_DIR=/root/.openclaw/workspace/trading-pipeline/runs/20260318-215501
+FINAL=BLOCKED_BY_RISK

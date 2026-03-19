@@ -1,0 +1,14 @@
+No ejecuto.
+
+Ejecutaría así:
+- esperar reclaim real de 75,350
+- confirmar entry, stop, TP y size
+- validar coincidencia 1:1 con la aprobación
+- enviar solo con setup activo; si no, bloquear
+
+Después confirmaría:
+- ejecutada o bloqueada
+- entry/fill exacto
+- size exacto
+- stop y TP activos
+- fallo real si aplica

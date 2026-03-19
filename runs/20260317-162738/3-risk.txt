@@ -1,0 +1,4 @@
+BLOCK.
+Sizing: 0 USD / 0%.
+
+Motivo: no está activo. BTC 74,268, por debajo de 75,350; sin reclaim real no hay long. Aunque el R/R sea 2.8 en papel, sin trigger validado se veta.

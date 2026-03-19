@@ -1,0 +1,5 @@
+**Error principal:** mantener **convicción alta** en un plan que no se activa.
+
+**Mejora principal:** dejar de presentarlo como trade y pasarlo a condición futura.
+
+**Regla accionable:** si falta **reclaim + defensa de 75,350**, el long no es setup; queda como **condición futura**, con **convicción 0** y **BLOCK**.

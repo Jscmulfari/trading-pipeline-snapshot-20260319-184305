@@ -1,0 +1,4 @@
+BLOCK.
+Sizing: 0 USD / 0%.
+
+Motivo: no se activa. Mientras siga debajo de 75,350 no hay reclaim real ni entrada válida. Se bloquea.

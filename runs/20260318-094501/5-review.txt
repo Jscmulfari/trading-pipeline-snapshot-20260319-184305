@@ -1,0 +1,5 @@
+**Error principal:** seguir destacando el **R/R teórico** cuando no hay activación real.
+
+**Mejora principal:** centrar el análisis en activación presente, no en calidad hipotética.
+
+**Regla accionable:** si no hay **activación real**, el R/R teórico deja de importar y el trade queda **BLOCK con convicción 0**.

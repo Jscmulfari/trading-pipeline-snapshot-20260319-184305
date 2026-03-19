@@ -1,0 +1,12 @@
+status=ACTIVE
+reason=trigger_active
+side=long
+entry=182.5824
+invalidation=182.0352
+take_profit=183.6768
+rr=2.0
+confirmation=true
+ambiguous=false
+risk_ok=true
+min_rr=1.8
+trigger_file=/root/.openclaw/workspace/trading-pipeline/runs/multi-symbol-validate/SOLUSDT-trigger.txt

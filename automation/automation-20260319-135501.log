@@ -1,0 +1,72 @@
+BTC 69,973 | funding +0.0015% | OI 88.5k BTC.
+Sesgo: bajista/neutral; rebote, pero 75.3k sigue muy lejos.
+
+Setup long:
+- entry 75,350
+- stop 75,100
+- TP 76,050
+- R/R 2.8
+
+Flujo completo:
+- en papel: bueno
+- en contexto actual: inválido
+- reclaim 75.3k no existe
+
+Conclusión: no hay setup ahora. Solo revalida si recupera y sostiene 75.3k.
+**Setup:** no-trade
+
+- **Entry:** solo si recupera y sostiene **75,350**
+- **Invalidación:** **75,100**
+- **TP:** **76,050**
+- **Convicción:** alta
+
+**Escenario base:** rebote hasta **69,973**, pero sigue siendo **muy lejos** del trigger.
+Sin reclaim real de **75.3k**, **no long**.
+⚠️ API rate limit reached. Please try again later.
+⚠️ API rate limit reached. Please try again later.
+⚠️ API rate limit reached. Please try again later.
+RUN_DIR=/root/.openclaw/workspace/trading-pipeline/runs/20260319-135501
+{
+  "ts": 1773928588315,
+  "trigger": {
+    "symbol": "BTCUSDT",
+    "supportedSymbols": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT",
+      "BNBUSDT",
+      "ZECUSDT"
+    ],
+    "side": "Buy",
+    "orderType": "Market",
+    "qty": "0.001",
+    "timeInForce": "IOC",
+    "positionIdx": 1,
+    "entry": 0,
+    "takeProfit": 71310,
+    "stopLoss": 71220,
+    "riskTier": "balanced"
+  },
+  "payload": {
+    "category": "linear",
+    "symbol": "BTCUSDT",
+    "side": "Buy",
+    "orderType": "Market",
+    "qty": "0.001",
+    "timeInForce": "IOC",
+    "reduceOnly": false,
+    "positionIdx": 1
+  },
+  "response": {
+    "retCode": 0,
+    "retMsg": "OK",
+    "result": {
+      "orderId": "0abefd5e-1e7f-488e-b9cb-2468cfeb5c93",
+      "orderLinkId": ""
+    },
+    "retExtInfo": {},
+    "time": 1773928588219
+  }
+}
+/root/.openclaw/workspace/trading-pipeline/events/events.jsonl
+FINAL=EXECUTION_PATH

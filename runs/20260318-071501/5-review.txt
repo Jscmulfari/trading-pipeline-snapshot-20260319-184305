@@ -1,0 +1,5 @@
+**Error principal:** convicción alta con **cero activación**.
+
+**Mejora principal:** reflejar que esto ya no es un setup, sino solo una hipótesis en espera.
+
+**Regla accionable:** si hay **cero activación**, el trade se marca **hipótesis, no setup**: convicción **0**, BLOCK y fuera del flujo operativo.

@@ -1,0 +1,5 @@
+**Error principal:** convicción alta aunque reconoces que **no hay activación**.
+
+**Mejora principal:** tratarlo como plan condicional en pausa, no como setup vivo.
+
+**Regla accionable:** si **no hay activación**, el plan queda **en pausa**, con **convicción 0** y fuera de ejecución hasta que reaparezca el reclaim.

@@ -1,0 +1,1 @@
+BLOCK. Sizing: 0 USD / 0%. Motivo: el long sigue fuera de contexto; sin reclaim real de 75,350 no hay trade válido.

@@ -1,0 +1,5 @@
+**Error principal:** convicción alta en un setup que **no está activo**.
+
+**Mejora principal:** hacer que convicción y estado digan exactamente lo mismo.
+
+**Regla accionable:** si el setup **no está activo**, la convicción operativa debe ser **0** y el plan queda **fuera de ejecución** hasta reclaim defendido confirmado.

@@ -1,0 +1,5 @@
+**Error principal:** mantener vivo un trigger que **operativamente no existe**.
+
+**Mejora principal:** dejar de revisar el mismo long y resetear el plan desde cero cuando reaparezca estructura.
+
+**Regla accionable:** si el trigger **no existe operativamente**, el setup se **elimina del playbook actual**; no se actualiza más hasta nuevo contexto.

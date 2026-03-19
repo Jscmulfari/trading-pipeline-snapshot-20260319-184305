@@ -1,0 +1,5 @@
+**Error principal:** seguir añadiendo Execution cuando el rebote **no cambia el cuadro**.
+
+**Mejora principal:** cerrar el review al confirmar que sigue sin activación.
+
+**Regla accionable:** si un rebote **no trae reclaim real**, el flujo termina en **BLOCK / no-trade** sin Execution.

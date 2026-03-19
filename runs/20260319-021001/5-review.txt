@@ -1,0 +1,5 @@
+**Error principal:** seguir agregando Execution cuando el rebote **no cambia el cuadro**.
+
+**Mejora principal:** cerrar el review al confirmar que sigue siendo no-long.
+
+**Regla accionable:** si un update **no cambia el cuadro**, el flujo termina en **BLOCK / no-trade** sin Execution.

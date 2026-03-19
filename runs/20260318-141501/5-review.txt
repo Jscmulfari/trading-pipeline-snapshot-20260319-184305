@@ -1,0 +1,5 @@
+**Error principal:** mantener **convicción alta** en un setup que ya está **roto por contexto**.
+
+**Mejora principal:** pasar de “esperar recuperación” a **descartar el plan actual**.
+
+**Regla accionable:** si el setup está **roto por contexto**, se **descarta**; no se sigue esperando el mismo nivel, se exige **nuevo análisis completo**.

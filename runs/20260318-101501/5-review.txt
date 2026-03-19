@@ -1,0 +1,5 @@
+**Error principal:** convicción alta pese a que el plan **no está activo en mercado actual**.
+
+**Mejora principal:** dejar de enfatizar que “en papel es bueno” cuando eso no cambia la decisión.
+
+**Regla accionable:** si el plan **no está activo en mercado actual**, se reporta solo **sin setup actual / convicción 0 / BLOCK**, sin destacar méritos teóricos.

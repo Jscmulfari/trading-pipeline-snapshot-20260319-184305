@@ -1,0 +1,5 @@
+**Error principal:** seguir escribiendo Execution para un trigger **roto por contexto**.
+
+**Mejora principal:** cancelar formalmente el setup y dejar de tratarlo como recuperable en el mismo flujo.
+
+**Regla accionable:** si el trigger está **roto por contexto**, el review termina en **BLOCK / no-trade** sin Execution y el plan queda **cancelado** hasta uno nuevo.

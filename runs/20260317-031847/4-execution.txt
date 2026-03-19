@@ -1,0 +1,16 @@
+No ejecuto.
+
+Ejecutaría así:
+- verificar ticker, lado, entry, stop, TP y size
+- recalcular R/R antes de enviar
+- validar que coincida 1:1 con la aprobación
+- enviar solo si el riesgo aprobado sirve
+
+Después confirmaría:
+- ejecutada o no
+- fill/entry exacto
+- size exacto
+- stop y TP activos
+- fallo real si aplica
+
+Ahora: veto operativo. R/R 0.85 no se ejecuta.

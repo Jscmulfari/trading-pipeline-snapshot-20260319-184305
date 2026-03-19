@@ -1,0 +1,4 @@
+BLOCK.
+Sizing: 0 USD / 0%.
+
+Motivo: contexto no valida. BTC 74,125, debajo de 75,350; sin reclaim confirmado no hay trigger. Buenos números en papel no bastan. Se bloquea.

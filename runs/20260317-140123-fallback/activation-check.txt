@@ -1,0 +1,11 @@
+status=BLOCKED
+reason=rr_below_threshold
+side=unknown
+entry=
+invalidation=
+take_profit=
+rr=0
+confirmation=false
+risk_ok=true
+min_rr=1.5
+trigger_file=./sample-trigger.txt

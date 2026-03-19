@@ -1,0 +1,29 @@
+BTC 69,458 | funding +0.0019% | OI 88.7k BTC.
+Sesgo: bajista/neutral; rebote menor, pero 75.3k sigue muy lejos.
+
+Setup long:
+- entry 75,350
+- stop 75,100
+- TP 76,050
+- R/R 2.8
+
+Flujo completo:
+- en papel: bueno
+- en contexto actual: inválido
+- reclaim 75.3k no existe
+
+Conclusión: no hay setup ahora. Solo revalida si recupera y sostiene 75.3k.
+**Setup:** no-trade
+
+- **Entry:** solo si recupera y sostiene **75,350**
+- **Invalidación:** **75,100**
+- **TP:** **76,050**
+- **Convicción:** alta
+
+**Escenario base:** rebote menor, pero funding más positivo y precio aún lejos no ayudan.
+Sin reclaim real de **75.3k**, **no trade**.
+BLOCK. Sizing: 0 USD / 0%. Motivo: rebote menor no cambia nada; funding más positivo y precio lejos empeoran el contexto. Sin reclaim real de 75,350, no trade.
+⚠️ API rate limit reached. Please try again later.
+⚠️ API rate limit reached. Please try again later.
+RUN_DIR=/root/.openclaw/workspace/trading-pipeline/runs/20260319-145501
+FINAL=BLOCKED_BY_RISK

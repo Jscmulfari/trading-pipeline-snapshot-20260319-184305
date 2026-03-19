@@ -1,0 +1,5 @@
+**Error principal:** mantener **convicción alta** con trigger no activo.
+
+**Mejora principal:** alinear sesgo y convicción con el estado real del setup, no con el potencial de squeeze.
+
+**Regla accionable:** si el precio está **debajo de 75,350**, el long queda **inactivo y bloqueado**; no se permite ejecución hasta **reclaim + defensa confirmada**.

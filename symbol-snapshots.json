@@ -1,0 +1,62 @@
+{
+  "BTCUSDT": {
+    "price": 76060,
+    "bias": "long",
+    "triggerType": "reclaim",
+    "confirmation": "reclaim confirmado con aceptación en 5m y higher low confirmado",
+    "volatility": "media-alta",
+    "regime": "trend",
+    "liquidationZone": "above 76200 liquidity pocket",
+    "volumeContext": "volume spike y expansión de volumen",
+    "oiFundingContext": "oi alto pero sano y funding neutral",
+    "sweepTrapContext": "sweep reclaim de mínimos intradía"
+  },
+  "ETHUSDT": {
+    "price": 4012.5,
+    "bias": "long",
+    "triggerType": "breakout",
+    "confirmation": "breakout confirmado con retest confirmado y acceptance above",
+    "volatility": "media",
+    "regime": "trend",
+    "liquidationZone": "above 4025 short liquidation cluster",
+    "volumeContext": "volumen creciente",
+    "oiFundingContext": "funding limpio y oi en expansión",
+    "sweepTrapContext": "trapped shorts after breakout"
+  },
+  "SOLUSDT": {
+    "price": 182.4,
+    "bias": "long",
+    "triggerType": "sweep",
+    "confirmation": "close above nivel clave con aceptación y sweep reclaim",
+    "volatility": "alta",
+    "regime": "trend",
+    "liquidationZone": "above 183.5 liquidity pool",
+    "volumeContext": "spike de volumen",
+    "oiFundingContext": "oi alto pero sano",
+    "sweepTrapContext": "barrida de liquidez y trapped sellers"
+  },
+  "BNBUSDT": {
+    "price": 611.2,
+    "bias": "long",
+    "triggerType": "continuation",
+    "confirmation": "retest confirmado con aceptación en 5m",
+    "volatility": "media",
+    "regime": "balanced",
+    "liquidationZone": "above 614 buy stop pocket",
+    "volumeContext": "volumen creciente",
+    "oiFundingContext": "funding neutral",
+    "sweepTrapContext": "minor sweep reclaim"
+  },
+  "ZECUSDT": {
+    "price": 31.85,
+    "bias": "long",
+    "triggerType": "mean_reversion",
+    "confirmation": "breakout confirmado con close above nivel clave",
+    "volatility": "alta",
+    "regime": "mean-reversion",
+    "liquidationZone": "above 32.1 liquidation pocket",
+    "volumeContext": "expansión de volumen",
+    "oiFundingContext": "oi en expansión",
+    "sweepTrapContext": "trap de sellers tras breakout"
+  }
+}

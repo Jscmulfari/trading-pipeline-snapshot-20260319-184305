@@ -1,0 +1,5 @@
+**Error principal:** seguir incluyendo Execution cuando el **punto clave no cambia** y sigue siendo no-long.
+
+**Mejora principal:** cortar el review en el factor decisivo, no en variables secundarias.
+
+**Regla accionable:** si el **punto clave no cambia** y no hay reclaim, el flujo termina en **BLOCK / no-trade** sin Execution.

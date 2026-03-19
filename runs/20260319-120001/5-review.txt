@@ -1,0 +1,5 @@
+**Error principal:** seguir escribiendo **Execution** para un long **inválido por contexto**.
+
+**Mejora principal:** terminar el flujo en la decisión real: **no trade**.
+
+**Regla accionable:** si el long está **inválido por contexto** y el trigger queda **muy lejos**, el review se cierra en **BLOCK / no-trade** sin Execution.

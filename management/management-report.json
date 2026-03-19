@@ -1,0 +1,12 @@
+{
+  "ts": "2026-03-17T17:05:51.322213+00:00",
+  "price": 76060.0,
+  "managed": [
+    {
+      "tradeId": "demo-open-1",
+      "symbol": "BTCUSDT",
+      "status": "OPEN",
+      "action": "CLOSE_TP"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "ts": "2026-03-18T23:14:58.452594+00:00",
+  "trade": {
+    "tradeId": "scenario-trade-1",
+    "symbol": "BTCUSDT",
+    "side": "Buy",
+    "entry": 71000.0,
+    "takeProfit": 71300.0,
+    "stopLoss": 70850.0,
+    "qty": 0.001,
+    "status": "OPEN"
+  },
+  "scenarios": [
+    {
+      "scenario": "hold",
+      "tradeId": "scenario-trade-1",
+      "symbol": "BTCUSDT",
+      "price": 71100.0,
+      "distanceToTakeProfitPct": 0.2813,
+      "distanceToStopLossPct": 0.3516,
+      "nearTakeProfit": false,
+      "nearStopLoss": false,
+      "action": "HOLD"
+    },
+    {
+      "scenario": "near_take_profit",
+      "tradeId": "scenario-trade-1",
+      "symbol": "BTCUSDT",
+      "price": 71285.0,
+      "distanceToTakeProfitPct": 0.021,
+      "distanceToStopLossPct": 0.6102,
+      "nearTakeProfit": true,
+      "nearStopLoss": false,
+      "action": "HOLD"
+    },
+    {
+      "scenario": "near_stop_loss",
+      "tradeId": "scenario-trade-1",
+      "symbol": "BTCUSDT",
+      "price": 70867.0,
+      "distanceToTakeProfitPct": 0.611,
+      "distanceToStopLossPct": 0.024,
+      "nearTakeProfit": false,
+      "nearStopLoss": true,
+      "action": "HOLD"
+    },
+    {
+      "scenario": "close_tp",
+      "tradeId": "scenario-trade-1",
+      "symbol": "BTCUSDT",
+      "price": 71310.0,
+      "distanceToTakeProfitPct": 0.014,
+      "distanceToStopLossPct": 0.6451,
+      "nearTakeProfit": true,
+      "nearStopLoss": false,
+      "action": "CLOSE_TP"
+    },
+    {
+      "scenario": "close_sl",
+      "tradeId": "scenario-trade-1",
+      "symbol": "BTCUSDT",
+      "price": 70840.0,
+      "distanceToTakeProfitPct": 0.6494,
+      "distanceToStopLossPct": 0.0141,
+      "nearTakeProfit": false,
+      "nearStopLoss": true,
+      "action": "CLOSE_SL"
+    }
+  ]
+}

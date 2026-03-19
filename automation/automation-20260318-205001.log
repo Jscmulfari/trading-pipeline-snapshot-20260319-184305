@@ -1,0 +1,46 @@
+BTC 71,257 | funding +0.0022% | OI 86.2k BTC.
+Sesgo: bajista; 75.3k sigue lejos, reclaim no existe ahora.
+
+Setup long:
+- entry 75,350
+- stop 75,100
+- TP 76,050
+- R/R 2.8
+
+Flujo completo:
+- en papel: bueno
+- en mercado actual: inválido
+- trigger operativo roto por contexto
+
+Conclusión: no hay setup ahora. Solo revalida si recupera y sostiene 75.3k.
+**Setup:** no-trade
+
+- **Entry:** solo si recupera y sostiene **75,350**
+- **Invalidación:** **75,100**
+- **TP:** **76,050**
+- **Convicción:** alta
+
+**Escenario base:** el precio puede rebotar, pero el long sigue **sin activación real**.
+Mientras **75.3k** no vuelva como reclaim defendido, **no trade**.
+BLOCK. Sizing: 0 USD / 0%. Motivo: sin activación real; mientras 75,350 no vuelva como reclaim defendido, no hay trade válido.
+No ejecuto.
+
+Ejecutaría así:
+- esperar reclaim defendido de 75,350
+- confirmar entry, stop, TP y size
+- validar coincidencia 1:1 con la aprobación
+- enviar solo con trade válido; si no, bloquear
+
+Después confirmaría:
+- ejecutada o bloqueada
+- entry/fill exacto
+- size exacto
+- stop y TP activos
+- fallo real si aplica
+**Error principal:** seguir manteniendo una sección de Execution sin **activación real**.
+
+**Mejora principal:** cortar el flujo en cuanto el trade queda en no-trade.
+
+**Regla accionable:** si no hay **activación real**, el review termina en **BLOCK**; no se define Execution condicional.
+RUN_DIR=/root/.openclaw/workspace/trading-pipeline/runs/20260318-205001
+FINAL=BLOCKED_BY_RISK

@@ -1,0 +1,5 @@
+**Error principal:** conservar un trigger viejo como si siguiera vigente.
+
+**Mejora principal:** invalidar por completo setups fuera de contexto, no solo bloquearlos temporalmente.
+
+**Regla accionable:** si el mercado se aleja mucho del nivel y cambia el contexto, el setup se **descarta**; cualquier reentrada exige **nuevo plan desde cero**.

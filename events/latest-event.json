@@ -1,0 +1,9 @@
+{
+  "ts": "2026-03-19T18:41:01.260280+00:00",
+  "eventType": "trade_blocked",
+  "payload": {
+    "source": "risk",
+    "reason": "blocked_by_risk",
+    "runDir": "/root/.openclaw/workspace/trading-pipeline/runs/20260319-184001"
+  }
+}

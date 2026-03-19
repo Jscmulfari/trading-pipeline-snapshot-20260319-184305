@@ -1,0 +1,14 @@
+No ejecuto real.
+
+Ejecutaría así:
+- verificar defensa/aceptación en 73,888
+- confirmar entry, stop 73,638, TP 74,438 y size ~0.40 BTC
+- validar riesgo 100 USD y coincidencia 1:1 con la aprobación
+- enviar solo si 73,888 sigue defendido; si no, bloquear
+
+Después confirmaría:
+- ejecutada o bloqueada
+- entry/fill exacto
+- size exacto
+- stop y TP activos
+- fallo real si aplica

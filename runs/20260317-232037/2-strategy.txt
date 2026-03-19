@@ -1,0 +1,14 @@
+**Setup:** long táctico
+
+- **Entry:** **74,317**
+- **Invalidación:** **74,067**
+- **TP:** **74,867**
+- **Convicción:** media-baja
+
+**Escenario base:**
+- **Riesgo:** 250
+- **Reward:** 550
+- **R/R:** **2.2**
+
+Sirve **solo si sostiene rápido la zona de 74,317**.
+Si no hay aceptación o pierde esa área, **mejor no long**.

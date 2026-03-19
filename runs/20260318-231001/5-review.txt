@@ -1,0 +1,5 @@
+**Error principal:** seguir añadiendo Execution cuando el **punto clave no cambia** y no hay trade.
+
+**Mejora principal:** dejar solo el dato que manda la decisión y cortar el resto.
+
+**Regla accionable:** si el **nivel clave sigue lejos** y no hay reclaim, el review termina en **BLOCK / no-trade** sin Execution.

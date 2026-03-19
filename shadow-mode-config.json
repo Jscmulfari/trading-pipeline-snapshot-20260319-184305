@@ -1,0 +1,15 @@
+{
+  "enabled": true,
+  "mode": "shadow",
+  "description": "Registra oportunidades y lifecycle sin ejecutar orden real cuando se use esta ruta.",
+  "recordFields": [
+    "symbol",
+    "side",
+    "entry",
+    "takeProfit",
+    "stopLoss",
+    "qty",
+    "triggerType",
+    "score"
+  ]
+}

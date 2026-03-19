@@ -1,0 +1,5 @@
+**Error principal:** convicción alta en un caso que tú mismo defines como **no-trade**.
+
+**Mejora principal:** hacer que todo el flujo refleje una sola verdad: no está activo, no vale operativamente.
+
+**Regla accionable:** si el estado es **no-trade**, entonces la convicción operativa debe ser **0** y cualquier ejecución queda **prohibida** hasta reclaim defendido confirmado.

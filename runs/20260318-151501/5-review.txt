@@ -1,0 +1,5 @@
+**Error principal:** basar la revisión en un flujo sin datos por **API rate limit**.
+
+**Mejora principal:** clasificarlo directamente como **bloqueo por integridad de datos**.
+
+**Regla accionable:** si el setup no es **verificable por fallo de API**, no se analiza ni se ejecuta: **BLOCK total** hasta datos válidos.

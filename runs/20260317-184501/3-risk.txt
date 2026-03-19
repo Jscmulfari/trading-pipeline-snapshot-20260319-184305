@@ -1,0 +1,4 @@
+BLOCK.
+Sizing: 0 USD / 0%.
+
+Motivo: no está activo. Sin reclaim real y sostén sobre 75,350 no hay trigger válido. Funding y OI suman, pero no confirman.

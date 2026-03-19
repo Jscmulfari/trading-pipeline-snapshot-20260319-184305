@@ -1,0 +1,14 @@
+{
+  "symbol": "BTCUSDT",
+  "supportedSymbols": [
+    "BTCUSDT",
+    "ETHUSDT",
+    "SOLUSDT",
+    "BNBUSDT",
+    "ZECUSDT"
+  ],
+  "price": 76060,
+  "bias": "long",
+  "confirmation": "reclaim confirmado sobre nivel clave con aceptación en 5m y retest confirmado",
+  "volatility": "media-alta"
+}

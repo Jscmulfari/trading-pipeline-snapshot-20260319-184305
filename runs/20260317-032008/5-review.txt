@@ -1,0 +1,5 @@
+**Error principal:** tratar un setup condicional como si ya estuviera casi activo; el R/R sirve, pero **sin confirmación no hay trade**.
+
+**Mejora principal:** definir el reclaim defendido con criterio mecánico de activación, no discrecional.
+
+**Regla accionable:** un setup solo pasa de **BLOCK** a ejecutable si el precio **recupera y sostiene 75.3k**, y recién ahí se valida entry **75,350**, stop **75,100** y TP **76,050**.

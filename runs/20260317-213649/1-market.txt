@@ -1,0 +1,9 @@
+BTC 74,747 | funding -0.0077% | OI 92.8k BTC.
+Sesgo: neutral con leve ventaja long por funding negativo.
+
+Orden:
+- Buy market 0.001 BTC
+- ejecución válida para entrada táctica
+- pero entras en medio de rango, no en confirmación
+
+Conclusión: long agresivo, no limpio. Mejor si hay aceptación arriba del nivel inmediato.

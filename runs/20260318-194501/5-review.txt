@@ -1,0 +1,5 @@
+**Error principal:** seguir redactando Execution para un long **invalidado por contexto**.
+
+**Mejora principal:** cerrar el flujo en el momento en que el setup queda descartado.
+
+**Regla accionable:** si el setup está **invalidado por contexto**, el review termina en **BLOCK / no-trade**; no se proyecta cómo ejecutarlo después.

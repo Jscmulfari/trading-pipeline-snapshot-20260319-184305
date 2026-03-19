@@ -1,0 +1,5 @@
+**Error principal:** seguir incluyendo **Execution** cuando un cambio menor no cambia la decisión.
+
+**Mejora principal:** cortar el review en el factor decisivo y no seguir rellenando el flujo.
+
+**Regla accionable:** si el cambio es **marginal** y **75,350** sigue muy lejos sin **reclaim real**, el flujo termina en **BLOCK / no-trade** sin Execution.

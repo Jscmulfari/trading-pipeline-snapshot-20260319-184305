@@ -1,0 +1,2 @@
+# heartbeat operativo cada 30 minutos
+*/30 * * * * cd /root/.openclaw/workspace/trading-pipeline && ./send-agent-heartbeat.sh >> ./reports/agent-heartbeat-cron.log 2>&1

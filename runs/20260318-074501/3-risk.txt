@@ -1,0 +1,1 @@
+BLOCK. Sizing: 0 USD / 0%. Motivo: el precio se aleja más y el trigger no existe operativamente; sin recuperación clara de 75,350 no hay long válido.

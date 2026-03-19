@@ -1,0 +1,13 @@
+**Setup:** long
+
+- **Entry:** **73,888**
+- **Invalidación:** **73,638**
+- **TP:** **74,438**
+- **Convicción:** media
+
+**Escenario base:** long táctico válido si **73,888** sigue defendido.
+- **Riesgo:** 250
+- **Reward:** 550
+- **R/R:** **2.2**
+
+Funding levemente negativo ayuda. Si no hay **aceptación** sobre entry, mejor **no ejecutar**.

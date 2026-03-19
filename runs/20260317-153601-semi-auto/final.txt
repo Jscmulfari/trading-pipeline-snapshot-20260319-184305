@@ -1,0 +1,86 @@
+BTC: snapshot Bybit demo | funding -0.0034% | OI 46,821.277.
+Sesgo: alcista táctico si mantiene zona de entry; funding levemente negativo ayuda al long.
+
+Setup long:
+- entry 73,888
+- stop 73,638
+- TP 74,438
+
+Flujo:
+- riesgo: 250
+- reward: 550
+- R/R: 2.2
+- estructura: válida para scalp/intradía si entry sigue defendida
+
+Conclusión: sí hay setup long.
+Condición: no perder 73,638.
+Si no hay aceptación sobre 73,888, mejor no ejecutar.
+**Setup:** long
+
+- **Entry:** **73,888**
+- **Invalidación:** **73,638**
+- **TP:** **74,438**
+- **Convicción:** media
+
+**Escenario base:** long táctico válido si **73,888** sigue defendido.
+- **Riesgo:** 250
+- **Reward:** 550
+- **R/R:** **2.2**
+
+Funding levemente negativo ayuda. Si no hay **aceptación** sobre entry, mejor **no ejecutar**.
+APPROVE.
+Sizing: riesgo 100 USD; tamaño aprox. 0.40 BTC.
+
+Motivo: R/R 2.2, válido. Invalidación clara en 73,638 y TP suficiente en 74,438. Aun así, solo ejecutar si 73,888 sigue defendido con aceptación; si no, bloquear.
+No ejecuto real.
+
+Ejecutaría así:
+- verificar defensa/aceptación en 73,888
+- confirmar entry, stop 73,638, TP 74,438 y size ~0.40 BTC
+- validar riesgo 100 USD y coincidencia 1:1 con la aprobación
+- enviar solo si 73,888 sigue defendido; si no, bloquear
+
+Después confirmaría:
+- ejecutada o bloqueada
+- entry/fill exacto
+- size exacto
+- stop y TP activos
+- fallo real si aplica
+**Error principal:** aprobar el trade con una condición crítica todavía ambigua: “aceptación/defensa” no está definida de forma operable.
+
+**Mejora principal:** convertir esa confirmación en un gatillo objetivo antes de dar APPROVE.
+
+**Regla accionable:** no se aprueba ningún long “si defiende entry” a menos que la defensa esté definida con criterio exacto; si la confirmación no es medible, vuelve a **BLOCK**.
+RUN_DIR=/root/.openclaw/workspace/trading-pipeline/runs/20260317-153601
+{
+  "ts": 1773761808880,
+  "trigger": {
+    "symbol": "BTCUSDT",
+    "side": "Buy",
+    "orderType": "Market",
+    "qty": "0.001",
+    "timeInForce": "IOC",
+    "positionIdx": 1
+  },
+  "payload": {
+    "category": "linear",
+    "symbol": "BTCUSDT",
+    "side": "Buy",
+    "orderType": "Market",
+    "qty": "0.001",
+    "timeInForce": "IOC",
+    "reduceOnly": false,
+    "positionIdx": 1
+  },
+  "response": {
+    "retCode": 0,
+    "retMsg": "OK",
+    "result": {
+      "orderId": "9b02873a-acfc-4359-8481-1402f620269a",
+      "orderLinkId": ""
+    },
+    "retExtInfo": {},
+    "time": 1773761808770
+  }
+}
+FINAL=EXECUTION_PATH

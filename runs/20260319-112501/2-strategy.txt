@@ -1,0 +1,9 @@
+**Setup:** no-trade
+
+- **Entry:** solo si recupera y sostiene **75,350**
+- **Invalidación:** **75,100**
+- **TP:** **76,050**
+- **Convicción:** alta
+
+**Escenario base:** aunque suba algo a **70,210**, el trigger sigue **muy lejos**.
+Sin reclaim real de **75.3k**, **no long**.

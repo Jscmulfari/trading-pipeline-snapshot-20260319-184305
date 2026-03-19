@@ -1,0 +1,5 @@
+**Error principal:** seguir proyectando ejecución de un long **fuera de contexto**.
+
+**Mejora principal:** dejar de escribir “cómo ejecutar” cuando el setup ya está descartado.
+
+**Regla accionable:** si el long está **fuera de contexto**, el flujo termina en **BLOCK / no ejecutar** y no incluye plan de Execution.

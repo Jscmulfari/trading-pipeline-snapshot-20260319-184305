@@ -1,0 +1,106 @@
+{
+  "blockedRuns": 1,
+  "executedRuns": 2,
+  "latestOrderId": "8b5463ac-5adb-46ad-a0b2-5782cf5e12fb",
+  "latestOrderTs": 1773756084953,
+  "runs": [
+    {
+      "runDir": "/root/.openclaw/workspace/trading-pipeline/runs/2026-03-17T03-14-21-294Z",
+      "activationStatus": "unknown",
+      "reason": null,
+      "executed": false,
+      "timestamp": "2026-03-17T03-14-21-294Z"
+    },
+    {
+      "runDir": "/root/.openclaw/workspace/trading-pipeline/runs/2026-03-17T14-01-10-326Z",
+      "activationStatus": "unknown",
+      "reason": null,
+      "executed": false,
+      "timestamp": "2026-03-17T14-01-10-326Z"
+    },
+    {
+      "runDir": "/root/.openclaw/workspace/trading-pipeline/runs/2026-03-17T14-01-24-729Z",
+      "activationStatus": "unknown",
+      "reason": null,
+      "executed": false,
+      "timestamp": "2026-03-17T14-01-24-729Z"
+    },
+    {
+      "runDir": "/root/.openclaw/workspace/trading-pipeline/runs/20260317-014506",
+      "activationStatus": "unknown",
+      "reason": null,
+      "executed": false,
+      "timestamp": "20260317-014506"
+    },
+    {
+      "runDir": "/root/.openclaw/workspace/trading-pipeline/runs/20260317-031721",
+      "activationStatus": "unknown",
+      "reason": null,
+      "executed": false,
+      "timestamp": "20260317-031721"
+    },
+    {
+      "runDir": "/root/.openclaw/workspace/trading-pipeline/runs/20260317-031847",
+      "activationStatus": "unknown",
+      "reason": null,
+      "executed": false,
+      "timestamp": "20260317-031847"
+    },
+    {
+      "runDir": "/root/.openclaw/workspace/trading-pipeline/runs/20260317-032008",
+      "activationStatus": "unknown",
+      "reason": null,
+      "executed": false,
+      "timestamp": "20260317-032008"
+    },
+    {
+      "runDir": "/root/.openclaw/workspace/trading-pipeline/runs/20260317-140039",
+      "activationStatus": "unknown",
+      "reason": null,
+      "executed": false,
+      "timestamp": "20260317-140039"
+    },
+    {
+      "runDir": "/root/.openclaw/workspace/trading-pipeline/runs/20260317-140058",
+      "activationStatus": "unknown",
+      "reason": null,
+      "executed": false,
+      "timestamp": "20260317-140058"
+    },
+    {
+      "runDir": "/root/.openclaw/workspace/trading-pipeline/runs/20260317-140110-fallback",
+      "activationStatus": "ACTIVE",
+      "reason": "trigger_active",
+      "executed": true,
+      "timestamp": "20260317-140110-fallback"
+    },
+    {
+      "runDir": "/root/.openclaw/workspace/trading-pipeline/runs/20260317-140123-fallback",
+      "activationStatus": "BLOCKED",
+      "reason": "rr_below_threshold",
+      "executed": false,
+      "timestamp": "20260317-140123-fallback"
+    },
+    {
+      "runDir": "/root/.openclaw/workspace/trading-pipeline/runs/20260317-140124-fallback",
+      "activationStatus": "ACTIVE",
+      "reason": "trigger_active",
+      "executed": true,
+      "timestamp": "20260317-140124-fallback"
+    },
+    {
+      "runDir": "/root/.openclaw/workspace/trading-pipeline/runs/20260317-142823-fallback",
+      "activationStatus": "unknown",
+      "reason": null,
+      "executed": false,
+      "timestamp": "20260317-142823-fallback"
+    },
+    {
+      "runDir": "/root/.openclaw/workspace/trading-pipeline/runs/activation-verify",
+      "activationStatus": "ACTIVE",
+      "reason": "trigger_active",
+      "executed": false,
+      "timestamp": "activation-verify"
+    }
+  ]
+}

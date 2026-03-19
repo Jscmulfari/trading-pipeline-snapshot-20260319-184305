@@ -1,0 +1,5 @@
+**Error principal:** intentar aprobar un flujo sin **setup completo** por error/rate limit de API.
+
+**Mejora principal:** separar explícitamente “no hay trade” de “no hay datos para evaluar trade”.
+
+**Regla accionable:** si no existe **setup completo y verificable**, el estado es **BLOCK por datos**, no aprobación pendiente.

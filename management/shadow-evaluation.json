@@ -1,0 +1,153 @@
+{
+  "ts": "2026-03-19T05:26:03.559978+00:00",
+  "evaluatedTrades": 3,
+  "goodBlockCount": 2,
+  "badBlockCount": 0,
+  "neutralCount": 1,
+  "qualityCounts": {
+    "complete": 2,
+    "partial": 0,
+    "sparse": 1
+  },
+  "segmentation": {
+    "byTriggerType": {
+      "breakout": {
+        "count": 3,
+        "good": 2,
+        "bad": 0,
+        "neutral": 1
+      }
+    },
+    "bySymbol": {
+      "ETHUSDT": {
+        "count": 3,
+        "good": 2,
+        "bad": 0,
+        "neutral": 1
+      }
+    },
+    "byDataQuality": {
+      "sparse": {
+        "count": 1,
+        "good": 0,
+        "bad": 0,
+        "neutral": 1
+      },
+      "complete": {
+        "count": 2,
+        "good": 2,
+        "bad": 0,
+        "neutral": 0
+      }
+    },
+    "byTemporalOutcome": {
+      "unknown": {
+        "count": 1,
+        "good": 0,
+        "bad": 0,
+        "neutral": 1
+      },
+      "good_block": {
+        "count": 2,
+        "good": 2,
+        "bad": 0,
+        "neutral": 0
+      }
+    }
+  },
+  "trades": [
+    {
+      "shadowId": 1,
+      "tradeId": null,
+      "symbol": "ETHUSDT",
+      "triggerType": "breakout",
+      "score": 101.0,
+      "tier": "preferred",
+      "riskTier": null,
+      "volatility": null,
+      "regime": null,
+      "entry": null,
+      "takeProfit": null,
+      "stopLoss": null,
+      "mfe": null,
+      "mae": null,
+      "rewardRisk": null,
+      "tpDistancePct": null,
+      "slDistancePct": null,
+      "expectedDirection": "unknown",
+      "requiredSignalsMatched": null,
+      "dataQuality": "sparse",
+      "dataQualityRatio": 0.5,
+      "temporal": {
+        "horizonBars": null,
+        "projectedOutcome": "unknown",
+        "projectedExit": null,
+        "projectedHit": null
+      },
+      "classification": "neutral",
+      "outcome": "insufficient_data"
+    },
+    {
+      "shadowId": 2,
+      "tradeId": null,
+      "symbol": "ETHUSDT",
+      "triggerType": "breakout",
+      "score": 101.0,
+      "tier": "preferred",
+      "riskTier": "balanced",
+      "volatility": "media",
+      "regime": "trend",
+      "entry": 4016.5125,
+      "takeProfit": 4040.5875,
+      "stopLoss": 4004.475,
+      "mfe": 24.075,
+      "mae": 12.0375,
+      "rewardRisk": 2.0,
+      "tpDistancePct": 0.5994,
+      "slDistancePct": 0.2997,
+      "expectedDirection": "long",
+      "requiredSignalsMatched": 3,
+      "dataQuality": "complete",
+      "dataQualityRatio": 1.0,
+      "temporal": {
+        "horizonBars": 12,
+        "projectedOutcome": "good_block",
+        "projectedExit": 4040.5875,
+        "projectedHit": "take_profit_first"
+      },
+      "classification": "good_block",
+      "outcome": "high_quality_shadow_setup"
+    },
+    {
+      "shadowId": 3,
+      "tradeId": null,
+      "symbol": "ETHUSDT",
+      "triggerType": "breakout",
+      "score": 101.0,
+      "tier": "preferred",
+      "riskTier": "balanced",
+      "volatility": "media",
+      "regime": "trend",
+      "entry": 4016.5125,
+      "takeProfit": 4040.5875,
+      "stopLoss": 4004.475,
+      "mfe": 24.075,
+      "mae": 12.0375,
+      "rewardRisk": 2.0,
+      "tpDistancePct": 0.5994,
+      "slDistancePct": 0.2997,
+      "expectedDirection": "long",
+      "requiredSignalsMatched": 3,
+      "dataQuality": "complete",
+      "dataQualityRatio": 1.0,
+      "temporal": {
+        "horizonBars": 12,
+        "projectedOutcome": "good_block",
+        "projectedExit": 4040.5875,
+        "projectedHit": "take_profit_first"
+      },
+      "classification": "good_block",
+      "outcome": "high_quality_shadow_setup"
+    }
+  ]
+}

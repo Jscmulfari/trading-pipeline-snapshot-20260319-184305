@@ -1,0 +1,5 @@
+**Error principal:** seguir escribiendo Execution para un long **inválido por contexto** y cada vez más lejano.
+
+**Mejora principal:** cancelar definitivamente el plan y dejar de condicionarlo al mismo nivel viejo.
+
+**Regla accionable:** si el trigger queda **cada vez más lejos** y el setup está **inválido por contexto**, se **descarta**; el review termina en **BLOCK / no-trade** sin Execution.

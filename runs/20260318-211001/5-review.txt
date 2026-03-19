@@ -1,0 +1,5 @@
+**Error principal:** seguir incluyendo Execution para un trade **fuera de contexto**.
+
+**Mejora principal:** terminar el flujo donde ya está la decisión real: no-trade.
+
+**Regla accionable:** si el setup está **fuera de contexto**, el review termina en **BLOCK** y no lleva sección de Execution.

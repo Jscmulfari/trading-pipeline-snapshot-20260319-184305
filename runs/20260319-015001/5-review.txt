@@ -1,0 +1,5 @@
+**Error principal:** seguir incluyendo Execution cuando el long **no se activa**.
+
+**Mejora principal:** cerrar el flujo al confirmar que el rebote no cambia nada.
+
+**Regla accionable:** si el long **no se activa**, el review termina en **BLOCK / no-trade** sin Execution.

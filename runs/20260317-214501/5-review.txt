@@ -1,0 +1,5 @@
+**Error principal:** mantener **convicción alta** en un setup que sigue sin activarse.
+
+**Mejora principal:** separar claramente **setup en papel** de **setup activo**.
+
+**Regla accionable:** si falta **reclaim + defensa de 75,350**, el trade se clasifica como **inactivo**, con **convicción 0** y **BLOCK total**.

@@ -1,0 +1,72 @@
+BTC 71,119 | funding +0.0054% | OI 86.4k BTC.
+Sesgo: bajista; 75.3k sigue lejos, reclaim no existe ahora.
+
+Setup long:
+- entry 75,350
+- stop 75,100
+- TP 76,050
+- R/R 2.8
+
+Flujo completo:
+- en papel: bueno
+- en mercado actual: inválido
+- trigger operativo roto por contexto
+
+Conclusión: no hay setup ahora. Solo revalida si recupera y sostiene 75.3k.
+**Setup:** no-trade
+
+- **Entry:** solo si recupera y sostiene **75,350**
+- **Invalidación:** **75,100**
+- **TP:** **76,050**
+- **Convicción:** alta
+
+**Escenario base:** mercado **bajista** y trigger **cada vez más lejos**.
+El setup quedó **invalidado por contexto**. **No long**.
+⚠️ API rate limit reached. Please try again later.
+⚠️ API rate limit reached. Please try again later.
+**Error principal:** intentar completar el flujo cuando el setup ya está **invalidado por contexto** y además **Risk/Execution** fallan.
+
+**Mejora principal:** cortar antes: descartar el plan y no depender de módulos técnicos para confirmar lo obvio.
+
+**Regla accionable:** si el setup está **invalidado por contexto**, el review termina ahí; cualquier fallo adicional de **Risk/Execution** solo se registra como técnico, no cambia la decisión.
+RUN_DIR=/root/.openclaw/workspace/trading-pipeline/runs/20260318-185501
+{
+  "ts": 1773860165383,
+  "trigger": {
+    "symbol": "BTCUSDT",
+    "supportedSymbols": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT",
+      "BNBUSDT",
+      "ZECUSDT"
+    ],
+    "side": "Buy",
+    "orderType": "Market",
+    "qty": "0.001",
+    "timeInForce": "IOC",
+    "positionIdx": 1
+  },
+  "payload": {
+    "category": "linear",
+    "symbol": "BTCUSDT",
+    "side": "Buy",
+    "orderType": "Market",
+    "qty": "0.001",
+    "timeInForce": "IOC",
+    "reduceOnly": false,
+    "positionIdx": 1
+  },
+  "response": {
+    "retCode": 0,
+    "retMsg": "OK",
+    "result": {
+      "orderId": "c9fc13d7-2114-4e23-acd9-ef124b94f61f",
+      "orderLinkId": ""
+    },
+    "retExtInfo": {},
+    "time": 1773860165274
+  }
+}
+/root/.openclaw/workspace/trading-pipeline/events/events.jsonl
+FINAL=EXECUTION_PATH

@@ -1,0 +1,5 @@
+**Error principal:** seguir manteniendo Execution cuando el contexto **no cambia** y no hay trade.
+
+**Mejora principal:** hacer el flujo más estricto: conclusión + risk y cerrar.
+
+**Regla accionable:** si el contexto **no cambia** y sigue sin reclaim, el review termina en **BLOCK / no-trade** sin Execution.

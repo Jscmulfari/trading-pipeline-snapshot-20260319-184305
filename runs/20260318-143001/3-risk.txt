@@ -1,0 +1,1 @@
+BLOCK. Sizing: 0 USD / 0%. Motivo: sin datos del setup; con información incompleta o error de API, se bloquea.

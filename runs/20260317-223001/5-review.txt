@@ -1,0 +1,5 @@
+**Error principal:** convicción alta en un setup sin activación.
+
+**Mejora principal:** tratarlo como escenario condicional, no como oportunidad actual.
+
+**Regla accionable:** si no hay **reclaim + defensa de 75,350**, el long queda **no activo**, con **convicción 0** y **sin seguimiento operativo**.

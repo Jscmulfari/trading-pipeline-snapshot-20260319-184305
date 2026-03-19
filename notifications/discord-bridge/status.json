@@ -1,0 +1,14 @@
+{
+  "updatedAt": "2026-03-18T18:02:24.740662+00:00",
+  "processed": 2,
+  "sent": 0,
+  "blocked": 0,
+  "webhookConfigured": true,
+  "discordUserIdConfigured": false,
+  "requiredEnv": [
+    "DISCORD_WEBHOOK_URL"
+  ],
+  "optionalEnv": [
+    "DISCORD_USER_ID"
+  ]
+}

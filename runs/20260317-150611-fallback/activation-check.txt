@@ -1,0 +1,11 @@
+status=ACTIVE
+reason=trigger_active
+side=long
+entry=75425.35
+invalidation=75199.3
+take_profit=75877.45
+rr=2.0
+confirmation=true
+risk_ok=true
+min_rr=1.5
+trigger_file=/root/.openclaw/workspace/trading-pipeline/generated-trigger.txt

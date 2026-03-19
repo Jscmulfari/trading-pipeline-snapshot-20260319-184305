@@ -1,0 +1,52 @@
+BTC 74,652 | funding -0.0079% | OI 92.8k BTC.
+Sesgo: neutral; squeeze alcista posible, pero 75.3k no está reclaimed ahora.
+
+Setup long:
+- entry 75,350
+- stop 75,100
+- TP 76,050
+- R/R 2.8
+
+Flujo completo:
+- bueno en papel
+- no activo ahora
+- falta reclaim + defensa sobre 75.3k
+- debajo de esa zona: no ejecutar
+
+Conclusión: no hay setup ahora. Solo valida si recupera y sostiene 75.3k.
+**Setup:** no-trade
+
+- **Entry:** solo sobre **75,350** recuperado y defendido
+- **Invalidación:** **75,100**
+- **TP:** **76,050**
+- **Convicción:** alta
+
+**Escenario base:** mientras siga bajo **75.3k**, el long **no está activo**.
+Squeeze posible, sí; **ejecución todavía no**.
+BLOCK.
+Sizing: 0 USD / 0%.
+
+Motivo: long no activo. Mientras siga bajo 75,350 no hay trigger ni ejecución válida. Squeeze posible no basta.
+No ejecuto.
+
+Ejecutaría así:
+- esperar trigger sobre 75,350
+- confirmar entry, stop, TP y size
+- validar coincidencia 1:1 con la aprobación
+- enviar solo con long activo; si no, bloquear
+
+Después confirmaría:
+- ejecutada o bloqueada
+- entry/fill exacto
+- size exacto
+- stop y TP activos
+- fallo real si aplica
+
+Ahora: long no activo. No se ejecuta.
+**Error principal:** convicción alta en una operación no activa.
+
+**Mejora principal:** degradar esto a observación, no a setup.
+
+**Regla accionable:** si el long **no está activo**, se reporta como **observación/watchlist**, no como setup; convicción operativa = **0**.
+RUN_DIR=/root/.openclaw/workspace/trading-pipeline/runs/20260317-203001
+FINAL=BLOCKED_BY_RISK

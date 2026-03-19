@@ -1,0 +1,5 @@
+**Error principal:** intentar extender el flujo hasta Execution cuando la decisión ya era **BLOCK claro**.
+
+**Mejora principal:** cerrar el caso en Risk y no depender de Execution si no hay trade.
+
+**Regla accionable:** si **Risk = BLOCK** por falta de setup, **Execution no se evalúa**; cualquier error ahí es irrelevante para la decisión.

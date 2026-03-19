@@ -1,0 +1,1 @@
+BLOCK. Sizing: 0 USD / 0%. Motivo: el precio se alejó y el trigger sigue sin existir; bajo 75,350 no hay reclaim ni ejecución válida.

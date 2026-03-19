@@ -1,0 +1,5 @@
+**Error principal:** seguir cargando un long **invalidado por contexto** como si solo faltara trigger.
+
+**Mejora principal:** borrar el setup viejo y dejar de heredarlo al siguiente análisis.
+
+**Regla accionable:** si un setup está **invalidado por contexto**, el siguiente review parte **sin niveles previos**; todo se redefine desde cero.

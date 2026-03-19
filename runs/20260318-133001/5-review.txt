@@ -1,0 +1,5 @@
+**Error principal:** mantener un setup long viejo aunque ya está **inválido por contexto**.
+
+**Mejora principal:** cancelar formalmente ese plan y dejar de condicionarte al nivel 75.3k como si siguiera vigente.
+
+**Regla accionable:** si el mercado cambia y el trigger queda **roto por contexto**, el setup se **elimina**; cualquier nuevo long exige **análisis nuevo, niveles nuevos y validación nueva**.

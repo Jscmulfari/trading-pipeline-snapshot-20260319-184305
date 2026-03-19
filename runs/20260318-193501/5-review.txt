@@ -1,0 +1,5 @@
+**Error principal:** seguir escribiendo un plan de reactivación para un long **invalidado por contexto**.
+
+**Mejora principal:** eliminar completamente ese setup del flujo actual.
+
+**Regla accionable:** si un long está **invalidado por contexto**, no se deja “pendiente”; se **descarta** y el próximo review arranca sin ese plan.

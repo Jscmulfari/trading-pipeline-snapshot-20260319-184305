@@ -1,0 +1,5 @@
+**Error principal:** dejar que la narrativa de squeeze compita con la falta de trigger.
+
+**Mejora principal:** quitar todo argumento secundario cuando el setup no está activo.
+
+**Regla accionable:** si **no hay reclaim confirmado**, se prohíbe usar OI/funding/squeeze como justificación; sin trigger, **BLOCK**.

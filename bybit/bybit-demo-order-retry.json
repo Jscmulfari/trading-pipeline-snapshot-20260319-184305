@@ -1,0 +1,23 @@
+{
+  "ts": 1773716393,
+  "payload": {
+    "category": "linear",
+    "symbol": "BTCUSDT",
+    "side": "Buy",
+    "orderType": "Market",
+    "qty": "0.001",
+    "timeInForce": "IOC",
+    "reduceOnly": false,
+    "positionIdx": 1
+  },
+  "response": {
+    "retCode": 0,
+    "retMsg": "OK",
+    "result": {
+      "orderId": "e15a7b06-f042-4efd-ae56-06de78e49739",
+      "orderLinkId": ""
+    },
+    "retExtInfo": {},
+    "time": 1773716393352
+  }
+}

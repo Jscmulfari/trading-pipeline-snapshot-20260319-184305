@@ -1,0 +1,5 @@
+**Error principal:** seguir manteniendo Execution cuando no hay **nada nuevo** y el long sigue fuera de contexto.
+
+**Mejora principal:** cerrar el review al primer “nada nuevo”.
+
+**Regla accionable:** si no hay **nada nuevo** y sigue sin **reclaim real**, el flujo termina en **BLOCK / no-trade** sin Execution.

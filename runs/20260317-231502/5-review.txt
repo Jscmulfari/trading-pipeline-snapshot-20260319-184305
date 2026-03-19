@@ -1,0 +1,5 @@
+**Error principal:** convicción alta en un setup que sigue **no activo**.
+
+**Mejora principal:** dejar de tratarlo como trade vigente y moverlo a **watchlist**.
+
+**Regla accionable:** mientras BTC esté **bajo 75,350**, el long queda **BLOCK total**, **convicción 0** y **sin nueva revisión** hasta volver a la zona trigger.

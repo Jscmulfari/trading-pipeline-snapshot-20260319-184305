@@ -1,0 +1,16 @@
+No ejecuto.
+
+Ejecutaría así:
+- verificar ticker, lado, entry exacta, stop, TP y size
+- confirmar que todo coincide 1:1 con la aprobación
+- cargar orden solo con setup completo
+- dejar stop/TP puestos si fueron aprobados
+
+Después confirmaría:
+- ejecutada o no ejecutada
+- precio(s) exacto(s)
+- size exacto
+- stop y TP activos
+- fallo real si aplica
+
+Con este risk block: veto total. Sin setup inmediato, no se opera.

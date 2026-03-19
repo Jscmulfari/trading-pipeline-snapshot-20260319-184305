@@ -1,0 +1,12 @@
+BTC 74,963 | funding +0.0015% | OI 89.7k BTC.
+Sesgo: alcista leve, pero spot sigue bajo 75.3k ahora.
+
+Setup long definido: bueno en papel.
+Entry 75,350 | invalidación 75,100 | TP 76,050.
+Riesgo: 250 pts.
+Reward: 700 pts.
+R/R: 2.8 — sí da.
+
+Conclusión: sí hay setup si el reclaim sobre 75.3k sigue válido y defendido.
+Pero con precio actual bajo 75.3k, confirmación activa no la veo ahora.
+Clave: holding sobre 75.3k = long válido. Perder 75.1k = invalidado.

@@ -1,0 +1,5 @@
+**Error principal:** seguir incluyendo **Execution** cuando el rebote no cambia que **no hay long válido**.
+
+**Mejora principal:** separar mejor **rebote** de **setup activo** y cerrar el flujo ahí.
+
+**Regla accionable:** si hay rebote pero el sesgo sigue **bajista** y **75,350** está **muy lejos**, el review termina en **BLOCK / no-trade** sin Execution.

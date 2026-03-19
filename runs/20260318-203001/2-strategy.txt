@@ -1,0 +1,9 @@
+**Setup:** no-trade
+
+- **Entry:** solo si recupera y sostiene **75,350**
+- **Invalidación:** **75,100**
+- **TP:** **76,050**
+- **Convicción:** alta
+
+**Escenario base:** BTC en **71,004**, sesgo **bajista** y el trigger sigue **muy lejos**.
+Ese long continúa **invalidado por contexto**. **No trade**.

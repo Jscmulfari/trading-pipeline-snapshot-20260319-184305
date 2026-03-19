@@ -1,0 +1,5 @@
+**Error principal:** el flujo queda inválido porque **Risk** y **Execution** fallan, aunque el setup ya era no-trade por contexto.
+
+**Mejora principal:** terminar el análisis en “sin setup” y no intentar completar módulos caídos.
+
+**Regla accionable:** si el mercado ya da **no-trade** y además **Risk/Execution** fallan, el caso se **cierra ahí**; no se sigue rellenando el flujo.

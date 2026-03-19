@@ -1,0 +1,5 @@
+**Error principal:** convicción alta en un setup que **sigue sin activarse**.
+
+**Mejora principal:** hacer que el reporte sea coherente: si no hay trade, no hay convicción operativa.
+
+**Regla accionable:** mientras el setup **no esté activado**, la convicción operativa es **0** y el estado queda **BLOCK / sin trade**.

@@ -1,0 +1,50 @@
+BTC 74,312 | funding mkt ahora -0.0067% | OI Binance 93.1k BTC.
+Snapshot Bybit: funding +0.0017% | OI 46,195.
+Sesgo: neutral; setup long táctico, no fuerte.
+
+Setup:
+- entry 74,317
+- stop 74,067
+- TP 74,867
+- riesgo 250
+- reward 550
+- R/R 2.2
+
+Conclusión: sí hay setup si sostiene 74,317 rápido.
+Si pierde esa zona o no hay aceptación: no long.
+**Setup:** long táctico
+
+- **Entry:** **74,317**
+- **Invalidación:** **74,067**
+- **TP:** **74,867**
+- **Convicción:** media-baja
+
+**Escenario base:**
+- **Riesgo:** 250
+- **Reward:** 550
+- **R/R:** **2.2**
+
+Sirve **solo si sostiene rápido la zona de 74,317**.
+Si no hay aceptación o pierde esa área, **mejor no long**.
+APPROVE. Sizing: riesgo 100 USD; tamaño aprox. 0.40 BTC. Motivo: R/R 2.2 y niveles claros, pero es táctico y de convicción media-baja; solo vale si 74,317 se sostiene con aceptación rápida.
+No ejecuto real.
+
+Ejecutaría así:
+- verificar sostén/aceptación rápida en 74,317
+- confirmar entry, stop, TP y size ~0.40 BTC con riesgo 100 USD
+- validar coincidencia 1:1 con la aprobación
+- enviar solo si 74,317 aguanta; si no, bloquear
+
+Después confirmaría:
+- ejecutada o bloqueada
+- entry/fill exacto
+- size exacto
+- stop y TP activos
+- fallo real si aplica
+**Error principal:** aprobar un setup cuya condición clave sigue ambigua: “sostiene rápido / aceptación” no está definida.
+
+**Mejora principal:** convertir esa validación en criterio objetivo y mecánico antes del APPROVE.
+
+**Regla accionable:** no se aprueba ningún trade si la confirmación depende de palabras vagas; **“sostén/aceptación” debe traducirse a una condición exacta** o vuelve a **BLOCK**.
+RUN_DIR=/root/.openclaw/workspace/trading-pipeline/runs/20260317-232037
+FINAL=BLOCKED_BY_ACTIVATION

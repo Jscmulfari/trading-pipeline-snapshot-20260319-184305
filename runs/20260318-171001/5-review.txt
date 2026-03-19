@@ -1,0 +1,5 @@
+**Error principal:** seguir esperando un setup que ya está **fuera de contexto**.
+
+**Mejora principal:** cerrar el plan viejo y dejar de usar 75.350 como referencia operativa actual.
+
+**Regla accionable:** si el trade queda **fuera de contexto**, se **cancela**; no se espera su regreso, se espera **un setup nuevo**.

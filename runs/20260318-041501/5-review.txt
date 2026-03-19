@@ -1,0 +1,5 @@
+**Error principal:** convicción alta en algo que tú mismo defines como “no vale”.
+
+**Mejora principal:** quitar todo sesgo narrativo y dejar solo el estado operativo real.
+
+**Regla accionable:** si el plan “no vale” sin una condición previa, entonces antes de esa condición la convicción es **0** y el trade está **fuera del plan activo**.

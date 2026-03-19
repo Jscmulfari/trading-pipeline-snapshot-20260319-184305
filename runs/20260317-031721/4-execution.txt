@@ -1,0 +1,16 @@
+No ejecuto.
+
+Ejecutaría así:
+- esperar reclaim confirmado 75.3k–75.5k
+- verificar entry exacta, stop, TP y size aprobados
+- validar coincidencia 1:1 con la orden
+- enviar solo si deja de ser condicional
+
+Después confirmaría:
+- ejecutada o no
+- entry/fill exacto
+- size exacto
+- stop y TP activos
+- fallo real si no se pudo ejecutar
+
+Ahora: veto operativo. Sin reclaim, no se toma.

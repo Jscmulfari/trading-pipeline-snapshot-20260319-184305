@@ -1,0 +1,5 @@
+**Error principal:** seguir incluyendo Execution cuando el precio sigue yéndose **más abajo** y no hay trade.
+
+**Mejora principal:** cerrar el review en cuanto el contexto empeora aún más.
+
+**Regla accionable:** si BTC sigue **más abajo** y no hay **reclaim real**, el flujo termina en **BLOCK / no-trade** sin Execution.

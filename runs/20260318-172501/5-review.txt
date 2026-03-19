@@ -1,0 +1,5 @@
+**Error principal:** seguir pensando en “reaparece el long” cuando el setup ya está **roto por contexto**.
+
+**Mejora principal:** asumir cierre total del plan anterior, no reactivación.
+
+**Regla accionable:** si el setup está **roto por contexto**, se **descarta definitivamente**; el próximo long debe nacer de **nueva estructura, no del viejo 75,350**.

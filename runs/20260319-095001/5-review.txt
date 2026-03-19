@@ -1,0 +1,5 @@
+**Error principal:** seguir incluyendo Execution cuando hay **rebote**, pero no **setup activo**.
+
+**Mejora principal:** separar totalmente **rebote** de **reclaim válido** y cerrar el análisis ahí.
+
+**Regla accionable:** si hay **rebote** pero **75,350 sigue lejos** y no existe **reclaim real**, el review termina en **BLOCK / no-trade** sin Execution.

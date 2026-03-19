@@ -1,0 +1,4 @@
+BLOCK.
+Sizing: 0 USD / 0%.
+
+Motivo: no activo. Sin reclaim y defensa de 75,350 no hay trigger válido. Funding/OI ayudan al relato, no sustituyen confirmación. Se bloquea.

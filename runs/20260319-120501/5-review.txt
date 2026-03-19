@@ -1,0 +1,5 @@
+**Error principal:** seguir incluyendo **Execution** cuando el precio se aleja más y el setup está aún más muerto.
+
+**Mejora principal:** cerrar el caso y dejar de heredar este long a futuros reviews.
+
+**Regla accionable:** si BTC **se aleja más** y el trigger queda **aún más lejos**, el setup se **descarta** y el review termina en **BLOCK / no-trade** sin Execution.

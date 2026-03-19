@@ -1,0 +1,13 @@
+No ejecuto.
+
+Ejecutaría así:
+- pedir/validar entry, stop, TP, size y símbolo
+- comprobar que no haya error de datos/API
+- validar coincidencia 1:1 con la aprobación
+- enviar solo con setup completo; si no, bloquear
+
+Después confirmaría:
+- ejecutada o bloqueada
+- niveles exactos y size
+- stop y TP activos
+- fallo real o error de datos/API si aplica

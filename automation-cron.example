@@ -1,0 +1,1 @@
+*/15 * * * * cd /root/.openclaw/workspace/trading-pipeline && ./automation-runner.sh ./sample-trigger-valid-rr.txt >> ./automation/cron.log 2>&1

@@ -1,0 +1,5 @@
+**Error principal:** seguir dejando Execution para un long **fuera de contexto total**.
+
+**Mejora principal:** cancelar definitivamente ese plan y no volver a heredarlo al siguiente review.
+
+**Regla accionable:** si el setup queda **fuera de contexto total**, se **descarta**; el review termina en **BLOCK / no-trade** sin Execution y el próximo análisis empieza desde cero.

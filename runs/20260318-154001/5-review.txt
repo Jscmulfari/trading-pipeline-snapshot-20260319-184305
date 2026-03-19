@@ -1,0 +1,5 @@
+**Error principal:** querer revisar ejecución con **cero información operable** por rate limit.
+
+**Mejora principal:** cortar el flujo antes y declararlo como **fallo de datos**, no como trade bloqueado normal.
+
+**Regla accionable:** si no hay **información operable del setup** por rate limit, el caso se marca **inválido por datos + BLOCK** hasta reposición completa de datos.

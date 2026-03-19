@@ -1,0 +1,5 @@
+**Error principal:** convicción alta para algo que **no es ejecutable ahora**.
+
+**Mejora principal:** separar “buen plan en papel” de “trade vigente”.
+
+**Regla accionable:** si **no es ejecutable ahora**, no se reporta como setup; se reporta como **plan condicional en espera**, con **convicción 0**.

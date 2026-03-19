@@ -1,0 +1,17 @@
+**BTC intradía**
+
+- **Precio actual:** 75,682 spot | 75,666 mark
+- **Funding:** +0.000891% / 8h, casi neutral
+- **Open interest:** 89.8k BTC en Binance (~$6.8B)
+- **Sesgo:** **alcista**, pero extendido en high del día
+- **Nivel clave / invalidación:** perder aceptación bajo el último breakout intradía invalida el sesgo long
+
+**Conclusión:** **no hay setup inmediato**.
+El precio viene +4.5% en 24h, está cerca de resistencia intradía y el funding no confirma euforia. No conviene perseguir.
+
+**Setup breve**
+- **Acción:** no-trade
+- **Entry:** esperar pullback y reclaim / consolidación sobre breakout
+- **Invalidación:** pérdida del breakout intradía
+- **TP:** N/A hasta tener mejor entry
+- **Convicción:** media-baja

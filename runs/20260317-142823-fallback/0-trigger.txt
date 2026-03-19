@@ -1,0 +1,8 @@
+Evalúa este setup long ya definido para BTC:
+- contexto: reclaim confirmado sobre 75.3k
+- entry: 75350
+- invalidación: 75100
+- take profit: 76050
+- funding: neutral
+- OI: alto pero sano
+Quiero flujo completo.

@@ -1,0 +1,52 @@
+BTC 74,436 | funding -0.0034% | OI 91.7k BTC.
+Sesgo: neutral-bajista; 75.3k no está reclaimed ahora.
+
+Setup long:
+- entry 75,350
+- stop 75,100
+- TP 76,050
+- R/R 2.8
+
+Flujo completo:
+- bueno en papel
+- no activo en contexto actual
+- funding negativo + OI alto = combustible para squeeze
+- pero sin recuperar 75.3k, no hay confirmación
+
+Conclusión: no hay setup ahora. Solo valida si BTC reclaimea y defiende 75.3k.
+**Setup:** no-trade
+
+- **Entry:** solo si reclaimea y defiende **75,350**
+- **Invalidación:** **75,100**
+- **TP:** **76,050**
+- **Convicción:** alta
+
+**Escenario base:** buen setup **en papel**, pero **no activo**.
+Funding negativo + OI alto ayudan al squeeze, pero mientras **75.3k** no se recupere, **no long**.
+BLOCK.
+Sizing: 0 USD / 0%.
+
+Motivo: no activo. Mientras 75,350 no sea recuperado y defendido, no hay ventaja ni trigger. Se bloquea.
+No ejecuto.
+
+Ejecutaría así:
+- esperar recuperación y defensa de 75,350
+- confirmar entry, stop, TP y size
+- validar coincidencia 1:1 con la aprobación
+- enviar solo con trigger activo; si no, bloquear
+
+Después confirmaría:
+- ejecutada o bloqueada
+- entry/fill exacto
+- size exacto
+- stop y TP activos
+- fallo real si aplica
+
+Ahora: veto operativo. No está activo.
+**Error principal:** convicción alta en un setup repetidamente no activo.
+
+**Mejora principal:** bajar estado a **standby/archivado** hasta que el mercado vuelva a la zona trigger.
+
+**Regla accionable:** si un setup pasa varios chequeos seguidos sin activarse, se **saca del plan activo**; solo reingresa si el precio **recupera y defiende 75.350**.
+RUN_DIR=/root/.openclaw/workspace/trading-pipeline/runs/20260317-174501
+FINAL=BLOCKED_BY_RISK

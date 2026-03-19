@@ -1,0 +1,46 @@
+BTC 74,000 | funding -0.0037% | OI 93.6k BTC.
+Sesgo: neutral-bajista; 75.3k no está reclaimed ahora.
+
+Setup long:
+- entry 75,350
+- stop 75,100
+- TP 76,050
+- R/R 2.8
+
+Flujo completo:
+- bueno en papel
+- no activo ahora
+- falta reclaim + defensa de 75.3k
+
+Conclusión: no hay setup ahora. Solo valida si recupera y sostiene 75.3k.
+**Setup:** no-trade
+
+- **Entry:** solo si recupera y sostiene **75,350**
+- **Invalidación:** **75,100**
+- **TP:** **76,050**
+- **Convicción:** alta
+
+**Escenario base:** buen R/R en papel, pero **sin reclaim real de 75.3k no hay setup**.
+Ahora mismo, **no trade**.
+BLOCK. Sizing: 0 USD / 0%. Motivo: buen R/R en papel, pero sin reclaim real de 75,350 no hay setup operativo. Ahora no se ejecuta.
+No ejecuto.
+
+Ejecutaría así:
+- esperar reclaim real de 75,350
+- confirmar entry, stop, TP y size
+- validar coincidencia 1:1 con la aprobación
+- enviar solo con setup operativo; si no, bloquear
+
+Después confirmaría:
+- ejecutada o bloqueada
+- entry/fill exacto
+- size exacto
+- stop y TP activos
+- fallo real si aplica
+**Error principal:** mantener **convicción alta** cuando tú mismo concluyes que **no hay setup**.
+
+**Mejora principal:** quitar el sesgo del “buen R/R en papel” y reflejar solo la realidad operativa actual.
+
+**Regla accionable:** si **no hay reclaim real de 75,350**, el estado debe ser **sin setup actual**, con **convicción 0**, **size 0** y **ejecución prohibida**.
+RUN_DIR=/root/.openclaw/workspace/trading-pipeline/runs/20260318-054501
+FINAL=BLOCKED_BY_RISK

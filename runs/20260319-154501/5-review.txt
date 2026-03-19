@@ -1,0 +1,5 @@
+**Error principal:** seguir manteniendo **Execution** cuando el long está aún más **fuera de contexto**.
+
+**Mejora principal:** dar el plan por cancelado y no seguir reusando esos niveles.
+
+**Regla accionable:** si el setup queda **más fuera de contexto** y no hay **reclaim real**, el review termina en **BLOCK / no-trade** y el plan queda **descartado**.

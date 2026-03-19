@@ -1,0 +1,5 @@
+**Error principal:** querer revisar un flujo sin datos utilizables por **rate limit**.
+
+**Mejora principal:** tratarlo como incidente de datos, no como análisis de trade.
+
+**Regla accionable:** si hay **rate limit** y faltan datos clave, el flujo queda **BLOCK automático** y no se emite setup hasta tener información completa y verificable.

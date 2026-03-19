@@ -1,0 +1,5 @@
+**Error principal:** seguir dedicando atención operativa a un setup demasiado lejos del precio y fuera de contexto actual.
+
+**Mejora principal:** separar “setup en papel” de “setup activo” y descartar antes lo que no está cerca de activación.
+
+**Regla accionable:** si el precio está lejos del trigger y el contexto cambió a rango sucio/neutral-bajista, el plan queda **archivo**, no vigilancia activa; solo vuelve si reaparece el trigger con confirmación nueva.

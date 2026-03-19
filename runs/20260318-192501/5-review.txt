@@ -1,0 +1,5 @@
+**Error principal:** seguir manteniendo un plan “por si reaparece” cuando **ahora está roto**.
+
+**Mejora principal:** cerrar ese setup y no arrastrarlo entre contextos distintos.
+
+**Regla accionable:** si el plan está **roto en este contexto**, se **elimina**; no se hereda al próximo análisis.

@@ -1,0 +1,5 @@
+**Error principal:** seguir escribiendo **Execution** cuando ya está claro que **no hay long válido**.
+
+**Mejora principal:** cerrar el review en el punto donde el contexto ya veta el trade.
+
+**Regla accionable:** si BTC sigue **muy lejos del trigger** y el sesgo es **bajista**, el flujo termina en **BLOCK / no-trade** sin Execution.

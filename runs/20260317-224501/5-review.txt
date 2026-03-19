@@ -1,0 +1,5 @@
+**Error principal:** convicción alta en un trade que **no está activo**.
+
+**Mejora principal:** sacar este long del plan operativo y dejarlo solo como escenario condicional.
+
+**Regla accionable:** si BTC sigue **debajo de 75,350**, el long queda **inactivo**, **convicción 0** y **sin ejecución** hasta reclaim + defensa real.

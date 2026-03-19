@@ -1,0 +1,5 @@
+**Error principal:** seguir incluyendo **Execution** cuando un cambio menor de funding no altera el no-trade.
+
+**Mejora principal:** cortar el review en el factor decisivo y no seguir rellenando el flujo.
+
+**Regla accionable:** si el cambio es **marginal** y **75,350** sigue demasiado lejos sin **reclaim real**, el flujo termina en **BLOCK / no-trade** sin Execution.

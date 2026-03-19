@@ -1,0 +1,5 @@
+**Error principal:** seguir manteniendo Execution cuando el long **sigue fuera de contexto**.
+
+**Mejora principal:** terminar el review al repetir el mismo estado.
+
+**Regla accionable:** si el long **sigue fuera de contexto** y no hay **reclaim real**, el flujo termina en **BLOCK / no-trade** sin Execution.

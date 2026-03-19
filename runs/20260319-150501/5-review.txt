@@ -1,0 +1,5 @@
+**Error principal:** seguir justificando un long con “rebote” cuando el **reclaim no existe** y el trigger está lejísimos.
+
+**Mejora principal:** eliminar narrativa secundaria como funding/rebote cuando no cambia la activación.
+
+**Regla accionable:** si **75,350** sigue muy lejos y no hay **reclaim real**, el trade queda **BLOCK / no-trade** y **no se redacta Execution**.

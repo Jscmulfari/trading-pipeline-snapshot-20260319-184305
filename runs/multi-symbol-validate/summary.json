@@ -1,0 +1,8 @@
+{
+  "symbols": [
+    "BTCUSDT",
+    "ETHUSDT",
+    "SOLUSDT"
+  ],
+  "resultsDir": "/root/.openclaw/workspace/trading-pipeline/runs/multi-symbol-validate"
+}

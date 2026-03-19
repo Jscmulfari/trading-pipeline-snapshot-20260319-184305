@@ -1,0 +1,9 @@
+**Setup:** no-trade
+
+- **Entry:** solo si recupera y sostiene **75,350**
+- **Invalidación:** **75,100**
+- **TP:** **76,050**
+- **Convicción:** alta
+
+**Escenario base:** funding algo más negativo no cambia el punto central.
+BTC sigue **lejos de 75.3k** y el reclaim **no existe**. **No trade**.

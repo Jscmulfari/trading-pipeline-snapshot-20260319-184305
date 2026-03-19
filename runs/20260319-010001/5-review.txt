@@ -1,0 +1,5 @@
+**Error principal:** seguir incluyendo Execution para un long **fuera de contexto**.
+
+**Mejora principal:** terminar el flujo en cuanto ya sabes que no hay trade.
+
+**Regla accionable:** si el long está **fuera de contexto**, el review termina en **BLOCK / no-trade** sin Execution.

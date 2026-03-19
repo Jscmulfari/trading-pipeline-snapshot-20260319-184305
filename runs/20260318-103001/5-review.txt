@@ -1,0 +1,5 @@
+**Error principal:** convicción alta cuando el **trigger operativo no existe ahora**.
+
+**Mejora principal:** hacer desaparecer del plan todo lo que no sea ejecutable hoy.
+
+**Regla accionable:** si el **trigger operativo no existe**, el trade sale del plan activo y queda **convicción 0 + BLOCK** hasta nueva activación real.

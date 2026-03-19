@@ -1,0 +1,5 @@
+**Error principal:** seguir resaltando el **R/R en papel** cuando el setup **no está activo**.
+
+**Mejora principal:** separar por completo **calidad teórica** de **validez operativa actual**.
+
+**Regla accionable:** si el setup **no está activo** y el trigger sigue **lejos/sin reclaim real**, el review termina en **BLOCK / no-trade** y no se desarrolla Execution.

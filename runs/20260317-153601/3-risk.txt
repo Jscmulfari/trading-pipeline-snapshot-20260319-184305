@@ -1,0 +1,4 @@
+APPROVE.
+Sizing: riesgo 100 USD; tamaño aprox. 0.40 BTC.
+
+Motivo: R/R 2.2, válido. Invalidación clara en 73,638 y TP suficiente en 74,438. Aun así, solo ejecutar si 73,888 sigue defendido con aceptación; si no, bloquear.

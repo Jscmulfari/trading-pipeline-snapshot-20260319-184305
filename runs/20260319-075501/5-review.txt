@@ -1,0 +1,5 @@
+**Error principal:** seguir dando espacio a la narrativa de squeeze cuando el setup está **muerto por contexto**.
+
+**Mejora principal:** eliminar todo argumento secundario y declarar el plan viejo como cancelado.
+
+**Regla accionable:** si el trigger está **muy lejos** y no hay **reclaim real**, el setup se **descarta**; no se habla de squeeze ni de Execution hasta un **setup nuevo**.

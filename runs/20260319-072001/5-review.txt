@@ -1,0 +1,5 @@
+**Error principal:** seguir usando niveles viejos y una Execution hipotética para un setup **totalmente inválido**.
+
+**Mejora principal:** borrar ese setup del flujo y reiniciar el análisis desde cero cuando aparezca estructura nueva.
+
+**Regla accionable:** si el setup está **totalmente inválido por distancia y estructura**, se **cancela**; el review termina en **BLOCK / no-trade** sin Execution.

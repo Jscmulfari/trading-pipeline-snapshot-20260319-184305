@@ -1,0 +1,5 @@
+**Error principal:** mantener un plan de ejecución para algo que **no aplica ahora**.
+
+**Mejora principal:** simplificar el flujo y terminarlo en la conclusión/risk.
+
+**Regla accionable:** si el trade **no aplica ahora**, no se escribe **Execution**; el caso se cierra en **no-trade + BLOCK**.

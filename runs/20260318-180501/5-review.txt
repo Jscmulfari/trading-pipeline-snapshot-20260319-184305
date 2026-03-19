@@ -1,0 +1,5 @@
+**Error principal:** seguir esperando que “vuelva a ser válido” un setup que sigue **inválido por contexto**.
+
+**Mejora principal:** asumir cancelación definitiva del plan anterior.
+
+**Regla accionable:** si el setup sigue **inválido por contexto**, no se habla de revalidarlo; se **descarta** y el próximo plan nace desde cero.

@@ -1,0 +1,10 @@
+**Setup:** no-trade
+
+- **Entry:** **76,136.06** solo si BTC vuelve a esa zona y la defiende
+- **Invalidación:** **75,907.88**
+- **TP:** **76,592.42**
+- **Convicción:** alta
+
+**Escenario base:** el setup puede ser bueno **en su contexto original**, pero **ahora está totalmente fuera de contexto**.
+Con BTC en **74,384**, el trigger quedó lejos. **No perseguir**.
+Solo reabrir si recupera esa zona con nueva confirmación.

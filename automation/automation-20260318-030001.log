@@ -1,0 +1,46 @@
+BTC 74,344 | funding -0.0054% | OI 93.0k BTC.
+Sesgo: neutral; squeeze alcista posible, pero 75.3k no está reclaimed ahora.
+
+Setup long:
+- entry 75,350
+- stop 75,100
+- TP 76,050
+- R/R 2.8
+
+Flujo completo:
+- bueno en papel
+- no activo ahora
+- falta reclaim + defensa de 75.3k
+
+Conclusión: no hay setup ahora. Solo valida si recupera y sostiene 75.3k.
+**Setup:** no-trade
+
+- **Entry:** solo si recupera y sostiene **75,350**
+- **Invalidación:** **75,100**
+- **TP:** **76,050**
+- **Convicción:** alta
+
+**Escenario base:** squeeze posible, sí, pero **sin reclaim de 75.3k no hay confirmación**.
+Mientras siga debajo, **no trade**.
+BLOCK. Sizing: 0 USD / 0%. Motivo: squeeze posible, pero sin reclaim de 75,350 no hay confirmación ni trigger operativo.
+No ejecuto.
+
+Ejecutaría así:
+- esperar reclaim de 75,350
+- confirmar entry, stop, TP y size
+- validar coincidencia 1:1 con la aprobación
+- enviar solo con trigger operativo; si no, bloquear
+
+Después confirmaría:
+- ejecutada o bloqueada
+- entry/fill exacto
+- size exacto
+- stop y TP activos
+- fallo real si aplica
+**Error principal:** dejar que el “squeeze posible” mantenga viva una idea sin confirmación.
+
+**Mejora principal:** reducir esto a una sola verdad operativa: no hay trigger.
+
+**Regla accionable:** si no hay **reclaim de 75,350**, se elimina cualquier sesgo narrativo y el estado queda solo en **BLOCK / sin setup actual**.
+RUN_DIR=/root/.openclaw/workspace/trading-pipeline/runs/20260318-030001
+FINAL=BLOCKED_BY_RISK

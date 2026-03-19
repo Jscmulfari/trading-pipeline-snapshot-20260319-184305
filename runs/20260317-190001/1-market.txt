@@ -1,0 +1,16 @@
+BTC 74,679 | funding -0.0057% | OI 92.5k BTC.
+Sesgo: neutral, con potencial squeeze alcista; aún bajo 75.3k.
+
+Setup long:
+- entry 75,350
+- stop 75,100
+- TP 76,050
+- R/R 2.8
+
+Flujo completo:
+- bueno en papel
+- no activo ahora
+- falta reclaim real + defensa sobre 75.3k
+- funding negativo + OI alto suman, pero no confirman
+
+Conclusión: no hay setup ahora. Solo valida si recupera y sostiene 75.3k.

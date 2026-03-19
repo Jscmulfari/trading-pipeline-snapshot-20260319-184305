@@ -1,0 +1,5 @@
+**Error principal:** seguir esperando recuperación de un setup que ya está **roto por contexto**.
+
+**Mejora principal:** cancelar definitivamente ese plan en vez de dejarlo condicionado a 75.350.
+
+**Regla accionable:** si el setup está **roto por contexto**, se **borra del plan actual**; no se sigue “esperando defensa”, se exige **nuevo setup completo**.

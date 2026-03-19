@@ -1,0 +1,5 @@
+**Error principal:** mantener **convicción alta** en un setup ya totalmente fuera de contexto.
+
+**Mejora principal:** cancelar el plan viejo en vez de “dejarlo vivo” por si vuelve mágicamente.
+
+**Regla accionable:** si el precio queda **materialmente lejos del trigger**, el setup se **cancela**; solo puede volver con **nuevo análisis y nueva validación**, no por arrastre del plan anterior.

@@ -1,0 +1,5 @@
+**Error principal:** seguir escribiendo Execution para un trade que sigue **sin setup real**.
+
+**Mejora principal:** eliminar argumentos secundarios y cerrar el review en la invalidez actual.
+
+**Regla accionable:** si el contexto sigue **bajista** y no hay **reclaim real de 75,350**, el flujo termina en **BLOCK / no-trade** sin Execution.

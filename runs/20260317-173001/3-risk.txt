@@ -1,0 +1,4 @@
+BLOCK.
+Sizing: 0 USD / 0%.
+
+Motivo: R/R sirve, pero no está activo. Sin reclaim real y sostén sobre 75,350, no hay entrada válida. OI/funding no bastan. Se bloquea.

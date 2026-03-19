@@ -1,0 +1,5 @@
+**Error principal:** seguir resaltando “buen setup en papel” cuando ya es **inválido en contexto actual**.
+
+**Mejora principal:** dejar de defender la idea teórica y cerrar el plan.
+
+**Regla accionable:** si un setup es **inválido en contexto actual**, se **descarta**; no se sigue mencionando su R/R ni sus niveles hasta un análisis nuevo.

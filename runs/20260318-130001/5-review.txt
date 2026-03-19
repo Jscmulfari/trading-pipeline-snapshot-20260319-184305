@@ -1,0 +1,5 @@
+**Error principal:** mantener **convicción alta** en un long que “ya no aplica”.
+
+**Mejora principal:** retirar ese long del documento activo y dejar de condicionarlo a la vieja idea.
+
+**Regla accionable:** si un setup **ya no aplica**, se **elimina del plan actual**; cualquier nuevo long requiere **nuevo trigger, nuevos niveles y nueva validación**.

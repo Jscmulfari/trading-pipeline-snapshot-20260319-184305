@@ -1,0 +1,1 @@
+BLOCK. Sizing: 0 USD / 0%. Motivo: BTC sigue muy por debajo de 75,350; sin reclaim no existe trigger ni trade válido.

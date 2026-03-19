@@ -1,0 +1,5 @@
+**Error principal:** llamar “setup” a algo que todavía es solo una condición futura; ahora mismo no hay trade.
+
+**Mejora principal:** definir el reclaim de forma objetiva: qué nivel exacto, qué cierre/aceptación valida y dónde entra realmente.
+
+**Regla accionable:** si el trade depende de **“solo si reclama”**, no existe setup hasta que haya **trigger confirmado + entry exacta + stop + TP**; antes de eso, **BLOCK total**.

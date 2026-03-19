@@ -1,0 +1,5 @@
+**Error principal:** seguir revisando el mismo long aunque **nada cambia** y sigue fuera de contexto.
+
+**Mejora principal:** detener la revisión repetitiva y cerrar el caso.
+
+**Regla accionable:** si **nada cambia** y el setup sigue inválido, se **suspende su revisión** hasta que aparezca una **estructura nueva**.

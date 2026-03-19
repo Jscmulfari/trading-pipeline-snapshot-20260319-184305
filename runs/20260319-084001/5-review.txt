@@ -1,0 +1,5 @@
+**Error principal:** seguir escribiendo Execution para un long que **no existe operativamente**.
+
+**Mejora principal:** cortar el flujo en cuanto confirmas que no hay setup real.
+
+**Regla accionable:** si el long **no existe operativamente**, el review termina en **BLOCK / no-trade** y **no lleva Execution**.

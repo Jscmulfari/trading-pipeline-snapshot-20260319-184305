@@ -1,0 +1,5 @@
+**Error principal:** mantener **convicción alta** cuando tú mismo concluyes que **no hay setup**.
+
+**Mejora principal:** quitar el sesgo del “buen R/R en papel” y reflejar solo la realidad operativa actual.
+
+**Regla accionable:** si **no hay reclaim real de 75,350**, el estado debe ser **sin setup actual**, con **convicción 0**, **size 0** y **ejecución prohibida**.

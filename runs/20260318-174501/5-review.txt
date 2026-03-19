@@ -1,0 +1,5 @@
+**Error principal:** seguir tratando como recuperable un setup que **sigue inválido por contexto**.
+
+**Mejora principal:** cerrar definitivamente ese plan y no reabrirlo por inercia tras un rebote menor.
+
+**Regla accionable:** si un rebote **no reactiva el trigger** y el setup sigue **lejos/inválido**, se **descarta**; el próximo trade debe salir de **un análisis nuevo**, no del plan viejo.

@@ -1,0 +1,5 @@
+**Error principal:** convicción alta pese a ausencia total de activación.
+
+**Mejora principal:** limpiar el plan de hipótesis narrativas y dejar solo estado actual: activo o no activo.
+
+**Regla accionable:** si el setup está **no activo**, la ficha debe mostrar **convicción baja/0** y **BLOCK**, sin argumentos extra a favor.

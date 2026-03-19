@@ -1,0 +1,5 @@
+**Error principal:** no hay revisión real posible porque falta el dato base por **error de API**.
+
+**Mejora principal:** distinguir claramente entre **trade bloqueado** y **flujo inválido por datos**.
+
+**Regla accionable:** si hay **error de API** y faltan datos del setup, el flujo se marca **inválido por datos** y queda **BLOCK** hasta verificación completa.

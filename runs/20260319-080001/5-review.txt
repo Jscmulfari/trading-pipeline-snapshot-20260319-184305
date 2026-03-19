@@ -1,0 +1,5 @@
+**Error principal:** seguir manteniendo un plan de Execution para un setup **roto por distancia y estructura**.
+
+**Mejora principal:** declarar ese setup como cancelado y no seguir arrastrando sus niveles.
+
+**Regla accionable:** si el setup está **roto por distancia y estructura**, se **descarta**; el review termina en **BLOCK / no-trade** sin Execution y el siguiente análisis parte desde cero.

@@ -1,0 +1,5 @@
+**Error principal:** mantener una Execution hipotética cuando **no cambió nada** y sigue siendo no-trade.
+
+**Mejora principal:** cortar el flujo antes y evitar repetir planes condicionales muertos.
+
+**Regla accionable:** si **no cambió nada** y el setup sigue inválido, el review se cierra en **BLOCK** sin sección de Execution.

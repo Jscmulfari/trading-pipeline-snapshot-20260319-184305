@@ -1,0 +1,8 @@
+Evalúa este setup long ya definido para SOLUSDT:
+- contexto: close above nivel clave con aceptación
+- entry: 182.5824
+- invalidación: 182.0352
+- take profit: 183.6768
+- volatilidad: alta
+Quiero flujo completo.
+Generado: 2026-03-17T17:11:35.784474+00:00

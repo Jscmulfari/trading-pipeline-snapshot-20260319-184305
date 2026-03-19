@@ -1,0 +1,5 @@
+**Error principal:** seguir reciclando un long hipotético mientras el mercado no lo valida.
+
+**Mejora principal:** retirar el setup del radar hasta que el trigger reaparezca, en vez de reargumentarlo cada vez.
+
+**Regla accionable:** tras varios snapshots seguidos sin activación, el setup pasa a **inactivo/archivado**; no se vuelve a evaluar hasta que el precio toque o recupere la zona trigger.

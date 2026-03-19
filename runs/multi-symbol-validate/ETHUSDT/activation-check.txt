@@ -1,0 +1,12 @@
+status=ACTIVE
+reason=trigger_active
+side=long
+entry=4016.5125
+invalidation=4004.475
+take_profit=4040.5875
+rr=2.0
+confirmation=true
+ambiguous=false
+risk_ok=true
+min_rr=1.8
+trigger_file=/root/.openclaw/workspace/trading-pipeline/runs/multi-symbol-validate/ETHUSDT-trigger.txt

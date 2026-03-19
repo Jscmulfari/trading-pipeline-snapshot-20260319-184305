@@ -1,0 +1,52 @@
+BTC 74,672 | funding -0.0069% | OI 92.8k BTC.
+Sesgo: neutral; potencial squeeze alcista, pero 75.3k sigue sin reclaim real.
+
+Setup long:
+- entry 75,350
+- stop 75,100
+- TP 76,050
+- R/R 2.8
+
+Flujo completo:
+- bueno en papel
+- no activo ahora
+- falta reclaim + defensa de 75.3k
+- mientras siga debajo: no ejecutar
+
+Conclusión: no hay setup ahora. Solo valida sobre 75.3k sostenido.
+**Setup:** no-trade
+
+- **Entry:** solo sobre **75,350** recuperado y sostenido
+- **Invalidación:** **75,100**
+- **TP:** **76,050**
+- **Convicción:** alta
+
+**Escenario base:** posible squeeze, pero **sin reclaim real de 75.3k no se activa**.
+Mientras siga debajo, **no ejecutar**.
+BLOCK.
+Sizing: 0 USD / 0%.
+
+Motivo: no se activa. Mientras siga debajo de 75,350 no hay reclaim real ni entrada válida. Se bloquea.
+No ejecuto.
+
+Ejecutaría así:
+- esperar reclaim real sobre 75,350
+- confirmar entry, stop, TP y size
+- validar coincidencia 1:1 con la aprobación
+- enviar solo con entrada activa; si no, bloquear
+
+Después confirmaría:
+- ejecutada o bloqueada
+- entry/fill exacto
+- size exacto
+- stop y TP activos
+- fallo real si aplica
+
+Ahora: veto operativo. No se activa.
+**Error principal:** mantener lenguaje de oportunidad donde solo hay espera.
+
+**Mejora principal:** simplificar el plan a estado binario: activo / no activo.
+
+**Regla accionable:** si no hay **reclaim real sobre 75,350**, el comentario operativo debe ser solo: **no activo, no ejecutar, esperar**.
+RUN_DIR=/root/.openclaw/workspace/trading-pipeline/runs/20260317-194501
+FINAL=BLOCKED_BY_RISK

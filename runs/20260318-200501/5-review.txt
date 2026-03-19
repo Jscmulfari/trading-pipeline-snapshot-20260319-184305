@@ -1,0 +1,5 @@
+**Error principal:** seguir proyectando ejecución sobre un trigger **totalmente fuera de contexto**.
+
+**Mejora principal:** cancelar formalmente ese setup y dejar de arrastrarlo en cada review.
+
+**Regla accionable:** si el trigger queda **totalmente fuera de contexto**, el plan se **descarta** y el flujo termina en **no-trade / BLOCK**, sin Execution futura.

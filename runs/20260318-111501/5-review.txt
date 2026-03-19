@@ -1,0 +1,5 @@
+**Error principal:** mantener convicción alta en un long **fuera de contexto operativo**.
+
+**Mejora principal:** darlo de baja del plan activo y dejar solo la condición de reactivación.
+
+**Regla accionable:** si el trade está **fuera de contexto operativo**, se marca **cancelado por ahora**; solo vuelve con **nuevo trigger confirmado**.

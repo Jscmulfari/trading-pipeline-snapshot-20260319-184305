@@ -1,0 +1,5 @@
+**Error principal:** seguir llamando “convicción alta” a un setup sin trigger operativo.
+
+**Mejora principal:** simplificarlo a estado real: buen plan teórico, cero validez actual.
+
+**Regla accionable:** sin **reclaim real**, el setup pasa a **inactivo total**: convicción **0**, size **0**, ejecución **prohibida**.

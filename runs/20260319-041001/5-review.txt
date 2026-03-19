@@ -1,0 +1,5 @@
+**Error principal:** seguir incluyendo Execution cuando el precio **se alejó más** y no hay setup.
+
+**Mejora principal:** cerrar el review en cuanto el mercado vuelve a empeorar el contexto.
+
+**Regla accionable:** si el precio **se aleja más** y no hay **reclaim real**, el flujo termina en **BLOCK / no-trade** sin Execution.

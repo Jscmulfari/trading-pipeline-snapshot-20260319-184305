@@ -1,0 +1,5 @@
+**Error principal:** mantener **convicción alta** en un setup que ya defines como **inválido**.
+
+**Mejora principal:** pasar de “no-trade” a **setup cancelado** cuando el contexto lo rompe por completo.
+
+**Regla accionable:** si el setup está **inválido en mercado actual**, se **cancela** y no se vuelve a citar hasta construir **uno nuevo desde cero**.

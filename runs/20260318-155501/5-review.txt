@@ -1,0 +1,5 @@
+**Error principal:** no hay base para revisar porque falta **información válida** por API/rate limit.
+
+**Mejora principal:** marcarlo como **interrupción de datos**, no como evaluación de trade.
+
+**Regla accionable:** con **API/rate limit** y sin datos válidos, el flujo queda **BLOCK por datos** hasta restaurar market y setup verificables.

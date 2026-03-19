@@ -1,0 +1,5 @@
+**Error principal:** seguir agregando Execution cuando el rebote **no cambia el no-long**.
+
+**Mejora principal:** cerrar el review en el momento en que confirmas que el setup sigue muerto.
+
+**Regla accionable:** si un update **no reactiva el reclaim**, el flujo termina en **BLOCK / no-trade** sin Execution.

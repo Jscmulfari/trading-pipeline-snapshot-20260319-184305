@@ -1,0 +1,5 @@
+**Error principal:** seguir llamando “setup” a algo **inválido por contexto**.
+
+**Mejora principal:** cambiar el estado a **cancelado**, no solo bloqueado.
+
+**Regla accionable:** si el setup está **inválido por contexto**, se marca **cancelado** y se deja de actualizar hasta que exista **uno nuevo**.

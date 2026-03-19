@@ -1,0 +1,8 @@
+Evalúa este setup long ya definido para ETHUSDT:
+- contexto: breakout confirmado con retest confirmado
+- entry: 4016.5125
+- invalidación: 4004.475
+- take profit: 4040.5875
+- volatilidad: media
+Quiero flujo completo.
+Generado: 2026-03-17T17:11:35.658814+00:00

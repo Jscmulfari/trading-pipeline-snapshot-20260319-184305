@@ -1,0 +1,5 @@
+**Error principal:** seguir añadiendo Execution cuando el rebote **no cambia nada**.
+
+**Mejora principal:** cerrar el review al confirmar que el setup sigue inválido.
+
+**Regla accionable:** si un rebote **no cambia nada** y no hay **reclaim real**, el flujo termina en **BLOCK / no-trade** y el setup viejo queda **descartado**.

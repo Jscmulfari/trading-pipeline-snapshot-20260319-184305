@@ -1,0 +1,41 @@
+{
+  "ts": "2026-03-19T14:56:36.104343+00:00",
+  "mode": "shadow",
+  "symbol": "ETHUSDT",
+  "side": "Buy",
+  "entry": 4016.5125,
+  "takeProfit": 4040.5875,
+  "stopLoss": 4004.475,
+  "qty": 0.01,
+  "triggerType": "breakout",
+  "score": 101,
+  "tier": "preferred",
+  "riskTier": "balanced",
+  "riskTierAccepted": true,
+  "riskTierMinRewardRisk": 1.5,
+  "riskTierMaxRiskPerTradePct": 1.0,
+  "rewardRisk": 2.0,
+  "volatility": "media",
+  "regime": "trend",
+  "liquidationZone": "above 4025 short liquidation cluster",
+  "volumeContext": "volumen creciente",
+  "oiFundingContext": "funding limpio y oi en expansi\u00f3n",
+  "sweepTrapContext": "trapped shorts after breakout",
+  "confirmation": "breakout confirmado con retest confirmado y acceptance above",
+  "requiredSignals": [
+    "breakout",
+    "retest",
+    "funding limpio"
+  ],
+  "requiredSignalsMatched": 3,
+  "allowedTriggerTypes": [
+    "breakout",
+    "continuation",
+    "mean_reversion"
+  ],
+  "closeEvaluation": {
+    "status": "pending",
+    "realizedPnl": null,
+    "closeReason": null
+  }
+}

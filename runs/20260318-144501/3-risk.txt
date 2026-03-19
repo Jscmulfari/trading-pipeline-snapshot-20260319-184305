@@ -1,0 +1,1 @@
+BLOCK. Sizing: 0 USD / 0%. Motivo: error de API; sin setup verificable no se aprueba riesgo.

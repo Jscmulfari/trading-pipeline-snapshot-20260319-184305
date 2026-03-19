@@ -1,0 +1,96 @@
+{
+  "version": 4,
+  "weights": {
+    "confirmation": 20,
+    "rewardRisk": 18,
+    "volatilityFit": 10,
+    "biasClarity": 10,
+    "symbolSupport": 8,
+    "structurePattern": 8,
+    "regimeFit": 5,
+    "liquidationZones": 5,
+    "volumeSignal": 4,
+    "oiFunding": 4,
+    "sweepTrap": 4,
+    "triggerTypeFit": 4
+  },
+  "triggerTypes": [
+    "breakout",
+    "reclaim",
+    "sweep",
+    "mean_reversion",
+    "continuation"
+  ],
+  "confirmationKeywords": [
+    "reclaim confirmado",
+    "aceptación en 5m",
+    "acceptance in 5m",
+    "breakout confirmado",
+    "retest confirmado",
+    "close above",
+    "close below",
+    "higher low confirmado",
+    "lower high confirmado",
+    "sweep reclaim",
+    "acceptance above",
+    "acceptance below",
+    "mean reversion confirmada",
+    "continuation confirmed"
+  ],
+  "structureKeywords": [
+    "reclaim",
+    "breakout",
+    "retest",
+    "higher low",
+    "lower high",
+    "close above",
+    "close below",
+    "sweep",
+    "trap",
+    "mean reversion",
+    "continuation"
+  ],
+  "rejectKeywords": [
+    "sin confirmación",
+    "duda",
+    "chop",
+    "rango sucio",
+    "setup débil",
+    "setup debil",
+    "contra tendencia sin confirmación"
+  ],
+  "volumeKeywords": [
+    "volume spike",
+    "spike de volumen",
+    "volumen creciente",
+    "expansión de volumen"
+  ],
+  "oiFundingKeywords": [
+    "oi alto pero sano",
+    "funding neutral",
+    "funding limpio",
+    "oi en expansión"
+  ],
+  "sweepKeywords": [
+    "sweep",
+    "liquidity sweep",
+    "trapped",
+    "trap",
+    "barrida de liquidez"
+  ],
+  "volatilityScores": {
+    "baja": 6,
+    "media": 10,
+    "media-alta": 12,
+    "alta": 9
+  },
+  "regimeScores": {
+    "trend": 5,
+    "balanced": 4,
+    "mean-reversion": 4
+  },
+  "scoreThresholds": {
+    "minimum": 60,
+    "preferred": 78
+  }
+}

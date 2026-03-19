@@ -1,0 +1,5 @@
+**Error principal:** seguir incluyendo **Execution** para un setup ya **muy fuera de contexto**.
+
+**Mejora principal:** dar por cancelado ese plan y dejar de cargar sus niveles.
+
+**Regla accionable:** si el setup está **muy fuera de contexto** y no hay **reclaim real**, el review termina en **BLOCK / no-trade** y el plan queda **descartado**.

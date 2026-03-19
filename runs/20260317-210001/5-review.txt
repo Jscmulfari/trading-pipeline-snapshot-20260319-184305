@@ -1,0 +1,5 @@
+**Error principal:** convicción alta sin trigger activo.
+
+**Mejora principal:** bajar esto a idea en espera, no setup.
+
+**Regla accionable:** **sin trigger, convicción 0**; el long queda **BLOCK** hasta recuperar y sostener **75,350**.

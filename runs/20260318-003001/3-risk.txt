@@ -1,0 +1,1 @@
+BLOCK. Sizing: 0 USD / 0%. Motivo: invalidado por contexto; el trigger está lejos y no hay reclaim activo sobre 75,350. Sin contexto operativo, no se ejecuta.

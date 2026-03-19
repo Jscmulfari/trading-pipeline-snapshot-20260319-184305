@@ -1,0 +1,5 @@
+**Error principal:** operar sobre un flujo roto por **caída/rate limit de API**.
+
+**Mejora principal:** declarar el caso como **fallo de infraestructura/datos**, no como análisis de setup.
+
+**Regla accionable:** si la **API no está operativa**, el riesgo queda **bloqueado automáticamente** y no se reanuda nada hasta contar con **datos verificables completos**.

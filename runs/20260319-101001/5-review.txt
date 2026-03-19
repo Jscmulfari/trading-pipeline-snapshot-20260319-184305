@@ -1,0 +1,5 @@
+**Error principal:** seguir incluyendo Execution cuando el long sigue **inválido por contexto**.
+
+**Mejora principal:** cerrar el review en la invalidez actual y no arrastrar más el plan viejo.
+
+**Regla accionable:** si BTC sigue **lejos**, no hay **reclaim** y el long está **inválido por contexto**, el flujo termina en **BLOCK / no-trade** sin Execution.

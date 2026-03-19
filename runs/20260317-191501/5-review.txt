@@ -1,0 +1,5 @@
+**Error principal:** insistir con sesgo de squeeze sobre un long todavía inexistente.
+
+**Mejora principal:** dejar de debatir el caso hasta que el trigger esté cerca o activo.
+
+**Regla accionable:** mientras no haya **reclaim + defensa de 75,350**, se elimina el long del plan activo y no se vuelve a argumentar.

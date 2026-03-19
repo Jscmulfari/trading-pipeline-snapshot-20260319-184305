@@ -1,0 +1,5 @@
+**Error principal:** seguir proyectando Execution para un trade que **no aplica ahora**.
+
+**Mejora principal:** cortar el flujo donde ya está clara la decisión.
+
+**Regla accionable:** si el trade **no aplica ahora**, el review termina en **BLOCK / no-trade** sin Execution.

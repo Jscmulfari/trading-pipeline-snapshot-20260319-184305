@@ -1,0 +1,9 @@
+**Setup:** no-trade
+
+- **Entry:** no long aquí; solo reactivar si recupera y sostiene **75.3k**
+- **Invalidación:** mientras siga bajo **75.3k**, el setup long previo no vale
+- **TP:** N/A
+- **Convicción:** alta
+
+**Escenario base:** reclaim **invalidado**.
+Precio en **74,356**, sesgo **neutral-bajista**, muy por debajo del trigger. Sin confirmación, no hay ventaja. Esperar nueva estructura.

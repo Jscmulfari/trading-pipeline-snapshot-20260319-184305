@@ -1,0 +1,5 @@
+**Error principal:** seguir manteniendo Execution cuando el cuadro sigue siendo **no long**.
+
+**Mejora principal:** cerrar el review en Risk y no seguir proyectando un plan muerto.
+
+**Regla accionable:** si el cuadro sigue igual y **no hay reclaim real**, el flujo termina en **BLOCK / no-trade** sin Execution.

@@ -1,0 +1,5 @@
+**Error principal:** seguir manteniendo Execution cuando **sigue igual** y no hay long válido.
+
+**Mejora principal:** cerrar el review en el mismo punto donde ya está el no-trade.
+
+**Regla accionable:** si **75,350** no vuelve como **reclaim real**, el flujo termina en **BLOCK / no-trade** sin Execution.

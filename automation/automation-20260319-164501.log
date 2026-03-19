@@ -1,0 +1,54 @@
+⚠️ API rate limit reached. Please try again later.
+⚠️ API rate limit reached. Please try again later.
+⚠️ API rate limit reached. Please try again later.
+⚠️ API rate limit reached. Please try again later.
+⚠️ API rate limit reached. Please try again later.
+RUN_DIR=/root/.openclaw/workspace/trading-pipeline/runs/20260319-164501
+{
+  "ts": 1773938768196,
+  "trigger": {
+    "symbol": "BTCUSDT",
+    "supportedSymbols": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT",
+      "BNBUSDT",
+      "ZECUSDT"
+    ],
+    "side": "Buy",
+    "orderType": "Market",
+    "qty": "0.001",
+    "timeInForce": "IOC",
+    "positionIdx": 1,
+    "entry": 69557.5,
+    "takeProfit": 71270,
+    "stopLoss": 68550,
+    "riskTier": "balanced",
+    "tierAccepted": true,
+    "tierMinRewardRisk": 1.5,
+    "rewardRiskObserved": 1.69975186,
+    "tierDecision": "approve"
+  },
+  "payload": {
+    "category": "linear",
+    "symbol": "BTCUSDT",
+    "side": "Buy",
+    "orderType": "Market",
+    "qty": "0.001",
+    "timeInForce": "IOC",
+    "reduceOnly": false,
+    "positionIdx": 1
+  },
+  "response": {
+    "retCode": 0,
+    "retMsg": "OK",
+    "result": {
+      "orderId": "f73dec73-ec7a-42aa-bd4b-e91197b3a70c",
+      "orderLinkId": ""
+    },
+    "retExtInfo": {},
+    "time": 1773938768102
+  }
+}
+/root/.openclaw/workspace/trading-pipeline/events/events.jsonl
+FINAL=EXECUTION_PATH

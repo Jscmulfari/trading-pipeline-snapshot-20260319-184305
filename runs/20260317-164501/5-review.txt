@@ -1,0 +1,5 @@
+**Error principal:** mantener **convicción alta** cuando el mercado no activó nada.
+
+**Mejora principal:** distinguir entre **setup atractivo** y **setup operable**.
+
+**Regla accionable:** si no hay **trigger confirmado**, la convicción operativa no puede ser alta; queda **BLOCK** hasta activación real.

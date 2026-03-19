@@ -1,0 +1,5 @@
+**Error principal:** intentar justificar un long con sesgo alcista aunque el **R/R ya era objetivamente malo**.
+
+**Mejora principal:** filtrar el trade por R/R antes de desarrollar el resto del plan.
+
+**Regla accionable:** cualquier setup con **R/R < 1** queda **automáticamente bloqueado**; no se discute ejecución hasta mejorar entry, stop o TP.

@@ -1,0 +1,5 @@
+**Error principal:** seguir arrastrando un plan de **Execution** cuando todavía **no hay setup activo**.
+
+**Mejora principal:** separar por completo **rebote** de **reclaim válido**; el primero no activa trade.
+
+**Regla accionable:** mientras **75,350 no sea recuperado y sostenido**, el caso queda en **BLOCK / no-trade** y **no se redacta Execution**.

@@ -1,0 +1,5 @@
+**Error principal:** seguir escribiendo Execution cuando el precio **se aleja otra vez** y no hay trade.
+
+**Mejora principal:** cortar el flujo en cuanto el contexto vuelve a empeorar.
+
+**Regla accionable:** si el precio **se aleja otra vez**, el sesgo sigue **bajista** y el trigger queda **muy lejos**, el review termina en **BLOCK / no-trade** sin Execution.

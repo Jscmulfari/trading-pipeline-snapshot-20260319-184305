@@ -1,0 +1,5 @@
+**Error principal:** seguir describiendo ejecución futura de un long que **no existe**.
+
+**Mejora principal:** recortar el flujo cuando el setup ya está descartado por contexto.
+
+**Regla accionable:** si el trigger está **demasiado lejos** y el trade está **BLOCK**, no se redacta plan de ejecución; el caso termina en **no-trade**.

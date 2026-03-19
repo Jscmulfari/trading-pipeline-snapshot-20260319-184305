@@ -1,0 +1,5 @@
+**Error principal:** convicción alta en un trade que tú mismo defines como **no activo ahora**.
+
+**Mejora principal:** dejar de mezclar “buen plan teórico” con decisión operativa actual.
+
+**Regla accionable:** si el trade está **no activo ahora**, el output debe quedar en **sin setup / convicción 0 / BLOCK**, sin adornarlo con calidad teórica.

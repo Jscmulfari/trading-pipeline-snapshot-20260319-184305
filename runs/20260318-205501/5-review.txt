@@ -1,0 +1,5 @@
+**Error principal:** seguir mezclando “buen setup en papel” con un trade **inválido ahora**.
+
+**Mejora principal:** dejar solo la realidad operativa actual y eliminar Execution.
+
+**Regla accionable:** si el trade está **inválido ahora**, el review se cierra en **BLOCK / no-trade** y no arrastra el plan teórico.

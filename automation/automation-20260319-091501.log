@@ -1,0 +1,46 @@
+BTC 70,032 | funding -0.0032% | OI 89.2k BTC.
+Sesgo: bajista; 75.3k sigue muy lejos, reclaim no existe.
+
+Setup long:
+- entry 75,350
+- stop 75,100
+- TP 76,050
+- R/R 2.8
+
+Flujo completo:
+- en papel: bueno
+- en contexto actual: inválido
+- trigger roto por distancia y estructura
+
+Conclusión: no hay setup ahora. Solo revalida si recupera y sostiene 75.3k.
+**Setup:** no-trade
+
+- **Entry:** solo si recupera y sostiene **75,350**
+- **Invalidación:** **75,100**
+- **TP:** **76,050**
+- **Convicción:** alta
+
+**Escenario base:** el mercado sigue **bajista** y **75.3k** continúa demasiado lejos.
+Sin reclaim real, **no trade**.
+BLOCK. Sizing: 0 USD / 0%. Motivo: mercado bajista y 75,350 demasiado lejos; sin reclaim real no hay trade válido.
+No ejecuto.
+
+Ejecutaría así:
+- esperar reclaim real de 75,350 o nueva estructura válida
+- confirmar entry, stop, TP y size
+- validar coincidencia 1:1 con la aprobación
+- enviar solo con trade válido; si no, bloquear
+
+Después confirmaría:
+- ejecutada o bloqueada
+- entry/fill exacto
+- size exacto
+- stop y TP activos
+- fallo real si aplica
+**Error principal:** seguir incluyendo Execution cuando el mercado sigue **bajista** y el trigger **demasiado lejos**.
+
+**Mejora principal:** terminar el flujo en la invalidez actual y dejar de reciclar el mismo plan.
+
+**Regla accionable:** si el mercado está **bajista** y **75,350** queda **demasiado lejos** sin reclaim real, el review termina en **BLOCK / no-trade** y el setup se **descarta**.
+RUN_DIR=/root/.openclaw/workspace/trading-pipeline/runs/20260319-091501
+FINAL=BLOCKED_BY_RISK

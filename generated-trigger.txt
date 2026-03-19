@@ -1,0 +1,8 @@
+Evalúa este setup long ya definido para BTCUSDT:
+- contexto: reclaim confirmado sobre nivel clave con aceptación en 5m y retest confirmado
+- setup score: 98 (preferred)\n- reward/risk estimado: 2.0\n- entry: 76136.06
+- invalidación: 75907.88
+- take profit: 76592.42
+- volatilidad: media-alta
+Quiero flujo completo.
+Generado: 2026-03-17T22:36:24.664826+00:00

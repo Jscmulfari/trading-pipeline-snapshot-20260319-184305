@@ -1,0 +1,42 @@
+{
+  "ts": 1773929468685,
+  "trigger": {
+    "symbol": "BTCUSDT",
+    "supportedSymbols": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT",
+      "BNBUSDT",
+      "ZECUSDT"
+    ],
+    "side": "Buy",
+    "orderType": "Market",
+    "qty": "0.001",
+    "timeInForce": "IOC",
+    "positionIdx": 1,
+    "entry": 0,
+    "takeProfit": 71310,
+    "stopLoss": 71220,
+    "riskTier": "balanced"
+  },
+  "payload": {
+    "category": "linear",
+    "symbol": "BTCUSDT",
+    "side": "Buy",
+    "orderType": "Market",
+    "qty": "0.001",
+    "timeInForce": "IOC",
+    "reduceOnly": false,
+    "positionIdx": 1
+  },
+  "response": {
+    "retCode": 0,
+    "retMsg": "OK",
+    "result": {
+      "orderId": "7d1e936e-ac77-42f2-8d1c-4e27ff14ddf2",
+      "orderLinkId": ""
+    },
+    "retExtInfo": {},
+    "time": 1773929468597
+  }
+}

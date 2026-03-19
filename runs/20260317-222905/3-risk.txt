@@ -1,0 +1,1 @@
+BLOCK. Sizing: 0 USD / 0%. Motivo: setup fuera de contexto; BTC 74,384, muy lejos del trigger 76,136.06. No se persigue precio ni se aprueba un nivel roto por distancia temporal/contextual.

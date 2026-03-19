@@ -1,0 +1,5 @@
+**Error principal:** la confirmación sigue demasiado vaga: “aceptación limpia” no es un criterio ejecutable.
+
+**Mejora principal:** definir una activación objetiva sobre 75,350 y bajar convicción mientras siga en rango sucio.
+
+**Regla accionable:** si el trigger depende de “reclaim/aceptación”, debe quedar escrito con condición exacta; si no puede medirse, queda **BLOCK** aunque el R/R dé.

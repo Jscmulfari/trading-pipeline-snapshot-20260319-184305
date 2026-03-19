@@ -1,0 +1,5 @@
+**Error principal:** intentar evaluar un trade sin datos válidos; con **API rate limit** no hay market ni strategy confiables.
+
+**Mejora principal:** separar claramente **error de datos** de **bloqueo por riesgo** para no simular análisis inexistente.
+
+**Regla accionable:** si hay **error de API / datos incompletos**, el estado es **BLOCK automático** y no se emite setup hasta recuperar **market, entry, stop y TP** válidos.

@@ -1,0 +1,52 @@
+BTC 74,012 | funding -0.0019% | OI 89.5k BTC.
+Sesgo: neutral-bajista; muy lejos de 75.3k.
+
+Setup long definido:
+- entry 75,350
+- stop 75,100
+- TP 76,050
+- R/R 2.8
+
+Flujo completo:
+- matemáticamente sirve
+- contextualmente no está activo
+- reclaim sobre 75.3k no existe ahora
+- mientras BTC siga bajo esa zona: no long
+
+Conclusión: no hay setup ahora. Solo revalida si recupera y sostiene 75.3k.
+**Setup:** no-trade
+
+- **Entry:** solo si recupera y sostiene **75,350**
+- **Invalidación:** **75,100**
+- **TP:** **76,050**
+- **Convicción:** alta
+
+**Escenario base:** buen **R/R** en papel, pero **setup no activo**.
+BTC en **74,012**, muy lejos del reclaim. Mientras siga bajo **75.3k**, **no long**.
+BLOCK.
+Sizing: 0 USD / 0%.
+
+Motivo: setup no activo. BTC 74,012, muy por debajo de 75,350. Sin reclaim y sostén arriba de 75.3k, no hay ventaja. Se bloquea.
+No ejecuto.
+
+Ejecutaría así:
+- esperar reclaim y sostén sobre 75.3k
+- confirmar entry, stop, TP y size
+- validar coincidencia 1:1 con la aprobación
+- enviar solo con setup activo; si no, bloquear
+
+Después confirmaría:
+- ejecutada o bloqueada
+- entry/fill exacto
+- size exacto
+- stop y TP activos
+- fallo real si aplica
+
+Ahora: veto operativo. No está activo.
+**Error principal:** convicción alta en un setup completamente inactivo y lejano.
+
+**Mejora principal:** alinear convicción con activación real, no con la idea original.
+
+**Regla accionable:** si el precio está **muy lejos del trigger**, la convicción debe pasar a **baja/cero** y el setup sale del radar hasta nueva activación real.
+RUN_DIR=/root/.openclaw/workspace/trading-pipeline/runs/20260317-163900
+FINAL=BLOCKED_BY_RISK

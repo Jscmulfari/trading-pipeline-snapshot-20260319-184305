@@ -1,0 +1,5 @@
+**Error principal:** no cancelar formalmente un reclaim ya **invalidado por contexto**.
+
+**Mejora principal:** dejar de arrastrar niveles viejos cuando el mercado ya cambió.
+
+**Regla accionable:** si el trigger queda **muy lejos** y el contexto lo invalida, el setup se **borra del playbook**; solo se permite un **nuevo trigger vigente**.

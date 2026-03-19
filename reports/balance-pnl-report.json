@@ -1,0 +1,15 @@
+{
+  "ts": "2026-03-18T22:13:40.158975+00:00",
+  "reportType": "balance_pnl_summary",
+  "startingBalance": 100.0,
+  "currentBalance": 99.69027,
+  "realizedPnlTotal": -0.30973,
+  "previousDayPnl": 0.0,
+  "trackedTrades": 8,
+  "successfulCloseCount": 4,
+  "failedCloseCount": 3,
+  "pendingCloseCount": 1,
+  "wins": 2,
+  "losses": 1,
+  "winRate": 50.0
+}

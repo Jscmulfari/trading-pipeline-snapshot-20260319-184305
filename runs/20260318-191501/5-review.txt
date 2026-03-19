@@ -1,0 +1,5 @@
+**Error principal:** seguir escribiendo Execution para un long que **no aplica ahora**.
+
+**Mejora principal:** simplificar el flujo y terminarlo en **BLOCK** cuando el contexto invalida el setup.
+
+**Regla accionable:** si el trade **no aplica ahora**, no se define Execution futura; el caso se cierra en **no-trade / BLOCK**.

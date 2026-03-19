@@ -1,0 +1,5 @@
+# periodic balance and pnl every 6 hours
+0 */6 * * * cd /root/.openclaw/workspace/trading-pipeline && ./send-ntfy-report.sh >> ./reports/report-cron.log 2>&1
+
+# previous-day pnl summary at 00:05 UTC
+5 0 * * * cd /root/.openclaw/workspace/trading-pipeline && ./send-ntfy-report.sh >> ./reports/report-cron.log 2>&1

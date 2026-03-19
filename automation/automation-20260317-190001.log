@@ -1,0 +1,52 @@
+BTC 74,679 | funding -0.0057% | OI 92.5k BTC.
+Sesgo: neutral, con potencial squeeze alcista; aún bajo 75.3k.
+
+Setup long:
+- entry 75,350
+- stop 75,100
+- TP 76,050
+- R/R 2.8
+
+Flujo completo:
+- bueno en papel
+- no activo ahora
+- falta reclaim real + defensa sobre 75.3k
+- funding negativo + OI alto suman, pero no confirman
+
+Conclusión: no hay setup ahora. Solo valida si recupera y sostiene 75.3k.
+**Setup:** no-trade
+
+- **Entry:** solo si recupera y sostiene **75,350**
+- **Invalidación:** **75,100**
+- **TP:** **76,050**
+- **Convicción:** alta
+
+**Escenario base:** setup **bueno en papel**, pero **no activo**.
+Funding negativo + OI alto suman al squeeze, pero mientras siga bajo **75.3k**, **no long**.
+BLOCK.
+Sizing: 0 USD / 0%.
+
+Motivo: no activo. Mientras BTC siga bajo 75,350, no hay reclaim ni trigger válido. Buen setup en papel no basta.
+No ejecuto.
+
+Ejecutaría así:
+- esperar reclaim sobre 75,350
+- confirmar entry, stop, TP y size
+- validar coincidencia 1:1 con la aprobación
+- enviar solo con trigger válido; si no, bloquear
+
+Después confirmaría:
+- ejecutada o bloqueada
+- entry/fill exacto
+- size exacto
+- stop y TP activos
+- fallo real si aplica
+
+Ahora: veto operativo. Buen setup en papel no basta.
+**Error principal:** seguir llamando “setup” a algo que no está activo.
+
+**Mejora principal:** moverlo de plan operativo a **watchlist** hasta reclaim real.
+
+**Regla accionable:** si BTC está **bajo 75,350**, el long no existe; queda **watchlist + BLOCK** hasta **reclaim y sostén confirmado**.
+RUN_DIR=/root/.openclaw/workspace/trading-pipeline/runs/20260317-190001
+FINAL=BLOCKED_BY_RISK

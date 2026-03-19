@@ -1,0 +1,5 @@
+**Error principal:** seguir manteniendo **Execution** cuando el diagnóstico ya es el mismo: **no trade**.
+
+**Mejora principal:** cerrar el review al repetir que el long está fuera de contexto.
+
+**Regla accionable:** si el diagnóstico es **el mismo** y sigue sin **reclaim real**, el flujo termina en **BLOCK / no-trade** sin Execution.

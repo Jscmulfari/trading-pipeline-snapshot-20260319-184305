@@ -1,0 +1,25 @@
+{
+  "ts": "2026-03-18T22:26:50.678Z",
+  "syncedCount": 1,
+  "reconciledCount": 1,
+  "preservedLevelsCount": 1,
+  "confirmedClosedCount": 0,
+  "trades": [
+    {
+      "tradeId": "94620d32-4965-4370-b03c-965bb7d4dd64",
+      "orderId": "94620d32-4965-4370-b03c-965bb7d4dd64",
+      "symbol": "BTCUSDT",
+      "side": "Buy",
+      "entry": 71002.5,
+      "takeProfit": 71310,
+      "stopLoss": 71220,
+      "qty": 0.001,
+      "positionIdx": 1,
+      "status": "OPEN",
+      "source": "bybit-demo-order",
+      "openedAt": "2026-03-18T22:26:49.672Z",
+      "riskTier": "balanced",
+      "syncedAt": "2026-03-18T22:26:49.955Z"
+    }
+  ]
+}

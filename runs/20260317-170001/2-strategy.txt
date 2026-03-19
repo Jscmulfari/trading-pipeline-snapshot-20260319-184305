@@ -1,0 +1,9 @@
+**Setup:** no-trade
+
+- **Entry:** solo si recupera y sostiene **75,350**
+- **Invalidación:** **75,100**
+- **TP:** **76,050**
+- **Convicción:** alta
+
+**Escenario base:** puede haber squeeze por **OI alto + funding negativo**, pero **sin reclaim no hay trade**.
+BTC en **74,158**; mientras siga bajo **75.3k**, el long **no está activo**.

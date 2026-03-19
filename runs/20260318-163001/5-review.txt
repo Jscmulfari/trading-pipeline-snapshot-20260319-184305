@@ -1,0 +1,5 @@
+**Error principal:** no hay base operativa porque faltan **datos operables del setup**.
+
+**Mejora principal:** registrar esto como **bloqueo por disponibilidad de datos**, no como análisis de trade.
+
+**Regla accionable:** con **rate limit** y sin datos operables, el flujo queda **BLOCK automático** hasta recuperar información verificable completa.

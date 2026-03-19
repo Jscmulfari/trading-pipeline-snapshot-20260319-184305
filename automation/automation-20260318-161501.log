@@ -1,0 +1,23 @@
+⚠️ API rate limit reached. Please try again later.
+⚠️ API rate limit reached. Please try again later.
+BLOCK. Sizing: 0 USD / 0%. Motivo: error de API; sin parámetros de setup verificables, se bloquea.
+No ejecuto.
+
+Ejecutaría así:
+- resolver el error de API
+- confirmar símbolo, entry, stop, TP y size
+- validar coincidencia 1:1 con la aprobación
+- enviar solo con parámetros verificables; si no, bloquear
+
+Después confirmaría:
+- ejecutada o bloqueada
+- niveles exactos y size
+- stop y TP activos
+- fallo real o error de API si aplica
+**Error principal:** querer sostener el flujo con **parámetros no verificables** por error de API.
+
+**Mejora principal:** clasificarlo explícitamente como **fallo de verificación**, no como análisis de trade.
+
+**Regla accionable:** si los parámetros del setup no son **verificables**, el caso queda **BLOCK por verificación** hasta resolver la API y revalidar todo.
+RUN_DIR=/root/.openclaw/workspace/trading-pipeline/runs/20260318-161501
+FINAL=BLOCKED_BY_RISK

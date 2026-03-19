@@ -1,0 +1,5 @@
+**Error principal:** intentar mantener un flujo operativo sin datos verificables por **rate limit/API error**.
+
+**Mejora principal:** convertir esto en estado explícito de **fallo de datos**, no de evaluación de trade.
+
+**Regla accionable:** ante **API error o rate limit**, el proceso pasa a **BLOCK por integridad de datos** y no se retoma hasta validar **market + setup completos**.

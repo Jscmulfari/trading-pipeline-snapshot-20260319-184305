@@ -1,0 +1,5 @@
+**Error principal:** seguir manteniendo vivo un long **fuera de contexto**.
+
+**Mejora principal:** sacarlo del plan y dejar solo la conclusión actual: no hay trade.
+
+**Regla accionable:** si un setup está **fuera de contexto**, se **elimina del flujo operativo**; no queda como condición pendiente.

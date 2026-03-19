@@ -1,0 +1,5 @@
+**Error principal:** seguir presentando como “plan” algo que ahora mismo no tiene trigger.
+
+**Mejora principal:** simplificar: no setup actual, solo condición futura.
+
+**Regla accionable:** si el reclaim no está activo, el documento debe decir **“sin setup actual”**; el plan numérico queda en espera y fuera de ejecución.

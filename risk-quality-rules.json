@@ -1,0 +1,17 @@
+{
+  "version": 3,
+  "riskQuality": {
+    "maxRiskPerTradePct": 1.0,
+    "minPositionSize": 0.001,
+    "blockIfRiskRewardBelow": 1.5,
+    "blockIfInvalidationMissing": true,
+    "blockIfTakeProfitMissing": true,
+    "blockIfConfirmationMissing": true,
+    "blockIfSizingMissing": true,
+    "requireApproveKeyword": true,
+    "preferredMaxOpenRiskPct": 3,
+    "allowOneBorderlineSetupIfConfirmationStrong": true,
+    "borderlineRewardRiskFloor": 1.35,
+    "requireReducedSizeOnBorderline": true
+  }
+}

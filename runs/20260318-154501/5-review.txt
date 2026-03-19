@@ -1,0 +1,5 @@
+**Error principal:** no hay setup revisable; estás ante un **fallo de datos por rate limit**.
+
+**Mejora principal:** etiquetar el caso como **sin análisis disponible**, no como trade normal bloqueado.
+
+**Regla accionable:** si faltan datos por **rate limit**, queda **BLOCK por datos**, y no se permite ninguna evaluación ni ejecución hasta tener **setup completo y verificable**.

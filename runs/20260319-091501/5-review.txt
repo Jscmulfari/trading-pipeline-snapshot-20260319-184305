@@ -1,0 +1,5 @@
+**Error principal:** seguir incluyendo Execution cuando el mercado sigue **bajista** y el trigger **demasiado lejos**.
+
+**Mejora principal:** terminar el flujo en la invalidez actual y dejar de reciclar el mismo plan.
+
+**Regla accionable:** si el mercado está **bajista** y **75,350** queda **demasiado lejos** sin reclaim real, el review termina en **BLOCK / no-trade** y el setup se **descarta**.

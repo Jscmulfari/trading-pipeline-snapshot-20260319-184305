@@ -1,0 +1,32 @@
+{
+  "BTCUSDT": {
+    "minRewardRisk": 1.5,
+    "preferredVolatility": ["media", "media-alta"],
+    "requiredSignals": ["reclaim", "acceptance", "oi alto pero sano"],
+    "allowedTriggerTypes": ["breakout", "reclaim", "continuation"]
+  },
+  "ETHUSDT": {
+    "minRewardRisk": 1.5,
+    "preferredVolatility": ["media"],
+    "requiredSignals": ["breakout", "retest", "funding limpio"],
+    "allowedTriggerTypes": ["breakout", "continuation", "mean_reversion"]
+  },
+  "SOLUSDT": {
+    "minRewardRisk": 1.7,
+    "preferredVolatility": ["alta", "media-alta"],
+    "requiredSignals": ["sweep", "acceptance", "liquidity"],
+    "allowedTriggerTypes": ["sweep", "breakout", "continuation"]
+  },
+  "BNBUSDT": {
+    "minRewardRisk": 1.45,
+    "preferredVolatility": ["media"],
+    "requiredSignals": ["retest", "acceptance"],
+    "allowedTriggerTypes": ["reclaim", "continuation", "mean_reversion"]
+  },
+  "ZECUSDT": {
+    "minRewardRisk": 1.7,
+    "preferredVolatility": ["alta"],
+    "requiredSignals": ["breakout", "close above", "oi en expansión"],
+    "allowedTriggerTypes": ["breakout", "sweep", "mean_reversion"]
+  }
+}

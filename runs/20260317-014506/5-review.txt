@@ -1,0 +1,5 @@
+**Error principal:** mezclar análisis útil con un “trigger/comando” dentro del flujo; ensucia el plan y deja la invalidación aún demasiado contextual.
+
+**Mejora principal:** separar plantilla de análisis y plan operativo, y exigir niveles numéricos antes de pasar de “sesgo” a “setup”.
+
+**Regla accionable:** si **entry, stop/invalidación y TP no están definidos en números**, el trade queda **BLOCK** y no puede avanzar a ejecución.

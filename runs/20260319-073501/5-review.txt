@@ -1,0 +1,5 @@
+**Error principal:** seguir arrastrando un setup y una Execution para algo con trigger **lejísimos** y sin reclaim.
+
+**Mejora principal:** cancelar el plan viejo y dejar de usar sus niveles como referencia operativa actual.
+
+**Regla accionable:** si el trigger está **lejísimos** y no existe reclaim, el setup se **descarta**; el review termina en **BLOCK / no-trade** sin Execution.

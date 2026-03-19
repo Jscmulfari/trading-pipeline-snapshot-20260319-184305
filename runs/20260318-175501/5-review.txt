@@ -1,0 +1,5 @@
+**Error principal:** seguir revisando un trigger que ya está **roto por contexto**.
+
+**Mejora principal:** cerrar el caso y eliminar la expectativa de reclaim del plan actual.
+
+**Regla accionable:** si el trigger está **roto por contexto** y **nada cambia**, el setup se **archiva** y deja de revisarse hasta nuevo contexto.

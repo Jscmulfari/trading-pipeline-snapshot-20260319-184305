@@ -1,0 +1,5 @@
+**Error principal:** seguir manteniendo Execution cuando el diagnóstico sigue siendo **no trade**.
+
+**Mejora principal:** cerrar el review al repetir “hay rebote, pero no reclaim real”.
+
+**Regla accionable:** si hay **rebote** pero no **reclaim real de 75,350**, el flujo termina en **BLOCK / no-trade** y no incluye Execution.

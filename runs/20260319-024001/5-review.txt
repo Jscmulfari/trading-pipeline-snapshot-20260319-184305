@@ -1,0 +1,5 @@
+**Error principal:** seguir incluyendo Execution cuando ni siquiera hay **trigger válido**.
+
+**Mejora principal:** cortar el review en el factor decisivo: sin reclaim, no hay trade.
+
+**Regla accionable:** si **no hay trigger válido**, el flujo termina en **BLOCK / no-trade** sin Execution.

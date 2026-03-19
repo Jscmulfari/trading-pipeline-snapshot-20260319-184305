@@ -1,0 +1,16 @@
+No ejecuto.
+
+Ejecutaría así:
+- verificar trigger activo y estructura válida
+- confirmar entry, stop, TP y size
+- validar coincidencia 1:1 con la aprobación
+- enviar solo si hay setup ejecutable
+
+Después confirmaría:
+- ejecutada o no
+- precio exacto
+- size exacto
+- stop y TP activos
+- fallo real si aplica
+
+Ahora: veto operativo. Reclaim invalidado; no hay trade.

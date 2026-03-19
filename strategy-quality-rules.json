@@ -1,0 +1,44 @@
+{
+  "version": 2,
+  "strategyQuality": {
+    "requireExplicitBias": true,
+    "requireExplicitEntry": true,
+    "requireExplicitInvalidation": true,
+    "requireExplicitTakeProfit": true,
+    "requireConfirmationKeywords": [
+      "reclaim confirmado",
+      "aceptación en 5m",
+      "acceptance in 5m",
+      "aceptación",
+      "acceptance",
+      "confirmado",
+      "breakout confirmado",
+      "retest confirmado",
+      "close above",
+      "close below"
+    ],
+    "rejectKeywords": [
+      "sin confirmación",
+      "duda",
+      "chop",
+      "rango sucio",
+      "setup débil",
+      "setup debil"
+    ],
+    "minRewardRisk": 1.8,
+    "preferredRewardRisk": 2.2,
+    "requireContextFields": [
+      "contexto",
+      "volatilidad"
+    ],
+    "informativeOutputFields": [
+      "bias",
+      "entry",
+      "invalidación",
+      "take profit",
+      "reward/risk",
+      "motivo",
+      "condición de cancelación"
+    ]
+  }
+}

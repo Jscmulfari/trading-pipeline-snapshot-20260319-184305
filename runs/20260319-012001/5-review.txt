@@ -1,0 +1,5 @@
+**Error principal:** seguir incluyendo Execution cuando el cuadro es el mismo y sigue siendo **no trade**.
+
+**Mejora principal:** hacer el flujo más corto y terminarlo en Risk.
+
+**Regla accionable:** si el cuadro sigue **igual** y no hay reclaim, el review termina en **BLOCK / no-trade** sin Execution.

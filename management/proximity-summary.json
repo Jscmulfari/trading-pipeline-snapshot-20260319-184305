@@ -1,0 +1,10 @@
+{
+  "ts": "2026-03-18T23:35:00.091526+00:00",
+  "events": 1,
+  "nearTakeProfitCount": 1,
+  "nearStopLossCount": 0,
+  "latestTradeId": "scenario-trade-1",
+  "latestSymbol": "BTCUSDT",
+  "latestNearTakeProfit": true,
+  "latestNearStopLoss": false
+}

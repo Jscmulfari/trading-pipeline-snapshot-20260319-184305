@@ -1,0 +1,5 @@
+**Error principal:** seguir escribiendo Execution cuando un cambio menor de funding **no cambia la decisión**.
+
+**Mejora principal:** centrar el flujo en el punto decisivo y cortar el resto.
+
+**Regla accionable:** si un dato secundario **no cambia el no-trade**, el review termina en **BLOCK** sin Execution.

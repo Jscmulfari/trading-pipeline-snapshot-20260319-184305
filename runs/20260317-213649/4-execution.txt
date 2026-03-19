@@ -1,0 +1,14 @@
+No ejecuto.
+
+Ejecutaría así:
+- definir entry, stop, TP y size exactos
+- verificar que el riesgo quede realmente acotado
+- validar coincidencia 1:1 con la aprobación
+- enviar solo con niveles claros; si no, bloquear
+
+Después confirmaría:
+- ejecutada o bloqueada
+- nivel de entry/fill exacto
+- size exacto
+- stop y TP activos
+- fallo real si aplica

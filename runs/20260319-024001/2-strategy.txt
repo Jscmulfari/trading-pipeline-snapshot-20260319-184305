@@ -1,0 +1,9 @@
+**Setup:** no-trade
+
+- **Entry:** solo si recupera y sostiene **75,350**
+- **Invalidación:** **75,100**
+- **TP:** **76,050**
+- **Convicción:** alta
+
+**Escenario base:** funding más positivo incluso empeora la idea de long reactivo sin trigger.
+Mientras **75.3k** no vuelva como reclaim, **no trade**.

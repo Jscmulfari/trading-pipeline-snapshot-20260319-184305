@@ -1,0 +1,9 @@
+{
+  "updatedAt": "2026-03-19T18:31:02.188937+00:00",
+  "eventsSeen": 361,
+  "notificationsWritten": 8,
+  "deliveryMode": "runtime-readable-outbox",
+  "pushToDiscordChatAvailable": false,
+  "failurePoint": "Discord push requires a native messaging tool not exposed in this runtime",
+  "closestWorkingMechanism": "events -> notification outbox files readable from current runtime"
+}

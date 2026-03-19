@@ -1,0 +1,5 @@
+**Error principal:** no hay revisión posible porque los **datos no están disponibles**.
+
+**Mejora principal:** tratarlo como **fallo de disponibilidad de datos**, no como caso de trading.
+
+**Regla accionable:** si los datos están **no disponibles** por rate limit, el flujo queda **BLOCK por datos** y no avanza hasta recuperar un setup claro y verificable.

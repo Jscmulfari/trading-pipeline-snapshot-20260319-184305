@@ -1,0 +1,5 @@
+**Error principal:** seguir dejando una Execution para algo que tú mismo dices que **no existe**.
+
+**Mejora principal:** eliminar por completo la narrativa de squeeze y cerrar el caso en la invalidez actual.
+
+**Regla accionable:** si **sin reclaim real de 75,350 no existe el long**, el review termina en **BLOCK / no-trade** sin Execution.

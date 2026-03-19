@@ -1,0 +1,5 @@
+**Error principal:** seguir manteniendo una sección de Execution sin **activación real**.
+
+**Mejora principal:** cortar el flujo en cuanto el trade queda en no-trade.
+
+**Regla accionable:** si no hay **activación real**, el review termina en **BLOCK**; no se define Execution condicional.

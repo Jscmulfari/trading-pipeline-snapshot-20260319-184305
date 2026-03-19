@@ -1,0 +1,5 @@
+**Error principal:** seguir llamando setup a algo que **no existe operativamente**.
+
+**Mejora principal:** quitarlo del flujo y dejar de actualizar sus niveles.
+
+**Regla accionable:** si el trade **no existe operativamente**, se **borra del plan actual**; no se mantiene en espera.

@@ -1,0 +1,5 @@
+**Error principal:** no cancelar el setup pese a que el precio ya se alejó del trigger.
+
+**Mejora principal:** pasar de “no activo” a “descartado por contexto” cuando la distancia ya invalida la vigilancia.
+
+**Regla accionable:** si el precio se aleja claramente del trigger y no hay reclaim vigente, el setup se **cancela**; no queda en espera indefinida.

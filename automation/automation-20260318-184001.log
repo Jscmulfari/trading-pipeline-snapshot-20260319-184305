@@ -1,0 +1,72 @@
+BTC 71,606 | funding +0.0061% | OI 86.6k BTC.
+Sesgo: neutral-bajista; 75.3k sigue lejos, reclaim no existe ahora.
+
+Setup long:
+- entry 75,350
+- stop 75,100
+- TP 76,050
+- R/R 2.8
+
+Flujo completo:
+- en papel: bueno
+- en mercado actual: inválido
+- trigger operativo roto por contexto
+
+Conclusión: no hay setup ahora. Solo revalida si recupera y sostiene 75.3k.
+**Setup:** no-trade
+
+- **Entry:** solo si recupera y sostiene **75,350**
+- **Invalidación:** **75,100**
+- **TP:** **76,050**
+- **Convicción:** alta
+
+**Escenario base:** no cambió nada relevante: **75.3k sigue lejos** y el reclaim **no existe**.
+Por ahora, **no long**.
+⚠️ API rate limit reached. Please try again later.
+⚠️ API rate limit reached. Please try again later.
+**Error principal:** mezclar un diagnóstico válido con un flujo roto por **API rate limit** en Risk/Execution.
+
+**Mejora principal:** cortar el reporte en cuanto fallen módulos críticos y marcarlo como **bloqueado por datos/sistema**.
+
+**Regla accionable:** si **Risk** o **Execution** fallan por API/rate limit, el caso queda **BLOCK técnico** y no se completa el flujo hasta restaurar datos/servicio.
+RUN_DIR=/root/.openclaw/workspace/trading-pipeline/runs/20260318-184001
+{
+  "ts": 1773859269348,
+  "trigger": {
+    "symbol": "BTCUSDT",
+    "supportedSymbols": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT",
+      "BNBUSDT",
+      "ZECUSDT"
+    ],
+    "side": "Buy",
+    "orderType": "Market",
+    "qty": "0.001",
+    "timeInForce": "IOC",
+    "positionIdx": 1
+  },
+  "payload": {
+    "category": "linear",
+    "symbol": "BTCUSDT",
+    "side": "Buy",
+    "orderType": "Market",
+    "qty": "0.001",
+    "timeInForce": "IOC",
+    "reduceOnly": false,
+    "positionIdx": 1
+  },
+  "response": {
+    "retCode": 0,
+    "retMsg": "OK",
+    "result": {
+      "orderId": "f7dbf41a-8c20-45b8-9a6b-686745868a4b",
+      "orderLinkId": ""
+    },
+    "retExtInfo": {},
+    "time": 1773859269245
+  }
+}
+/root/.openclaw/workspace/trading-pipeline/events/events.jsonl
+FINAL=EXECUTION_PATH

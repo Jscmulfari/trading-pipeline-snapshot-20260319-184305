@@ -1,0 +1,5 @@
+**Error principal:** seguir tratando como vigente un long ya **fuera de contexto**.
+
+**Mejora principal:** cerrar ese plan por completo y dejar de usar sus niveles hasta que aparezca una estructura nueva.
+
+**Regla accionable:** si el mercado queda **demasiado lejos del trigger**, el setup se **cancela**, no se “espera”; cualquier reentrada exige **reanálisis desde cero**.

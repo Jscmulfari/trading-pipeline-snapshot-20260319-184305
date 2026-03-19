@@ -1,0 +1,5 @@
+**Error principal:** seguir manteniendo un plan de Execution para un setup **inválido por contexto**.
+
+**Mejora principal:** cancelar definitivamente ese long y dejar de arrastrar sus niveles en cada review.
+
+**Regla accionable:** si el setup está **inválido por contexto** y el trigger queda **muy lejos**, el flujo termina en **BLOCK / no-trade** y el plan se **descarta** hasta un setup nuevo.

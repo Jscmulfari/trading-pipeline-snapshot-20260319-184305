@@ -1,0 +1,5 @@
+**Error principal:** mantener un plan de ejecución para un long ya **invalidado por contexto**.
+
+**Mejora principal:** terminar el flujo cuando la conclusión ya es **no trade**.
+
+**Regla accionable:** si el setup está **invalidado por contexto**, no se define **Execution**; el caso se cierra en **BLOCK / no-trade**.

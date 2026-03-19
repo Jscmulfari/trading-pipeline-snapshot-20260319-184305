@@ -1,0 +1,8 @@
+# slow mode: no open position
+*/10 * * * * cd /root/.openclaw/workspace/trading-pipeline && ./monitor-bybit-demo.sh >> ./management/monitor-cron.log 2>&1 && ./dynamic-polling.py >> ./management/monitor-cron.log 2>&1 && ./rate-limit-watch.py >> ./management/monitor-cron.log 2>&1
+
+# fast mode practical example: with open position
+* * * * * cd /root/.openclaw/workspace/trading-pipeline && ./monitor-bybit-demo.sh >> ./management/monitor-fast.log 2>&1 && ./dynamic-polling.py >> ./management/monitor-fast.log 2>&1 && ./rate-limit-watch.py >> ./management/monitor-fast.log 2>&1
+
+# urgent mode practical example: near SL/TP
+* * * * * cd /root/.openclaw/workspace/trading-pipeline && ./monitor-bybit-demo.sh >> ./management/monitor-urgent.log 2>&1 && sleep 20 && ./monitor-bybit-demo.sh >> ./management/monitor-urgent.log 2>&1 && sleep 20 && ./monitor-bybit-demo.sh >> ./management/monitor-urgent.log 2>&1 && ./dynamic-polling.py >> ./management/monitor-urgent.log 2>&1 && ./rate-limit-watch.py >> ./management/monitor-urgent.log 2>&1

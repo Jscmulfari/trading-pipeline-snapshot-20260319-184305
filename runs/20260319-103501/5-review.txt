@@ -1,0 +1,5 @@
+**Error principal:** seguir manteniendo **Execution** cuando “nada cambia” y sigue sin haber trade.
+
+**Mejora principal:** terminar el review en cuanto confirmas el mismo diagnóstico.
+
+**Regla accionable:** si **75,350** sigue lejos y sin **reclaim**, el flujo termina en **BLOCK / no-trade** sin Execution.

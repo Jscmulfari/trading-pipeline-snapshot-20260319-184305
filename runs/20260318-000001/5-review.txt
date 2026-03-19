@@ -1,0 +1,5 @@
+**Error principal:** seguir monitoreando como operativo un setup ya demasiado lejano.
+
+**Mejora principal:** cerrar el plan y exigir nueva estructura, en vez de esperar indefinidamente el mismo trigger.
+
+**Regla accionable:** si el setup queda **muy lejos de activarse**, pasa de **BLOCK** a **descartado**; solo vuelve con **nuevo análisis**.

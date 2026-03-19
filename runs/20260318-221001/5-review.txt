@@ -1,0 +1,5 @@
+**Error principal:** seguir escribiendo Execution para un long que **no aplica**.
+
+**Mejora principal:** cerrar el flujo apenas confirmas que el precio se aleja y sigue sin reclaim.
+
+**Regla accionable:** si el long **no aplica**, el review termina en **BLOCK / no-trade** y no se detalla cómo se ejecutaría después.

@@ -1,0 +1,9 @@
+{
+  "ts": "2026-03-18T21:22:38.231167+00:00",
+  "trackingRealizedPnlTotal": 0.02,
+  "reportRealizedPnlTotal": 0.02,
+  "consistent": true,
+  "successfulCloseCount": 2,
+  "failedCloseCount": 3,
+  "pendingCloseCount": 1
+}

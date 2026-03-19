@@ -1,0 +1,5 @@
+**Error principal:** seguir incluyendo Execution cuando el rebote **no cambia nada** y sigue siendo no-long.
+
+**Mejora principal:** cerrar el review al confirmar que el contexto sigue igual.
+
+**Regla accionable:** si el update **no cambia nada** y no hay reclaim, el flujo termina en **BLOCK / no-trade** sin Execution.

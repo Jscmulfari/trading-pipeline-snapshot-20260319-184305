@@ -1,0 +1,23 @@
+{
+  "symbol": "BTCUSDT",
+  "supportedSymbols": [
+    "BTCUSDT",
+    "ETHUSDT",
+    "SOLUSDT",
+    "BNBUSDT",
+    "ZECUSDT"
+  ],
+  "side": "Buy",
+  "orderType": "Market",
+  "qty": "0.001",
+  "timeInForce": "IOC",
+  "positionIdx": 1,
+  "entry": 69557.5,
+  "takeProfit": 71270,
+  "stopLoss": 68550,
+  "riskTier": "balanced",
+  "tierAccepted": true,
+  "tierMinRewardRisk": 1.5,
+  "rewardRiskObserved": 1.69975186,
+  "tierDecision": "approve"
+}

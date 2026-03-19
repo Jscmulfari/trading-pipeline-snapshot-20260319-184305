@@ -1,0 +1,5 @@
+**Error principal:** seguir dejando una Execution condicional cuando ya está claro el **no trade**.
+
+**Mejora principal:** simplificar el flujo y acabarlo en Risk.
+
+**Regla accionable:** si el contexto es **bajista**, el trigger está **lejos** y el reclaim es **inexistente**, el review termina en **BLOCK / no-trade** sin Execution.

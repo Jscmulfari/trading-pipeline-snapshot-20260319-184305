@@ -1,0 +1,5 @@
+**Error principal:** seguir incluyendo Execution cuando **no hay long válido**.
+
+**Mejora principal:** cerrar el review al confirmar que el reclaim **no existe**.
+
+**Regla accionable:** si BTC sigue **muy por debajo del trigger** y el reclaim **no existe**, el flujo termina en **BLOCK / no-trade** sin Execution.

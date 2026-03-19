@@ -1,0 +1,5 @@
+**Error principal:** seguir manteniendo una sección de Execution cuando el diagnóstico ya es **no long**.
+
+**Mejora principal:** hacer el flujo más corto y coherente: conclusión + BLOCK y termina.
+
+**Regla accionable:** si el diagnóstico final es **no long**, no se redacta **Execution**; el caso se cierra ahí.

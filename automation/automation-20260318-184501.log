@@ -1,0 +1,72 @@
+BTC 71,606 | funding +0.0061% | OI 86.6k BTC.
+Sesgo: neutral-bajista; 75.3k sigue lejos, reclaim no existe ahora.
+
+Setup long:
+- entry 75,350
+- stop 75,100
+- TP 76,050
+- R/R 2.8
+
+Flujo completo:
+- en papel: bueno
+- en mercado actual: inválido
+- trigger operativo roto por contexto
+
+Conclusión: no hay setup ahora. Solo revalida si recupera y sostiene 75.3k.
+**Setup:** no-trade
+
+- **Entry:** solo si recupera y sostiene **75,350**
+- **Invalidación:** **75,100**
+- **TP:** **76,050**
+- **Convicción:** alta
+
+**Escenario base:** sigue igual: el long está **inválido por contexto**.
+Sin reclaim real de **75.3k**, **no trade**.
+⚠️ API rate limit reached. Please try again later.
+⚠️ API rate limit reached. Please try again later.
+**Error principal:** continuar el review cuando **Risk** y **Execution** están caídos por API/rate limit.
+
+**Mejora principal:** separar “setup inválido por contexto” de “flujo incompleto por fallo técnico”.
+
+**Regla accionable:** si **Risk/Execution** no responden, el review se cierra como **incompleto por fallo técnico** y no se emite decisión operativa final adicional.
+RUN_DIR=/root/.openclaw/workspace/trading-pipeline/runs/20260318-184501
+{
+  "ts": 1773859556075,
+  "trigger": {
+    "symbol": "BTCUSDT",
+    "supportedSymbols": [
+      "BTCUSDT",
+      "ETHUSDT",
+      "SOLUSDT",
+      "BNBUSDT",
+      "ZECUSDT"
+    ],
+    "side": "Buy",
+    "orderType": "Market",
+    "qty": "0.001",
+    "timeInForce": "IOC",
+    "positionIdx": 1
+  },
+  "payload": {
+    "category": "linear",
+    "symbol": "BTCUSDT",
+    "side": "Buy",
+    "orderType": "Market",
+    "qty": "0.001",
+    "timeInForce": "IOC",
+    "reduceOnly": false,
+    "positionIdx": 1
+  },
+  "response": {
+    "retCode": 0,
+    "retMsg": "OK",
+    "result": {
+      "orderId": "c1b24e22-49cf-4777-9c4b-26cf3d37d383",
+      "orderLinkId": ""
+    },
+    "retExtInfo": {},
+    "time": 1773859555979
+  }
+}
+/root/.openclaw/workspace/trading-pipeline/events/events.jsonl
+FINAL=EXECUTION_PATH

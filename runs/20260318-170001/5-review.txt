@@ -1,0 +1,5 @@
+**Error principal:** seguir tratando como referencia viva un long que **no aplica ahora**.
+
+**Mejora principal:** sacarlo del flujo activo y dejar de condicionarte a ese nivel viejo.
+
+**Regla accionable:** si un setup **no aplica ahora** por distancia y contexto, se **elimina del plan actual**; el próximo trade debe empezar con **niveles nuevos**.

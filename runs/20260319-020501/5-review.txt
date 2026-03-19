@@ -1,0 +1,5 @@
+**Error principal:** seguir incluyendo Execution cuando **no cambia nada** y el long no aplica.
+
+**Mejora principal:** cerrar el review en Risk y eliminar el resto.
+
+**Regla accionable:** si el long **no aplica**, el flujo termina en **BLOCK / no-trade** sin Execution.

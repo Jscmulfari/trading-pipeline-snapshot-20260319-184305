@@ -1,0 +1,5 @@
+**Error principal:** seguir incluyendo Execution cuando **no existe reclaim** y no hay trade.
+
+**Mejora principal:** cerrar el review en el punto en que confirmas que el trigger sigue muerto.
+
+**Regla accionable:** si BTC sigue **muy por debajo del trigger** y el reclaim **no existe**, el flujo termina en **BLOCK / no-trade** sin Execution.

@@ -1,0 +1,5 @@
+**Error principal:** seguir manteniendo Execution y narrativa de squeeze para un setup ya **inválido**.
+
+**Mejora principal:** eliminar argumentos secundarios y cerrar el plan como cancelado.
+
+**Regla accionable:** si el contexto sigue **bajista** y el trigger está **muy lejos**, el setup se **descarta**; el review termina en **BLOCK / no-trade** sin Execution.

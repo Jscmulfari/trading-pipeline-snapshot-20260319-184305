@@ -1,0 +1,5 @@
+**Error principal:** mezclar un diagnóstico válido con un flujo roto por **API rate limit** en Risk/Execution.
+
+**Mejora principal:** cortar el reporte en cuanto fallen módulos críticos y marcarlo como **bloqueado por datos/sistema**.
+
+**Regla accionable:** si **Risk** o **Execution** fallan por API/rate limit, el caso queda **BLOCK técnico** y no se completa el flujo hasta restaurar datos/servicio.

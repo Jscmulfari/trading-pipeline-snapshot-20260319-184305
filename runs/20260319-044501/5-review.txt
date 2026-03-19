@@ -1,0 +1,5 @@
+**Error principal:** seguir incluyendo Execution cuando **no existe trigger**.
+
+**Mejora principal:** cerrar el review al confirmar que BTC sigue muy por debajo del nivel clave.
+
+**Regla accionable:** si BTC sigue **muy por debajo de 75,350** y no hay **reclaim**, el flujo termina en **BLOCK / no-trade** sin Execution.

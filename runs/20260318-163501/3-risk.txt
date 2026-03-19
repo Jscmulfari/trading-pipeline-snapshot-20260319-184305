@@ -1,0 +1,1 @@
+BLOCK. Sizing: 0 USD / 0%. Motivo: datos ausentes por rate limit; sin entry/stop/TP válidos, se bloquea.

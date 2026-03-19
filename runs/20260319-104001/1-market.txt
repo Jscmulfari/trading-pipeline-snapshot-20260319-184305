@@ -1,0 +1,15 @@
+BTC 70,355 | funding -0.0026% | OI 88.8k BTC.
+Sesgo: bajista/neutral; 75.3k sigue lejos.
+
+Setup long:
+- entry 75,350
+- stop 75,100
+- TP 76,050
+- R/R 2.8
+
+Flujo completo:
+- en papel: bueno
+- en contexto actual: inválido
+- reclaim 75.3k no existe
+
+Conclusión: no hay setup ahora. Solo revalida si recupera y sostiene 75.3k.

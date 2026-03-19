@@ -1,0 +1,5 @@
+**Error principal:** seguir planteando Execution para un long **totalmente fuera de contexto**.
+
+**Mejora principal:** dar el plan por cancelado, no “en espera”.
+
+**Regla accionable:** si el setup queda **totalmente fuera de contexto**, el review termina en **BLOCK / no-trade** sin Execution y el plan se **descarta**.

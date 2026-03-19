@@ -1,0 +1,23 @@
+⚠️ API rate limit reached. Please try again later.
+⚠️ API rate limit reached. Please try again later.
+BLOCK. Sizing: 0 USD / 0%. Motivo: sin datos del setup por rate limit; no se aprueba riesgo a ciegas.
+No ejecuto.
+
+Ejecutaría así:
+- esperar datos completos tras el rate limit
+- confirmar símbolo, entry, stop, TP y size
+- validar coincidencia 1:1 con la aprobación
+- enviar solo con setup verificable; si no, bloquear
+
+Después confirmaría:
+- ejecutada o bloqueada
+- niveles exactos y size
+- stop y TP activos
+- fallo real o rate limit si aplica
+**Error principal:** no hay setup revisable; estás ante un **fallo de datos por rate limit**.
+
+**Mejora principal:** etiquetar el caso como **sin análisis disponible**, no como trade normal bloqueado.
+
+**Regla accionable:** si faltan datos por **rate limit**, queda **BLOCK por datos**, y no se permite ninguna evaluación ni ejecución hasta tener **setup completo y verificable**.
+RUN_DIR=/root/.openclaw/workspace/trading-pipeline/runs/20260318-154501
+FINAL=BLOCKED_BY_RISK

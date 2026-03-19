@@ -1,0 +1,14 @@
+BTC 74,312 | funding mkt ahora -0.0067% | OI Binance 93.1k BTC.
+Snapshot Bybit: funding +0.0017% | OI 46,195.
+Sesgo: neutral; setup long táctico, no fuerte.
+
+Setup:
+- entry 74,317
+- stop 74,067
+- TP 74,867
+- riesgo 250
+- reward 550
+- R/R 2.2
+
+Conclusión: sí hay setup si sostiene 74,317 rápido.
+Si pierde esa zona o no hay aceptación: no long.

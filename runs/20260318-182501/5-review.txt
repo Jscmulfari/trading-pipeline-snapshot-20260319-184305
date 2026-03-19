@@ -1,0 +1,5 @@
+**Error principal:** seguir revisando un setup que continúa **inválido por contexto**.
+
+**Mejora principal:** cerrar el caso y dejar de esperar que “vuelva a ser válido”.
+
+**Regla accionable:** si **nada cambia** y el setup sigue **inválido**, se **saca del flujo** hasta que aparezca un **setup nuevo**.

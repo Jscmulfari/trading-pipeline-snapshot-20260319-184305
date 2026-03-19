@@ -1,0 +1,12 @@
+status=BLOCKED
+reason=missing_explicit_side
+side=unknown
+entry=
+invalidation=
+take_profit=
+rr=0
+confirmation=false
+ambiguous=true
+risk_ok=true
+min_rr=1.8
+trigger_file=./sample-trigger.txt

@@ -1,0 +1,5 @@
+**Error principal:** seguir incluyendo Execution cuando el long **no es válido todavía**.
+
+**Mejora principal:** distinguir claramente **rebote** de **setup activo** y terminar el flujo ahí.
+
+**Regla accionable:** si **75,350 sigue lejos** y no hay **reclaim real**, el review termina en **BLOCK / no-trade** sin Execution.

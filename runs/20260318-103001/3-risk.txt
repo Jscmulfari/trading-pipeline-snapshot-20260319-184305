@@ -1,0 +1,1 @@
+BLOCK. Sizing: 0 USD / 0%. Motivo: el trigger operativo no existe ahora; sin reclaim y defensa de 75,350 no hay trade válido.

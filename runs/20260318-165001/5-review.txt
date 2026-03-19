@@ -1,0 +1,5 @@
+**Error principal:** seguir condicionando el plan a un long ya **roto por contexto** y demasiado lejano.
+
+**Mejora principal:** cancelar ese setup por completo y no esperar su reactivación automática.
+
+**Regla accionable:** si el mercado cambia fuerte y el trigger queda **muy lejos / roto por contexto**, el setup se **descarta**; cualquier nuevo long exige **nuevo análisis completo**.

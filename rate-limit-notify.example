@@ -1,0 +1,1 @@
+Si rate-limit-watch.py detecta rateLimitDetected=true revisar /root/.openclaw/workspace/trading-pipeline/management/rate-limit-alert.json y reducir frecuencia temporalmente.

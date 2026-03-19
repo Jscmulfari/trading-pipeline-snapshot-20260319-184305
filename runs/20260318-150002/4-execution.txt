@@ -1,0 +1,13 @@
+No ejecuto.
+
+Ejecutaría así:
+- esperar datos completos tras el rate limit
+- confirmar símbolo, entry, stop, TP y size
+- validar coincidencia 1:1 con la aprobación
+- enviar solo con setup claro; si no, bloquear
+
+Después confirmaría:
+- ejecutada o bloqueada
+- niveles exactos y size
+- stop y TP activos
+- fallo real o rate limit si aplica

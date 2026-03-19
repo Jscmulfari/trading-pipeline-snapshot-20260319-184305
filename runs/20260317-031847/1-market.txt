@@ -1,0 +1,14 @@
+BTC 74,963 | funding +0.0015% | OI 89.7k BTC.
+Sesgo: alcista leve, pero sin expansión limpia sobre 75.4k ahora.
+
+Setup long propuesto: no me gusta.
+Entry 75,450 | invalidación 74,800 | TP 76,000.
+Riesgo: 650 pts.
+Reward: 550 pts.
+R/R: 0.85 — desfavorable.
+
+Conclusión: no setup bueno así planteado.
+Solo tendría sentido con:
+- mejor entrada en pullback, o
+- TP más amplio arriba de 76k, o
+- invalidación más corta con estructura clara.

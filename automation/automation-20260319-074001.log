@@ -1,0 +1,47 @@
+BTC 69,996 | funding -0.0015% | OI 87.3k BTC.
+Sesgo: bajista; 75.3k sigue muy lejos.
+
+Setup long:
+- entry 75,350
+- stop 75,100
+- TP 76,050
+- R/R 2.8
+
+Flujo completo:
+- en papel: bueno
+- en contexto actual: inválido
+- reclaim 75.3k no existe
+
+Conclusión: no hay setup ahora. Solo revalida si recupera y sostiene 75.3k.
+**Setup:** no-trade
+
+- **Entry:** solo si recupera y sostiene **75,350**
+- **Invalidación:** **75,100**
+- **TP:** **76,050**
+- **Convicción:** alta
+
+**Escenario base:** en papel el R/R sirve, pero **ahora está inválido**.
+BTC en **69,996**, sesgo **bajista**, y el reclaim de **75.3k** **no existe**.
+Mientras siga tan lejos, **no long**.
+BLOCK. Sizing: 0 USD / 0%. Motivo: en papel sirve, pero ahora está inválido; BTC 69,996, sesgo bajista y sin reclaim de 75,350. No long.
+No ejecuto.
+
+Ejecutaría así:
+- esperar reclaim real de 75,350 o nuevo setup válido
+- confirmar entry, stop, TP y size
+- validar coincidencia 1:1 con la aprobación
+- enviar solo si vuelve a ser ejecutable; si no, bloquear
+
+Después confirmaría:
+- ejecutada o bloqueada
+- entry/fill exacto
+- size exacto
+- stop y TP activos
+- fallo real si aplica
+**Error principal:** seguir mencionando el R/R y una Execution para un setup que **ahora está inválido**.
+
+**Mejora principal:** separar totalmente **“sirve en papel”** de **“sirve ahora”** y cortar el flujo cuando no sirve ahora.
+
+**Regla accionable:** si el setup está **inválido en el contexto actual**, el review termina en **BLOCK / no-trade** y el plan viejo se **descarta** hasta un setup nuevo.
+RUN_DIR=/root/.openclaw/workspace/trading-pipeline/runs/20260319-074001
+FINAL=BLOCKED_BY_RISK

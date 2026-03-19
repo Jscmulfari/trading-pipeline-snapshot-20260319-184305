@@ -1,0 +1,5 @@
+**Error principal:** seguir incluyendo Execution cuando un dato secundario **no cambia el no-trade**.
+
+**Mejora principal:** dejar solo el factor decisivo y cerrar el review.
+
+**Regla accionable:** si un cambio menor **no altera la decisión**, el flujo termina en **BLOCK / no-trade** sin Execution.

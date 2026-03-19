@@ -1,0 +1,149 @@
+{
+  "ts": "2026-03-18T04:56:32.881496+00:00",
+  "rankedSetups": [
+    {
+      "symbol": "ETHUSDT",
+      "triggerType": "breakout",
+      "score": 101,
+      "rewardRisk": 2.0,
+      "minRewardRiskSymbol": 1.8,
+      "confirmation": "breakout confirmado con retest confirmado y acceptance above",
+      "bias": "long",
+      "volatility": "media",
+      "regime": "trend",
+      "requiredSignalsMatched": 3,
+      "requiredSignals": [
+        "breakout",
+        "retest",
+        "funding limpio"
+      ],
+      "allowedTriggerTypes": [
+        "breakout",
+        "continuation",
+        "mean_reversion"
+      ],
+      "liquidationZone": "above 4025 short liquidation cluster",
+      "volumeContext": "volumen creciente",
+      "oiFundingContext": "funding limpio y oi en expansi\u00f3n",
+      "sweepTrapContext": "trapped shorts after breakout",
+      "structureHits": 3,
+      "rejected": false,
+      "tier": "preferred"
+    },
+    {
+      "symbol": "SOLUSDT",
+      "triggerType": "sweep",
+      "score": 101,
+      "rewardRisk": 2.0,
+      "minRewardRiskSymbol": 2.0,
+      "confirmation": "close above nivel clave con aceptaci\u00f3n y sweep reclaim",
+      "bias": "long",
+      "volatility": "alta",
+      "regime": "trend",
+      "requiredSignalsMatched": 2,
+      "requiredSignals": [
+        "sweep",
+        "acceptance",
+        "liquidity"
+      ],
+      "allowedTriggerTypes": [
+        "sweep",
+        "breakout",
+        "continuation"
+      ],
+      "liquidationZone": "above 183.5 liquidity pool",
+      "volumeContext": "spike de volumen",
+      "oiFundingContext": "oi alto pero sano",
+      "sweepTrapContext": "barrida de liquidez y trapped sellers",
+      "structureHits": 4,
+      "rejected": false,
+      "tier": "preferred"
+    },
+    {
+      "symbol": "BNBUSDT",
+      "triggerType": "continuation",
+      "score": 100,
+      "rewardRisk": 2.0,
+      "minRewardRiskSymbol": 1.7,
+      "confirmation": "retest confirmado con aceptaci\u00f3n en 5m",
+      "bias": "long",
+      "volatility": "media",
+      "regime": "balanced",
+      "requiredSignalsMatched": 1,
+      "requiredSignals": [
+        "retest",
+        "acceptance"
+      ],
+      "allowedTriggerTypes": [
+        "reclaim",
+        "continuation",
+        "mean_reversion"
+      ],
+      "liquidationZone": "above 614 buy stop pocket",
+      "volumeContext": "volumen creciente",
+      "oiFundingContext": "funding neutral",
+      "sweepTrapContext": "minor sweep reclaim",
+      "structureHits": 4,
+      "rejected": false,
+      "tier": "preferred"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "triggerType": "reclaim",
+      "score": 100,
+      "rewardRisk": 2.0,
+      "minRewardRiskSymbol": 1.8,
+      "confirmation": "reclaim confirmado con aceptaci\u00f3n en 5m y higher low confirmado",
+      "bias": "long",
+      "volatility": "media-alta",
+      "regime": "trend",
+      "requiredSignalsMatched": 2,
+      "requiredSignals": [
+        "reclaim",
+        "acceptance",
+        "oi alto pero sano"
+      ],
+      "allowedTriggerTypes": [
+        "breakout",
+        "reclaim",
+        "continuation"
+      ],
+      "liquidationZone": "above 76200 liquidity pocket",
+      "volumeContext": "volume spike y expansi\u00f3n de volumen",
+      "oiFundingContext": "oi alto pero sano y funding neutral",
+      "sweepTrapContext": "sweep reclaim de m\u00ednimos intrad\u00eda",
+      "structureHits": 3,
+      "rejected": false,
+      "tier": "preferred"
+    },
+    {
+      "symbol": "ZECUSDT",
+      "triggerType": "mean_reversion",
+      "score": 99,
+      "rewardRisk": 2.0,
+      "minRewardRiskSymbol": 2.0,
+      "confirmation": "breakout confirmado con close above nivel clave",
+      "bias": "long",
+      "volatility": "alta",
+      "regime": "mean-reversion",
+      "requiredSignalsMatched": 3,
+      "requiredSignals": [
+        "breakout",
+        "close above",
+        "oi en expansi\u00f3n"
+      ],
+      "allowedTriggerTypes": [
+        "breakout",
+        "sweep",
+        "mean_reversion"
+      ],
+      "liquidationZone": "above 32.1 liquidation pocket",
+      "volumeContext": "expansi\u00f3n de volumen",
+      "oiFundingContext": "oi en expansi\u00f3n",
+      "sweepTrapContext": "trap de sellers tras breakout",
+      "structureHits": 3,
+      "rejected": false,
+      "tier": "preferred"
+    }
+  ]
+}

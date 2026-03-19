@@ -1,0 +1,5 @@
+**Error principal:** confundir calidad teórica del setup con validez presente.
+
+**Mejora principal:** bajar convicción cuando el contexto ya no acompaña, aunque el R/R en papel siga bueno.
+
+**Regla accionable:** **R/R bueno no autoriza trade**; si el trigger no está activo en el mercado actual, la convicción operativa pasa a **cero** y el setup queda **BLOCK**.

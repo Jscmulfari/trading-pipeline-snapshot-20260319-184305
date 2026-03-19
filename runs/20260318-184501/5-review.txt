@@ -1,0 +1,5 @@
+**Error principal:** continuar el review cuando **Risk** y **Execution** están caídos por API/rate limit.
+
+**Mejora principal:** separar “setup inválido por contexto” de “flujo incompleto por fallo técnico”.
+
+**Regla accionable:** si **Risk/Execution** no responden, el review se cierra como **incompleto por fallo técnico** y no se emite decisión operativa final adicional.

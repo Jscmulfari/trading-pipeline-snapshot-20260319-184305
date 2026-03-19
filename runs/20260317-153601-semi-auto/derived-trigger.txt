@@ -1,0 +1,8 @@
+Evalua este setup long ya definido para BTC:
+- contexto: bybit demo market snapshot
+- entry: 73888.0
+- invalidación: 73638.0
+- take profit: 74438.0
+- funding: -3.399e-05
+- OI: 46821.277
+Quiero flujo completo.

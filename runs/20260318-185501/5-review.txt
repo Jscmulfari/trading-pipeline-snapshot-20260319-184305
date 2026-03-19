@@ -1,0 +1,5 @@
+**Error principal:** intentar completar el flujo cuando el setup ya está **invalidado por contexto** y además **Risk/Execution** fallan.
+
+**Mejora principal:** cortar antes: descartar el plan y no depender de módulos técnicos para confirmar lo obvio.
+
+**Regla accionable:** si el setup está **invalidado por contexto**, el review termina ahí; cualquier fallo adicional de **Risk/Execution** solo se registra como técnico, no cambia la decisión.

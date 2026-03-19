@@ -1,0 +1,5 @@
+**Error principal:** seguir sosteniendo un setup inexistente solo porque los números “dan en papel”.
+
+**Mejora principal:** quitarlo del flujo activo y dejar de revisarlo snapshot a snapshot.
+
+**Regla accionable:** si BTC sigue **muy lejos del trigger** y no hay reclaim real, el setup se **archiva** y no se vuelve a revisar hasta nueva estructura relevante.

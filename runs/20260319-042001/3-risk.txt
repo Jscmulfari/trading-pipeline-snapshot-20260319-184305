@@ -1,0 +1,1 @@
+BLOCK. Sizing: 0 USD / 0%. Motivo: BTC sigue muy por debajo del trigger y el reclaim no existe; no hay long válido.

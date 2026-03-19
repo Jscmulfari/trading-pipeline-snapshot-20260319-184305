@@ -1,0 +1,11 @@
+{
+  "symbols": [
+    "BTCUSDT",
+    "ETHUSDT",
+    "SOLUSDT",
+    "BNBUSDT",
+    "ZECUSDT"
+  ],
+  "currentIndex": 0,
+  "lastSymbol": "BTCUSDT"
+}

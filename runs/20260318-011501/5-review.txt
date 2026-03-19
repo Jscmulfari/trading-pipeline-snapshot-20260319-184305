@@ -1,0 +1,5 @@
+**Error principal:** convicción alta en un long que **no está activo**.
+
+**Mejora principal:** hacer consistente el lenguaje: si no hay setup, no lo presentes como setup.
+
+**Regla accionable:** cuando **no hay reclaim real**, el estado debe ser **sin setup / descartado por ahora**, no “setup no-trade”.

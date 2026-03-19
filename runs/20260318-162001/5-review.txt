@@ -1,0 +1,5 @@
+**Error principal:** no existe revisión real porque falta un **setup verificable**.
+
+**Mejora principal:** marcarlo como **estado de datos no válidos**, no como caso operativo.
+
+**Regla accionable:** sin **setup verificable**, el riesgo queda **bloqueado automáticamente** y no se reabre nada hasta validar datos completos.

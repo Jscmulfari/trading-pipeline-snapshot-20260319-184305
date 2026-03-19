@@ -1,0 +1,5 @@
+**Error principal:** mantener **convicción alta** en un plan inválido por distancia y contexto.
+
+**Mejora principal:** aceptar que no estás “esperando confirmación”; estás sin setup.
+
+**Regla accionable:** si el nivel está **demasiado lejos** y el contexto es **bajista**, el estado debe ser **sin setup actual**, no “long en espera”.

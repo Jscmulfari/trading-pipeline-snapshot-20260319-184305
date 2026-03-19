@@ -1,0 +1,5 @@
+**Error principal:** seguir manteniendo Execution cuando el contexto sigue siendo **no trade**.
+
+**Mejora principal:** terminar el review en la invalidez actual, sin “cómo se haría”.
+
+**Regla accionable:** si sigue siendo **mercado bajista** y **75,350 queda muy lejos**, el flujo termina en **BLOCK / no-trade** sin Execution.

@@ -1,0 +1,5 @@
+**Error principal:** seguir manteniendo vivo un trigger **totalmente fuera de contexto**.
+
+**Mejora principal:** cancelar el plan por completo, no dejarlo “esperando”.
+
+**Regla accionable:** si el precio se **aleja fuerte** y el trigger queda **fuera de contexto**, el setup se **descarta**; cualquier nueva idea exige **reanálisis desde cero**.

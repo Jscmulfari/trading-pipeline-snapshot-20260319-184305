@@ -1,0 +1,1 @@
+Analiza BTC para una posible operación intradía. Quiero saber si hay setup o no.

@@ -1,0 +1,5 @@
+**Error principal:** seguir dejando Execution cuando el rebote **no cambia** que no hay setup.
+
+**Mejora principal:** hacer el cierre más corto y coherente.
+
+**Regla accionable:** si el rebote **no cambia** la falta de reclaim real, el flujo termina en **BLOCK / no-trade** sin Execution.

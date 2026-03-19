@@ -1,0 +1,8 @@
+Evalúa este setup long ya definido para BTCUSDT:
+- contexto: reclaim confirmado sobre 75.3k con aceptación en 5m
+- entry: 75425.35
+- invalidación: 75199.3
+- take profit: 75877.45
+- volatilidad: media
+Quiero flujo completo.
+Generado: 2026-03-17T15:06:11.877448+00:00

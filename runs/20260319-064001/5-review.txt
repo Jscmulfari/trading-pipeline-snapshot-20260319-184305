@@ -1,0 +1,5 @@
+**Error principal:** seguir dejando Execution cuando **nada cambia** y el long sigue fuera de contexto.
+
+**Mejora principal:** cerrar el review en Risk sin repetir el mismo plan.
+
+**Regla accionable:** si **no cambia nada** y sigue sin **reclaim real**, el flujo termina en **BLOCK / no-trade** sin Execution.

@@ -1,0 +1,46 @@
+BTC 70,520 | funding -0.0028% | OI 88.6k BTC.
+Sesgo: bajista/neutral; rebote, pero 75.3k sigue lejos.
+
+Setup long:
+- entry 75,350
+- stop 75,100
+- TP 76,050
+- R/R 2.8
+
+Flujo completo:
+- en papel: bueno
+- en contexto actual: inválido
+- reclaim 75.3k no existe
+
+Conclusión: no hay setup ahora. Solo revalida si recupera y sostiene 75.3k.
+**Setup:** no-trade
+
+- **Entry:** solo si recupera y sostiene **75,350**
+- **Invalidación:** **75,100**
+- **TP:** **76,050**
+- **Convicción:** alta
+
+**Escenario base:** mismo diagnóstico.
+Hay rebote, pero mientras **75.3k** no sea reclaim real, **no trade**.
+BLOCK. Sizing: 0 USD / 0%. Motivo: mismo diagnóstico; hay rebote, pero sin reclaim real de 75,350 no hay trade válido.
+No ejecuto.
+
+Ejecutaría así:
+- esperar reclaim real de 75,350 o nuevo setup válido
+- confirmar entry, stop, TP y size
+- validar coincidencia 1:1 con la aprobación
+- enviar solo con trade válido; si no, bloquear
+
+Después confirmaría:
+- ejecutada o bloqueada
+- entry/fill exacto
+- size exacto
+- stop y TP activos
+- fallo real si aplica
+**Error principal:** seguir manteniendo Execution cuando el diagnóstico sigue siendo **no trade**.
+
+**Mejora principal:** cerrar el review al repetir “hay rebote, pero no reclaim real”.
+
+**Regla accionable:** si hay **rebote** pero no **reclaim real de 75,350**, el flujo termina en **BLOCK / no-trade** y no incluye Execution.
+RUN_DIR=/root/.openclaw/workspace/trading-pipeline/runs/20260319-095501
+FINAL=BLOCKED_BY_RISK

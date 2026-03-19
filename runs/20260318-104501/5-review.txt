@@ -1,0 +1,5 @@
+**Error principal:** seguir monitoreando un long cuyo trigger **sigue sin existir** y además el precio se aleja.
+
+**Mejora principal:** cancelar el seguimiento, no solo bloquear la ejecución.
+
+**Regla accionable:** si el precio **se aleja** y el trigger **sigue sin existir**, el setup se **archiva/cancela** hasta nuevo contexto, no se sigue reciclando.

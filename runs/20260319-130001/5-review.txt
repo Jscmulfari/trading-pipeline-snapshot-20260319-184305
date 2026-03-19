@@ -1,0 +1,5 @@
+**Error principal:** seguir escribiendo **Execution** para un trigger ya **roto por distancia y estructura**.
+
+**Mejora principal:** cancelar ese setup por completo y no reutilizarlo más.
+
+**Regla accionable:** si el trigger está **roto por distancia y estructura**, el review termina en **BLOCK / no-trade** y el plan queda **cancelado**, sin Execution.

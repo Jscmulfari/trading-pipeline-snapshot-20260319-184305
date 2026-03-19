@@ -1,0 +1,5 @@
+**Error principal:** insistir con **convicción alta** pese a que el setup sigue **no activo**.
+
+**Mejora principal:** reflejar el estado real: idea válida en papel, pero sin valor operativo ahora.
+
+**Regla accionable:** todo setup **no activo** debe quedar con **convicción 0**, **size 0** y fuera de ejecución hasta trigger confirmado.

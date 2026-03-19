@@ -1,0 +1,155 @@
+{
+  "ts": 1773715430,
+  "wallet": {
+    "retCode": 0,
+    "retMsg": "OK",
+    "result": {
+      "list": [
+        {
+          "accountIMRate": "0",
+          "totalMaintenanceMarginByMp": "0",
+          "totalInitialMargin": "0",
+          "accountType": "UNIFIED",
+          "accountMMRate": "0",
+          "accountMMRateByMp": "0",
+          "accountIMRateByMp": "0",
+          "totalInitialMarginByMp": "0",
+          "totalMaintenanceMargin": "0",
+          "totalEquity": "77780.825748",
+          "totalMarginBalance": "0",
+          "totalAvailableBalance": "0",
+          "totalPerpUPL": "0",
+          "totalWalletBalance": "0",
+          "accountLTV": "0",
+          "coin": [
+            {
+              "spotBorrow": "0",
+              "availableToBorrow": "",
+              "bonus": "0",
+              "accruedInterest": "0",
+              "availableToWithdraw": "",
+              "totalOrderIM": "0",
+              "equity": "1",
+              "totalPositionMM": "0",
+              "usdValue": "75422.302403",
+              "unrealisedPnl": "0",
+              "collateralSwitch": false,
+              "spotHedgingQty": "0",
+              "borrowAmount": "0.000000000000000000",
+              "totalPositionIM": "0",
+              "walletBalance": "1",
+              "cumRealisedPnl": "0",
+              "locked": "0",
+              "marginCollateral": true,
+              "coin": "BTC"
+            },
+            {
+              "spotBorrow": "0",
+              "availableToBorrow": "",
+              "bonus": "0",
+              "accruedInterest": "0",
+              "availableToWithdraw": "",
+              "totalOrderIM": "0",
+              "equity": "1",
+              "totalPositionMM": "0",
+              "usdValue": "2358.523345",
+              "unrealisedPnl": "0",
+              "collateralSwitch": false,
+              "spotHedgingQty": "0",
+              "borrowAmount": "0.000000000000000000",
+              "totalPositionIM": "0",
+              "walletBalance": "1",
+              "cumRealisedPnl": "0",
+              "locked": "0",
+              "marginCollateral": true,
+              "coin": "ETH"
+            }
+          ]
+        }
+      ]
+    },
+    "retExtInfo": {},
+    "time": 1773715430680
+  },
+  "attempts": [
+    {
+      "attempt": "omit",
+      "payload": {
+        "category": "linear",
+        "symbol": "BTCUSDT",
+        "side": "Buy",
+        "orderType": "Market",
+        "qty": "0.001",
+        "timeInForce": "IOC",
+        "reduceOnly": false
+      },
+      "response": {
+        "retCode": 10001,
+        "retMsg": "position idx not match position mode",
+        "result": {},
+        "retExtInfo": {},
+        "time": 1773715429952
+      }
+    },
+    {
+      "attempt": "idx0",
+      "payload": {
+        "category": "linear",
+        "symbol": "BTCUSDT",
+        "side": "Buy",
+        "orderType": "Market",
+        "qty": "0.001",
+        "timeInForce": "IOC",
+        "reduceOnly": false,
+        "positionIdx": 0
+      },
+      "response": {
+        "retCode": 10001,
+        "retMsg": "position idx not match position mode",
+        "result": {},
+        "retExtInfo": {},
+        "time": 1773715430133
+      }
+    },
+    {
+      "attempt": "idx1",
+      "payload": {
+        "category": "linear",
+        "symbol": "BTCUSDT",
+        "side": "Buy",
+        "orderType": "Market",
+        "qty": "0.001",
+        "timeInForce": "IOC",
+        "reduceOnly": false,
+        "positionIdx": 1
+      },
+      "response": {
+        "retCode": 110007,
+        "retMsg": "ab not enough for new order",
+        "result": {},
+        "retExtInfo": {},
+        "time": 1773715430314
+      }
+    },
+    {
+      "attempt": "idx2",
+      "payload": {
+        "category": "linear",
+        "symbol": "BTCUSDT",
+        "side": "Buy",
+        "orderType": "Market",
+        "qty": "0.001",
+        "timeInForce": "IOC",
+        "reduceOnly": false,
+        "positionIdx": 2
+      },
+      "response": {
+        "retCode": 110017,
+        "retMsg": "current position is zero, cannot fix reduce-only order qty",
+        "result": {},
+        "retExtInfo": {},
+        "time": 1773715430497
+      }
+    }
+  ]
+}

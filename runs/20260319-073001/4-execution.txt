@@ -1,0 +1,14 @@
+No ejecuto.
+
+Ejecutaría así:
+- esperar nueva estructura y trigger válidos
+- confirmar entry, stop, TP y size
+- validar coincidencia 1:1 con la aprobación
+- enviar solo si vuelve a ser operable; si no, bloquear
+
+Después confirmaría:
+- ejecutada o bloqueada
+- entry/fill exacto
+- size exacto
+- stop y TP activos
+- fallo real si aplica

@@ -1,0 +1,5 @@
+**Error principal:** seguir dejando Execution cuando el diagnóstico ya es **“reclaim no”**.
+
+**Mejora principal:** cerrar el review en cuanto distingues **rebote** de **reclaim real**.
+
+**Regla accionable:** si hay **rebote menor** pero **no reclaim real**, el flujo termina en **BLOCK / no-trade** sin Execution.

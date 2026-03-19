@@ -1,0 +1,5 @@
+**Error principal:** entrar **market en medio de rango** sin stop ni TP definidos.
+
+**Mejora principal:** prohibir entradas tácticas si la invalidación y el objetivo no están en números exactos.
+
+**Regla accionable:** toda entrada en medio de rango sin **stop, TP e invalidación numérica** queda **automáticamente bloqueada**.

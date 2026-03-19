@@ -1,0 +1,5 @@
+**Error principal:** seguir asignando **convicción alta** a un long que no tiene trigger activo.
+
+**Mejora principal:** quitar la narrativa de squeeze del plan operativo y dejarlo solo como observación.
+
+**Regla accionable:** si no hay **reclaim real + sostén de 75,350**, el long se marca **watchlist/BLOCK**, con **convicción operativa 0**.

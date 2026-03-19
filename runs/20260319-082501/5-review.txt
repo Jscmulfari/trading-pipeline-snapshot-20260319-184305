@@ -1,0 +1,5 @@
+**Error principal:** seguir escribiendo Execution para un plan que **sigue inválido por contexto**.
+
+**Mejora principal:** declarar el setup cancelado y dejar de heredarlo al siguiente review.
+
+**Regla accionable:** si el plan **sigue inválido por contexto**, el review termina en **BLOCK / no-trade** sin Execution y el setup queda **cancelado**.

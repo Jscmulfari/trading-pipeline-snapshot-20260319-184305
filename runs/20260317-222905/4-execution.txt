@@ -1,0 +1,14 @@
+No ejecuto.
+
+Ejecutaría así:
+- esperar regreso al trigger 76,136.06 con contexto válido
+- confirmar entry, stop, TP y size
+- validar coincidencia 1:1 con la aprobación
+- enviar solo si sigue vigente; si no, bloquear
+
+Después confirmaría:
+- ejecutada o bloqueada
+- entry/fill exacto
+- size exacto
+- stop y TP activos
+- fallo real si aplica

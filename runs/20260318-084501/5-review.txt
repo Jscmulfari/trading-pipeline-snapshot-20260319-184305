@@ -1,0 +1,5 @@
+**Error principal:** convicción alta cuando el contexto **no activa nada**.
+
+**Mejora principal:** quitar la tensión entre el texto y la calificación de convicción.
+
+**Regla accionable:** si el contexto **no activa nada**, la convicción operativa es **0** y el trade queda **fuera del plan** hasta señal real.

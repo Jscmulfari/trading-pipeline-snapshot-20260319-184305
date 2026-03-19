@@ -1,0 +1,5 @@
+**Error principal:** seguir llamando “setup” a algo sin trigger operativo.
+
+**Mejora principal:** retirarlo del plan activo y dejar de reasignarle convicción.
+
+**Regla accionable:** si **no existe trigger operativo**, el trade deja de ser setup y pasa a **descartado** hasta nueva estructura.

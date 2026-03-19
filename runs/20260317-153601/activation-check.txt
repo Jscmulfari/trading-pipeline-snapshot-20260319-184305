@@ -1,0 +1,11 @@
+status=ACTIVE
+reason=trigger_active
+side=long
+entry=73888.0
+invalidation=73638.0
+take_profit=74438.0
+rr=2.2
+confirmation=true
+risk_ok=true
+min_rr=1.5
+trigger_file=/root/.openclaw/workspace/trading-pipeline/runs/20260317-153601-semi-auto/derived-trigger.txt

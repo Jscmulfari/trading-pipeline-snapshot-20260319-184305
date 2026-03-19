@@ -1,0 +1,18 @@
+{
+  "ts": "2026-03-17T17:05:51.354396+00:00",
+  "closedCount": 1,
+  "remainingOpen": 0,
+  "closed": [
+    {
+      "tradeId": "demo-open-1",
+      "symbol": "BTCUSDT",
+      "side": "Buy",
+      "closeReason": "CLOSE_TP",
+      "closedAt": "2026-03-17T17:05:51.353861+00:00",
+      "entry": 75350,
+      "takeProfit": 76050,
+      "stopLoss": 75100,
+      "qty": 0.001
+    }
+  ]
+}

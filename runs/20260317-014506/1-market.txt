@@ -1,0 +1,13 @@
+Usa este trigger:
+
+Analiza BTC para una posible operación intradía.
+Quiero saber si hay setup o no.
+Dame contexto breve y accionable:
+- precio actual
+- funding
+- open interest
+- sesgo (alcista / bajista / neutral)
+- nivel clave / invalidación
+- conclusión clara: hay setup o no
+
+Si quieres, te lo dejo aún más corto para usarlo como comando fijo.

@@ -1,0 +1,5 @@
+**Error principal:** seguir usando el setup viejo en vez de aceptar que ya toca **nueva estructura**.
+
+**Mejora principal:** borrar por completo los niveles anteriores del flujo actual.
+
+**Regla accionable:** si el plan depende de **nueva estructura**, los niveles viejos se **descartan** y el próximo review empieza **desde cero**.

@@ -1,0 +1,40 @@
+{
+  "ts": "2026-03-18T22:26:51.237Z",
+  "totals": {
+    "openTradesSeen": 1,
+    "successfulCloses": 1,
+    "failedCloses": 0,
+    "holds": 0,
+    "remainingOpenTrades": 0,
+    "nearTakeProfitCount": 0,
+    "nearStopLossCount": 0
+  },
+  "managed": [
+    {
+      "tradeId": "94620d32-4965-4370-b03c-965bb7d4dd64",
+      "symbol": "BTCUSDT",
+      "status": "OPEN",
+      "monitoredPrice": 71002.5,
+      "takeProfit": 71310,
+      "stopLoss": 71220,
+      "hasTakeProfit": true,
+      "hasStopLoss": true,
+      "distanceToTakeProfitPct": 0.4331,
+      "distanceToStopLossPct": 0.3063,
+      "nearTakeProfit": false,
+      "nearStopLoss": false,
+      "action": "CLOSE_SL",
+      "closeRetCode": 0,
+      "closeResponse": {
+        "retCode": 0,
+        "retMsg": "OK",
+        "result": {
+          "orderId": "40634c01-a5f8-4b3f-869d-31a6c4a9b833",
+          "orderLinkId": ""
+        },
+        "retExtInfo": {},
+        "time": 1773872811124
+      }
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+**Error principal:** mantenerlo como setup pese a que está **lejos del trigger y no activo**.
+
+**Mejora principal:** retirarlo del plan operativo hasta que vuelva a zona relevante.
+
+**Regla accionable:** si el precio está **lejos del trigger** y no hay activación, el trade sale del radar operativo; no se revisa más hasta volver a la zona.

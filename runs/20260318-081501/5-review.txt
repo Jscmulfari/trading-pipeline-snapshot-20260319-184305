@@ -1,0 +1,5 @@
+**Error principal:** convicción alta en un long que no está activo.
+
+**Mejora principal:** eliminar del análisis todo lo que no cambie la decisión actual.
+
+**Regla accionable:** si la conclusión es **“no hay setup”**, el reporte final debe quedar en **convicción 0 + BLOCK**, sin resaltar el R/R del plan teórico.

@@ -1,0 +1,7 @@
+BTC ya recuperó 75.4k con aceptación en 5m.
+Quiero evaluar este setup long concreto:
+- entry: 75450
+- invalidación: 74800
+- take profit: 76000
+- contexto: funding neutral, OI alto pero no extremo
+Responde y procesa el flujo completo.

@@ -1,0 +1,5 @@
+**Error principal:** aprobar el trade con una condición crítica todavía ambigua: “aceptación/defensa” no está definida de forma operable.
+
+**Mejora principal:** convertir esa confirmación en un gatillo objetivo antes de dar APPROVE.
+
+**Regla accionable:** no se aprueba ningún long “si defiende entry” a menos que la defensa esté definida con criterio exacto; si la confirmación no es medible, vuelve a **BLOCK**.

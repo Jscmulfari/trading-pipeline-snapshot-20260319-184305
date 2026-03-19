@@ -1,0 +1,5 @@
+**Error principal:** convicción alta en una idea que sigue siendo solo hipótesis.
+
+**Mejora principal:** reclasificar esto como **watchlist**, no como setup activo.
+
+**Regla accionable:** si falta **reclaim real + sostén**, el trade no se etiqueta como setup; pasa a **watchlist** y queda **BLOCK** hasta activación.

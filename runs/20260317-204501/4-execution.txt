@@ -1,0 +1,16 @@
+No ejecuto.
+
+Ejecutaría así:
+- esperar reclaim + defensa de 75,350
+- confirmar entry, stop, TP y size
+- validar coincidencia 1:1 con la aprobación
+- enviar solo con setup ejecutable; si no, bloquear
+
+Después confirmaría:
+- ejecutada o bloqueada
+- entry/fill exacto
+- size exacto
+- stop y TP activos
+- fallo real si aplica
+
+Ahora: setup en papel no basta. Se bloquea.

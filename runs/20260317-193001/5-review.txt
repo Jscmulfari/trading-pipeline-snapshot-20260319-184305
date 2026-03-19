@@ -1,0 +1,5 @@
+**Error principal:** convicción alta sin trigger.
+
+**Mejora principal:** ajustar convicción al estado real: idea válida, trade inexistente.
+
+**Regla accionable:** si está **debajo de 75,350**, convicción operativa = **0** y el long queda **BLOCK** hasta reclaim + defensa.

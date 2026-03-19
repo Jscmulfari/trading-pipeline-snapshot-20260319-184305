@@ -1,0 +1,5 @@
+**Error principal:** pretender revisar riesgo sin **información disponible**.
+
+**Mejora principal:** convertir esto en estado explícito de **sin datos verificables**.
+
+**Regla accionable:** si la información del setup está **no disponible**, el trade queda **BLOCK por datos** hasta validación completa.

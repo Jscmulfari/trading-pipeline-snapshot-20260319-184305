@@ -1,0 +1,5 @@
+**Error principal:** seguir incluyendo **Execution** cuando el precio se aleja otra vez y no hay setup.
+
+**Mejora principal:** cortar el review en cuanto el contexto vuelve a empeorar.
+
+**Regla accionable:** si BTC **se aleja otra vez** y sigue sin **reclaim real**, el flujo termina en **BLOCK / no-trade** y el plan viejo queda **descartado**.

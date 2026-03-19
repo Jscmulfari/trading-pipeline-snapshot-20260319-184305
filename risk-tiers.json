@@ -1,0 +1,23 @@
+{
+  "tiers": [
+    {
+      "name": "conservative",
+      "maxRiskPerTradePct": 0.5,
+      "minRewardRisk": 1.8,
+      "maxOpenRiskPct": 1.5
+    },
+    {
+      "name": "balanced",
+      "maxRiskPerTradePct": 1.0,
+      "minRewardRisk": 1.5,
+      "maxOpenRiskPct": 3.0
+    },
+    {
+      "name": "aggressive_demo",
+      "maxRiskPerTradePct": 1.25,
+      "minRewardRisk": 1.35,
+      "maxOpenRiskPct": 4.0
+    }
+  ],
+  "defaultTier": "balanced"
+}

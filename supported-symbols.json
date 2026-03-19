@@ -1,0 +1,31 @@
+{
+  "symbols": [
+    "BTCUSDT",
+    "ETHUSDT",
+    "SOLUSDT",
+    "BNBUSDT",
+    "ZECUSDT"
+  ],
+  "defaults": {
+    "BTCUSDT": {
+      "qty": 0.001,
+      "bias": "long"
+    },
+    "ETHUSDT": {
+      "qty": 0.01,
+      "bias": "long"
+    },
+    "SOLUSDT": {
+      "qty": 0.1,
+      "bias": "long"
+    },
+    "BNBUSDT": {
+      "qty": 0.02,
+      "bias": "long"
+    },
+    "ZECUSDT": {
+      "qty": 0.05,
+      "bias": "long"
+    }
+  }
+}

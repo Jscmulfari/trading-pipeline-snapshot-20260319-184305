@@ -1,0 +1,46 @@
+BTC 71,359 | funding +0.0053% | OI 86.5k BTC.
+Sesgo: bajista; 75.3k sigue lejos, reclaim no existe ahora.
+
+Setup long:
+- entry 75,350
+- stop 75,100
+- TP 76,050
+- R/R 2.8
+
+Flujo completo:
+- en papel: bueno
+- en mercado actual: inválido
+- trigger operativo roto por contexto
+
+Conclusión: no hay setup ahora. Solo revalida si recupera y sostiene 75.3k.
+**Setup:** no-trade
+
+- **Entry:** solo si recupera y sostiene **75,350**
+- **Invalidación:** **75,100**
+- **TP:** **76,050**
+- **Convicción:** alta
+
+**Escenario base:** aunque rebote algo, **el trigger sigue demasiado lejos**.
+Sin reclaim real de **75.3k**, **no long**.
+BLOCK. Sizing: 0 USD / 0%. Motivo: el trigger sigue demasiado lejos; sin reclaim real de 75,350 no hay long válido.
+No ejecuto.
+
+Ejecutaría así:
+- esperar reclaim real de 75,350
+- confirmar entry, stop, TP y size
+- validar coincidencia 1:1 con la aprobación
+- enviar solo con long válido; si no, bloquear
+
+Después confirmaría:
+- ejecutada o bloqueada
+- entry/fill exacto
+- size exacto
+- stop y TP activos
+- fallo real si aplica
+**Error principal:** seguir describiendo ejecución futura de un long que **no existe**.
+
+**Mejora principal:** recortar el flujo cuando el setup ya está descartado por contexto.
+
+**Regla accionable:** si el trigger está **demasiado lejos** y el trade está **BLOCK**, no se redacta plan de ejecución; el caso termina en **no-trade**.
+RUN_DIR=/root/.openclaw/workspace/trading-pipeline/runs/20260318-190501
+FINAL=BLOCKED_BY_RISK

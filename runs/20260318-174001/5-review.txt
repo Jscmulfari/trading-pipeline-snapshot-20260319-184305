@@ -1,0 +1,5 @@
+**Error principal:** seguir evaluando un trigger que **no existe**.
+
+**Mejora principal:** dejar de “esperar 75.350” y reconocer que hoy no hay thesis long operativa.
+
+**Regla accionable:** si el trigger **no existe** y el nivel sigue lejos, el plan queda **cancelado** hasta que aparezca **un nuevo setup**, no una reactivación del viejo.

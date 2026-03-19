@@ -1,0 +1,5 @@
+**Error principal:** seguir incluyendo Execution cuando el **punto clave no cambia** y no hay setup.
+
+**Mejora principal:** dejar de justificar con variables secundarias y cerrar el review en la invalidez actual.
+
+**Regla accionable:** si el **punto clave sigue lejos** y no existe reclaim, el review termina en **BLOCK / no-trade** y el plan viejo se **descarta**.

@@ -1,0 +1,5 @@
+**Error principal:** seguir arrastrando un long **fuera de contexto** como si siguiera vivo.
+
+**Mejora principal:** cerrar el plan viejo y esperar una estructura nueva, no la reaparición exacta del mismo setup.
+
+**Regla accionable:** si un setup queda **fuera de contexto**, se **cierra**; el próximo long debe nacer de **nuevo análisis**, no de reactivar automáticamente el anterior.

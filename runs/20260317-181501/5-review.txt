@@ -1,0 +1,5 @@
+**Error principal:** inflar el sesgo alcista por squeeze cuando el long **no está activo**.
+
+**Mejora principal:** bajar convicción y describir el estado real: **hipótesis, no setup**.
+
+**Regla accionable:** mientras BTC siga **bajo 75,350**, cualquier long por “squeeze potencial” queda **prohibido**; solo se reabre con **reclaim + sostén confirmado**.

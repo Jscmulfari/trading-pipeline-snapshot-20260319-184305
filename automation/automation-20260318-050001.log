@@ -1,0 +1,46 @@
+BTC 74,174 | funding -0.0042% | OI 93.5k BTC.
+Sesgo: neutral-bajista; 75.3k no está reclaimed ahora.
+
+Setup long:
+- entry 75,350
+- stop 75,100
+- TP 76,050
+- R/R 2.8
+
+Flujo completo:
+- bueno en papel
+- no activo ahora
+- falta reclaim + defensa de 75.3k
+
+Conclusión: no hay setup ahora. Solo valida si recupera y sostiene 75.3k.
+**Setup:** no-trade
+
+- **Entry:** solo si recupera y sostiene **75,350**
+- **Invalidación:** **75,100**
+- **TP:** **76,050**
+- **Convicción:** alta
+
+**Escenario base:** sigue siendo un setup **correcto en papel**, pero **no activo**.
+Mientras BTC siga bajo **75.3k**, **no long**.
+BLOCK. Sizing: 0 USD / 0%. Motivo: correcto en papel, pero no activo; bajo 75,350 no hay reclaim ni trigger válido.
+No ejecuto.
+
+Ejecutaría así:
+- esperar reclaim sobre 75,350
+- confirmar entry, stop, TP y size
+- validar coincidencia 1:1 con la aprobación
+- enviar solo con trigger válido; si no, bloquear
+
+Después confirmaría:
+- ejecutada o bloqueada
+- entry/fill exacto
+- size exacto
+- stop y TP activos
+- fallo real si aplica
+**Error principal:** convicción alta en algo “correcto en papel” pero **no activo**.
+
+**Mejora principal:** separar por completo validez teórica de validez operativa.
+
+**Regla accionable:** todo setup **correcto en papel pero no activo** se clasifica como **no operable**: convicción **0**, size **0**, sin ejecución.
+RUN_DIR=/root/.openclaw/workspace/trading-pipeline/runs/20260318-050001
+FINAL=BLOCKED_BY_RISK

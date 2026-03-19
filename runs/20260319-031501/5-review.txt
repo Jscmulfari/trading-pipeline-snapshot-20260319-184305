@@ -1,0 +1,5 @@
+**Error principal:** seguir incluyendo Execution cuando el long sigue **fuera de juego**.
+
+**Mejora principal:** cerrar el flujo en el momento en que el sesgo y el trigger ya lo vetan.
+
+**Regla accionable:** si el long está **fuera de juego** por contexto y sin reclaim, el review termina en **BLOCK / no-trade** sin Execution.

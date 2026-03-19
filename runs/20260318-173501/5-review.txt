@@ -1,0 +1,5 @@
+**Error principal:** mantener un setup “en espera” cuando está **totalmente fuera de contexto**.
+
+**Mejora principal:** pasar de bloqueo temporal a descarte definitivo del plan viejo.
+
+**Regla accionable:** si un setup está **totalmente fuera de contexto**, se **elimina del seguimiento**; no “reaparece”, se reemplaza por uno nuevo.

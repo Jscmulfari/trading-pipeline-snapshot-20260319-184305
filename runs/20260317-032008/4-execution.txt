@@ -1,0 +1,16 @@
+No ejecuto ahora.
+
+Ejecutaría así:
+- esperar reclaim defendido sobre 75.3k
+- verificar entry, stop, TP y size (~0.40 BTC / riesgo 100 USD)
+- validar coincidencia 1:1 con la aprobación
+- enviar solo al activarse la confirmación
+
+Después confirmaría:
+- ejecutada o no
+- entry/fill exacto
+- size exacto
+- stop y TP activos
+- fallo real si aplica
+
+Ahora: bloqueado hasta reclaim válido.

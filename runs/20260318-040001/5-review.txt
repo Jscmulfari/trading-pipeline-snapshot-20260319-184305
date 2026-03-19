@@ -1,0 +1,5 @@
+**Error principal:** seguir usando “convicción alta” cuando no hay confirmación ni trade activo.
+
+**Mejora principal:** hacer el reporte binario y limpio: activo o no activo.
+
+**Regla accionable:** si no hay **reclaim de 75,350**, el estado debe ser solo **no activo / BLOCK / convicción 0**.

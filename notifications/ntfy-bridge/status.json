@@ -1,0 +1,16 @@
+{
+  "updatedAt": "2026-03-19T18:31:04.658334+00:00",
+  "processed": 8,
+  "sent": 0,
+  "blocked": 0,
+  "ntfyBaseUrl": "https://ntfy.sh",
+  "topicConfigured": true,
+  "tokenConfigured": false,
+  "requiredEnv": [
+    "NTFY_TOPIC"
+  ],
+  "optionalEnv": [
+    "NTFY_BASE_URL",
+    "NTFY_TOKEN"
+  ]
+}

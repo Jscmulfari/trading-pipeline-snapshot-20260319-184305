@@ -1,0 +1,14 @@
+**Setup:** no-trade por ahora
+
+- **Entry:** **75,350** solo si sigue válido y defendido el reclaim sobre **75.3k**
+- **Invalidación:** **75,100**
+- **TP:** **76,050**
+- **Convicción:** media
+
+**Escenario base:** en papel **sí da**
+- **Riesgo:** 250 pts
+- **Reward:** 700 pts
+- **R/R:** **2.8**
+
+Pero con **spot aún bajo 75.3k**, la confirmación activa **no está** ahora.
+**Solo long si hold sobre 75.3k.** Si pierde **75.1k**, queda invalidado.

@@ -1,0 +1,5 @@
+**Error principal:** querer sostener el flujo con **parámetros no verificables** por error de API.
+
+**Mejora principal:** clasificarlo explícitamente como **fallo de verificación**, no como análisis de trade.
+
+**Regla accionable:** si los parámetros del setup no son **verificables**, el caso queda **BLOCK por verificación** hasta resolver la API y revalidar todo.

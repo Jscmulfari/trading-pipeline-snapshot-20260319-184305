@@ -1,0 +1,5 @@
+**Error principal:** convicción alta en un setup puramente condicional.
+
+**Mejora principal:** hacer coherente la convicción con el estado bloqueado.
+
+**Regla accionable:** todo setup “válido solo si…” debe marcarse con **convicción baja/0** hasta que la condición ocurra; antes de eso, **no es ejecutable**.

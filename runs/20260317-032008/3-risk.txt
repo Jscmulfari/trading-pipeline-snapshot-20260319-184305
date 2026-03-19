@@ -1,0 +1,4 @@
+BLOCK por ahora.
+Sizing: 0 USD ahora. Si activa: riesgo 100 USD; tamaño aprox. 0.40 BTC.
+
+Motivo: en papel sirve (R/R 2.8), pero la confirmación no está activa mientras spot siga bajo 75.3k. Sin reclaim defendido, no se ejecuta.

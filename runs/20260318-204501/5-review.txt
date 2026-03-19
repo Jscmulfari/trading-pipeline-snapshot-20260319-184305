@@ -1,0 +1,5 @@
+**Error principal:** seguir describiendo un Execution para un long que **no aplica ahora**.
+
+**Mejora principal:** hacer el review más disciplinado y terminarlo en Risk.
+
+**Regla accionable:** si el trade **no aplica ahora**, no se redacta cómo “volvería a aplicar”; se cierra en **BLOCK / no-trade**.

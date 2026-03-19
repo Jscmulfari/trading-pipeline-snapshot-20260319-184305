@@ -1,0 +1,46 @@
+BTC 70,276 | funding -0.0026% | OI 87.1k BTC.
+Sesgo: bajista; 75.3k sigue muy lejos.
+
+Setup long:
+- entry 75,350
+- stop 75,100
+- TP 76,050
+- R/R 2.8
+
+Flujo completo:
+- en papel: bueno
+- en contexto actual: inválido
+- reclaim 75.3k no existe
+
+Conclusión: no hay setup ahora. Solo revalida si recupera y sostiene 75.3k.
+**Setup:** no-trade
+
+- **Entry:** solo si recupera y sostiene **75,350**
+- **Invalidación:** **75,100**
+- **TP:** **76,050**
+- **Convicción:** alta
+
+**Escenario base:** BTC en **70,276**, sesgo **bajista** y el trigger sigue **muy lejos**.
+Aunque funding negativo pueda ayudar a squeeze, **sin reclaim real de 75.3k no hay long**.
+BLOCK. Sizing: 0 USD / 0%. Motivo: BTC 70,276, sesgo bajista y trigger muy lejos; funding puede ayudar a squeeze, pero sin reclaim real de 75,350 no hay long válido.
+No ejecuto.
+
+Ejecutaría así:
+- esperar reclaim real de 75,350 o nuevo setup válido
+- confirmar entry, stop, TP y size
+- validar coincidencia 1:1 con la aprobación
+- enviar solo con long válido; si no, bloquear
+
+Después confirmaría:
+- ejecutada o bloqueada
+- entry/fill exacto
+- size exacto
+- stop y TP activos
+- fallo real si aplica
+**Error principal:** seguir dando espacio a la narrativa de squeeze cuando el setup está **muerto por contexto**.
+
+**Mejora principal:** eliminar todo argumento secundario y declarar el plan viejo como cancelado.
+
+**Regla accionable:** si el trigger está **muy lejos** y no hay **reclaim real**, el setup se **descarta**; no se habla de squeeze ni de Execution hasta un **setup nuevo**.
+RUN_DIR=/root/.openclaw/workspace/trading-pipeline/runs/20260319-075501
+FINAL=BLOCKED_BY_RISK

@@ -1,0 +1,5 @@
+**Error principal:** mantener vivo un long ya **invalidado por contexto**.
+
+**Mejora principal:** dejar de escribir cómo “volvería a ser válido” y cancelar el plan actual.
+
+**Regla accionable:** si el long está **invalidado por contexto**, se **descarta** y no se le construye Execution futura; el próximo plan debe empezar **desde cero**.

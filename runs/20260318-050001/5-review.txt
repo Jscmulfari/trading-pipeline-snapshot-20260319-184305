@@ -1,0 +1,5 @@
+**Error principal:** convicción alta en algo “correcto en papel” pero **no activo**.
+
+**Mejora principal:** separar por completo validez teórica de validez operativa.
+
+**Regla accionable:** todo setup **correcto en papel pero no activo** se clasifica como **no operable**: convicción **0**, size **0**, sin ejecución.

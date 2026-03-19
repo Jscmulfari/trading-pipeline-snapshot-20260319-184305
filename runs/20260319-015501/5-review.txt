@@ -1,0 +1,5 @@
+**Error principal:** seguir redactando Execution cuando ya está claro el **no trade**.
+
+**Mejora principal:** terminar el review en Risk sin arrastrar condiciones viejas.
+
+**Regla accionable:** si BTC sigue **lejos del trigger** y el sesgo es **bajista**, el flujo termina en **BLOCK / no-trade** sin Execution.

@@ -1,0 +1,5 @@
+**Error principal:** seguir asignando atención operativa a un long sin **trigger real**.
+
+**Mejora principal:** tratarlo como caso cerrado, no como trade en espera.
+
+**Regla accionable:** si no hay **trigger real**, el setup se **cierra** y sale del seguimiento hasta que nazca uno nuevo.

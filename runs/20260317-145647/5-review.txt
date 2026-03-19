@@ -1,0 +1,5 @@
+**Error principal:** mantener vivo mentalmente un setup long ya invalidado por contexto.
+
+**Mejora principal:** resetear el sesgo y dejar de evaluar el plan viejo hasta que aparezca una estructura nueva.
+
+**Regla accionable:** si el precio pierde el trigger y queda claramente por debajo del nivel de activación, el setup previo se **cancela**, no se “espera”; solo se reevalúa con **nuevo trigger y nueva estructura**.

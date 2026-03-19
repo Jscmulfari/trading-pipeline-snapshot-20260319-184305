@@ -1,0 +1,46 @@
+BTC 69,759 | funding -0.0005% | OI 88.5k BTC.
+Sesgo: bajista; 75.3k está muy lejos, reclaim no existe.
+
+Setup long:
+- entry 75,350
+- stop 75,100
+- TP 76,050
+- R/R 2.8
+
+Flujo completo:
+- en papel: bueno
+- en contexto actual: totalmente inválido
+- trigger roto por distancia y estructura
+
+Conclusión: no hay setup ahora. Solo revalida si BTC recupera y sostiene 75.3k.
+**Setup:** no-trade
+
+- **Entry:** solo si recupera y sostiene **75,350**
+- **Invalidación:** **75,100**
+- **TP:** **76,050**
+- **Convicción:** alta
+
+**Escenario base:** BTC en **69,759**, sesgo **bajista** y el setup quedó **totalmente inválido** por distancia y estructura.
+Sin recuperación real de **75.3k**, **no long**.
+BLOCK. Sizing: 0 USD / 0%. Motivo: BTC 69,759, sesgo bajista y setup totalmente inválido por distancia y estructura. No long.
+No ejecuto.
+
+Ejecutaría así:
+- esperar nueva estructura válida
+- confirmar entry, stop, TP y size
+- validar coincidencia 1:1 con la aprobación
+- enviar solo si vuelve a existir setup operable; si no, bloquear
+
+Después confirmaría:
+- ejecutada o bloqueada
+- entry/fill exacto
+- size exacto
+- stop y TP activos
+- fallo real si aplica
+**Error principal:** seguir usando niveles viejos y una Execution hipotética para un setup **totalmente inválido**.
+
+**Mejora principal:** borrar ese setup del flujo y reiniciar el análisis desde cero cuando aparezca estructura nueva.
+
+**Regla accionable:** si el setup está **totalmente inválido por distancia y estructura**, se **cancela**; el review termina en **BLOCK / no-trade** sin Execution.
+RUN_DIR=/root/.openclaw/workspace/trading-pipeline/runs/20260319-072001
+FINAL=BLOCKED_BY_RISK

@@ -1,0 +1,5 @@
+**Error principal:** seguir escribiendo Execution cuando **no cambia nada** y sigue sin haber long válido.
+
+**Mejora principal:** cortar el flujo en Risk y dejar fuera cualquier plan hipotético.
+
+**Regla accionable:** si **no hay reclaim defendido**, el review termina en **BLOCK / no-trade** y no incluye Execution.

@@ -1,0 +1,5 @@
+**Error principal:** no cancelar definitivamente un long ya **invalidado por contexto**.
+
+**Mejora principal:** dejar de hablar de “si vuelve a ser válido” y asumir que ese plan murió.
+
+**Regla accionable:** si un setup queda **invalidado por contexto**, se **cierra**; cualquier nuevo long debe construirse con **nuevo trigger y nueva tesis**, no reciclando el anterior.

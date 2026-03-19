@@ -1,0 +1,9 @@
+**Setup:** no-trade
+
+- **Entry:** solo si recupera y sostiene **75,350**
+- **Invalidación:** **75,100**
+- **TP:** **76,050**
+- **Convicción:** alta
+
+**Escenario base:** sesgo **bajista**, funding positivo y trigger **muy lejos**.
+El setup quedó **invalidado por contexto**. **No long**.

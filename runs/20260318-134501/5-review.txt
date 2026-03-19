@@ -1,0 +1,5 @@
+**Error principal:** seguir usando niveles de un setup ya **invalidado por contexto**.
+
+**Mejora principal:** borrar ese plan del flujo y no esperar su “reactivación” automática.
+
+**Regla accionable:** si un setup queda **invalidado por contexto**, sus niveles dejan de ser operativos; el próximo trade debe partir de **un plan nuevo desde cero**.

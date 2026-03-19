@@ -1,0 +1,5 @@
+**Error principal:** seguir asignando **convicción alta** a un trade no activado.
+
+**Mejora principal:** eliminar el combustible/squeeze del plan mientras no exista trigger real.
+
+**Regla accionable:** sin **reclaim + defensa de 75,350**, el long queda **sin setup actual**, **convicción 0** y **BLOCK total**.

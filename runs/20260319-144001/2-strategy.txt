@@ -1,0 +1,9 @@
+**Setup:** no-trade
+
+- **Entry:** solo si recupera y sostiene **75,350**
+- **Invalidación:** **75,100**
+- **TP:** **76,050**
+- **Convicción:** alta
+
+**Escenario base:** BTC en **69,160**, sesgo **bajista** y el long queda todavía más fuera de contexto.
+Sin reclaim real de **75.3k**, **no trade**.

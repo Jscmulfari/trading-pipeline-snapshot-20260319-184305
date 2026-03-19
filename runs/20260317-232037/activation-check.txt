@@ -1,0 +1,12 @@
+status=BLOCKED
+reason=missing_confirmation
+side=long
+entry=74317.0
+invalidation=74067.0
+take_profit=74867.0
+rr=2.2
+confirmation=false
+ambiguous=false
+risk_ok=true
+min_rr=1.8
+trigger_file=/root/.openclaw/workspace/trading-pipeline/runs/20260317-232037-semi-auto/derived-trigger.txt

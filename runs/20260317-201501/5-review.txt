@@ -1,0 +1,5 @@
+**Error principal:** seguir elevando un “buen R/R” cuando el mercado no dio entrada.
+
+**Mejora principal:** priorizar activación sobre atractivo matemático.
+
+**Regla accionable:** si no hay **reclaim real**, el R/R no se menciona como argumento operativo; el setup queda **BLOCK** hasta activación.

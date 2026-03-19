@@ -1,0 +1,5 @@
+**Error principal:** seguir incluyendo Execution cuando el setup sigue **muerto por contexto**.
+
+**Mejora principal:** dejar de describir pasos futuros para un trade inexistente.
+
+**Regla accionable:** si BTC sigue **muy por debajo del trigger** y no hay **reclaim real**, el flujo termina en **BLOCK / no-trade** sin Execution.

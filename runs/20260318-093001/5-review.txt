@@ -1,0 +1,5 @@
+**Error principal:** convicción alta en un long que **no existe operativamente**.
+
+**Mejora principal:** alinear completamente nomenclatura y estado.
+
+**Regla accionable:** si el trade **no existe operativamente**, debe figurar como **sin setup actual**, con **convicción 0** y **sin ejecución**.

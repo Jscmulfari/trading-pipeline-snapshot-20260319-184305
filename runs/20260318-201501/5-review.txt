@@ -1,0 +1,5 @@
+**Error principal:** seguir manteniendo Execution para un long que **sigue inválido por contexto**.
+
+**Mejora principal:** cerrar el caso y eliminar el setup anterior del flujo activo.
+
+**Regla accionable:** si el long **sigue inválido por contexto**, se **descarta** y no se redacta cómo se ejecutaría; el próximo análisis empieza limpio.

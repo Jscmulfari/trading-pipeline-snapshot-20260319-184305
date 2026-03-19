@@ -1,0 +1,9 @@
+**Setup:** no-trade
+
+- **Entry:** solo si recupera y sostiene **75,350**
+- **Invalidación:** **75,100**
+- **TP:** **76,050**
+- **Convicción:** alta
+
+**Escenario base:** mismo diagnóstico.
+BTC sigue **muy por debajo de 75.3k**, así que el reclaim **no existe** y **no hay long**.

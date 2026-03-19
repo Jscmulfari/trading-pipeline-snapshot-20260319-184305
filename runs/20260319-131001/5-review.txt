@@ -1,0 +1,5 @@
+**Error principal:** seguir escribiendo **Execution** cuando el rebote no cambia que el setup está muerto.
+
+**Mejora principal:** tratar este plan como cancelado y no como algo “en pausa”.
+
+**Regla accionable:** si el rebote **no cambia el cuadro** y **75,350** sigue demasiado lejos, el review termina en **BLOCK / no-trade** sin Execution.

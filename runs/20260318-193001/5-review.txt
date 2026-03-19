@@ -1,0 +1,5 @@
+**Error principal:** seguir describiendo un “cómo ejecutar” para un trade que **no aplica ahora**.
+
+**Mejora principal:** recortar el flujo y cerrar el caso en cuanto el setup queda inválido.
+
+**Regla accionable:** si el trade **no aplica ahora**, no se redacta Execution; el review termina en **BLOCK / no-trade**.

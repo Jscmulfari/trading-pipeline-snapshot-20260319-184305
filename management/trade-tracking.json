@@ -1,0 +1,186 @@
+{
+  "ts": "2026-03-18T22:13:40.109280+00:00",
+  "trackedTrades": 8,
+  "successfulCloseCount": 4,
+  "failedCloseCount": 3,
+  "pendingCloseCount": 1,
+  "realizedPnlTotal": -0.30973,
+  "trades": [
+    {
+      "tradeId": "demo-open-1",
+      "symbol": "BTCUSDT",
+      "side": "Buy",
+      "entry": 75350.0,
+      "exit": 76050.0,
+      "qty": 0.001,
+      "theoreticalPnl": 0.7,
+      "realizedPnl": 0.0,
+      "durationSeconds": 111,
+      "closeReason": "CLOSE_TP",
+      "closeRetCode": null,
+      "closeConfirmed": false,
+      "winLoss": "FLAT",
+      "openedAt": "2026-03-17T17:04:00+00:00",
+      "closedAt": "2026-03-17T17:05:51.353861+00:00",
+      "lifecycle": {
+        "opened": true,
+        "closed": true,
+        "source": "management-close"
+      }
+    },
+    {
+      "tradeId": "verify-close-1",
+      "symbol": "BTCUSDT",
+      "side": "Buy",
+      "entry": 70000.0,
+      "exit": 70010.0,
+      "qty": 0.001,
+      "theoreticalPnl": 0.01,
+      "realizedPnl": 0.01,
+      "durationSeconds": null,
+      "closeReason": "CLOSE_TP",
+      "closeRetCode": 0,
+      "closeConfirmed": true,
+      "winLoss": "WIN",
+      "openedAt": null,
+      "closedAt": "2026-03-18T17:30:02.455Z",
+      "lifecycle": {
+        "opened": false,
+        "closed": true,
+        "source": "management-close"
+      }
+    },
+    {
+      "tradeId": "verify-close-2",
+      "symbol": "BTCUSDT",
+      "side": "Buy",
+      "entry": 70000.0,
+      "exit": 70010.0,
+      "qty": 0.001,
+      "theoreticalPnl": 0.01,
+      "realizedPnl": 0.01,
+      "durationSeconds": null,
+      "closeReason": "CLOSE_TP",
+      "closeRetCode": 0,
+      "closeConfirmed": true,
+      "winLoss": "WIN",
+      "openedAt": null,
+      "closedAt": "2026-03-18T17:30:20.885Z",
+      "lifecycle": {
+        "opened": false,
+        "closed": true,
+        "source": "management-close"
+      }
+    },
+    {
+      "tradeId": "verify-close-3",
+      "symbol": "BTCUSDT",
+      "side": "Buy",
+      "entry": 70000.0,
+      "exit": 70010.0,
+      "qty": 0.001,
+      "theoreticalPnl": 0.01,
+      "realizedPnl": 0.0,
+      "durationSeconds": null,
+      "closeReason": "CLOSE_TP",
+      "closeRetCode": 110017,
+      "closeConfirmed": false,
+      "winLoss": "FLAT",
+      "openedAt": null,
+      "closedAt": "2026-03-18T17:30:56.467Z",
+      "lifecycle": {
+        "opened": false,
+        "closed": true,
+        "source": "management-close"
+      }
+    },
+    {
+      "tradeId": "verify-close-runtime",
+      "symbol": "BTCUSDT",
+      "side": "Buy",
+      "entry": 70000.0,
+      "exit": 70010.0,
+      "qty": 0.001,
+      "theoreticalPnl": 0.01,
+      "realizedPnl": 0.0,
+      "durationSeconds": null,
+      "closeReason": "CLOSE_TP",
+      "closeRetCode": 110017,
+      "closeConfirmed": false,
+      "winLoss": "FLAT",
+      "openedAt": null,
+      "closedAt": "2026-03-18T17:32:25.256Z",
+      "lifecycle": {
+        "opened": false,
+        "closed": true,
+        "source": "management-close"
+      }
+    },
+    {
+      "tradeId": "verify-close-6",
+      "symbol": "BTCUSDT",
+      "side": "Buy",
+      "entry": 70000.0,
+      "exit": 70010.0,
+      "qty": 0.001,
+      "theoreticalPnl": 0.01,
+      "realizedPnl": 0.0,
+      "durationSeconds": null,
+      "closeReason": "CLOSE_TP",
+      "closeRetCode": 110017,
+      "closeConfirmed": false,
+      "winLoss": "FLAT",
+      "openedAt": null,
+      "closedAt": "2026-03-18T17:33:01.922Z",
+      "lifecycle": {
+        "opened": false,
+        "closed": true,
+        "source": "management-close"
+      }
+    },
+    {
+      "tradeId": "2e0b7127-3caf-49a7-a23e-1d7f6b88b33c",
+      "symbol": "BTCUSDT",
+      "side": "Buy",
+      "entry": 71291.23,
+      "exit": 71291.23,
+      "qty": 0.001,
+      "theoreticalPnl": 0.0,
+      "realizedPnl": 0.0,
+      "durationSeconds": 1,
+      "closeReason": "CLOSE_CONFIRMED_SYNC",
+      "closeRetCode": 0,
+      "closeConfirmed": true,
+      "winLoss": "FLAT",
+      "openedAt": "2026-03-18T22:11:52.581Z",
+      "closedAt": "2026-03-18T22:11:53.897Z",
+      "lifecycle": {
+        "opened": true,
+        "closed": true,
+        "source": "bybit-demo-order"
+      }
+    },
+    {
+      "tradeId": "cc49ce07-de1e-4cf5-94a2-e94e7d8d7cbd",
+      "symbol": "BTCUSDT",
+      "side": "Buy",
+      "entry": 71291.23,
+      "exit": 70961.5,
+      "qty": 0.001,
+      "theoreticalPnl": -0.32973,
+      "realizedPnl": -0.32973,
+      "durationSeconds": 1,
+      "closeReason": "CLOSE_CONFIRMED_SYNC",
+      "closeRetCode": 0,
+      "closeConfirmed": true,
+      "winLoss": "LOSS",
+      "openedAt": "2026-03-18T22:13:38.476Z",
+      "closedAt": "2026-03-18T22:13:40.049Z",
+      "lifecycle": {
+        "opened": true,
+        "closed": true,
+        "source": "bybit-demo-order"
+      }
+    }
+  ]
+}

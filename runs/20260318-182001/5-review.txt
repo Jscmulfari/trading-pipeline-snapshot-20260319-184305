@@ -1,0 +1,5 @@
+**Error principal:** seguir evaluando un long cuyo trigger **no existe**.
+
+**Mejora principal:** dejar de arrastrar ese escenario y aceptar que ahora mismo no hay thesis long operativa.
+
+**Regla accionable:** si el trigger **no existe** y el mercado sigue débil, el plan long se **cancela** y no se revisa más hasta un **nuevo setup**.

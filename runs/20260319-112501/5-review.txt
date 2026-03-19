@@ -1,0 +1,5 @@
+**Error principal:** seguir incluyendo **Execution** aunque el trigger siga **muy lejos** y no exista setup.
+
+**Mejora principal:** separar totalmente **rebote/precio sube algo** de **reclaim válido**.
+
+**Regla accionable:** si el precio **sube pero sigue lejos del trigger** y no hay **reclaim real**, el flujo termina en **BLOCK / no-trade** sin Execution.

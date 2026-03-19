@@ -1,0 +1,9 @@
+**Setup:** no-trade
+
+- **Entry:** solo si recupera y sostiene **75,350**
+- **Invalidación:** **75,100**
+- **TP:** **76,050**
+- **Convicción:** alta
+
+**Escenario base:** el precio **se alejó del trigger** y el reclaim **no existe ahora**.
+Buen setup en papel; **sin contexto activo, no trade**.

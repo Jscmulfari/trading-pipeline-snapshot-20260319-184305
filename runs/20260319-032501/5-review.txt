@@ -1,0 +1,5 @@
+**Error principal:** confundir **rebote** con posible activación y seguir escribiendo Execution.
+
+**Mejora principal:** cortar el flujo en cuanto dejas claro “activación no”.
+
+**Regla accionable:** si el estado es **“rebote sí, activación no”**, el review termina en **BLOCK / no-trade** sin Execution.

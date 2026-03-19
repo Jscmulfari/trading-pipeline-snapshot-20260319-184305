@@ -1,0 +1,5 @@
+**Error principal:** convicción alta en un setup repetidamente no activo.
+
+**Mejora principal:** bajar estado a **standby/archivado** hasta que el mercado vuelva a la zona trigger.
+
+**Regla accionable:** si un setup pasa varios chequeos seguidos sin activarse, se **saca del plan activo**; solo reingresa si el precio **recupera y defiende 75.350**.

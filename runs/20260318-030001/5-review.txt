@@ -1,0 +1,5 @@
+**Error principal:** dejar que el “squeeze posible” mantenga viva una idea sin confirmación.
+
+**Mejora principal:** reducir esto a una sola verdad operativa: no hay trigger.
+
+**Regla accionable:** si no hay **reclaim de 75,350**, se elimina cualquier sesgo narrativo y el estado queda solo en **BLOCK / sin setup actual**.

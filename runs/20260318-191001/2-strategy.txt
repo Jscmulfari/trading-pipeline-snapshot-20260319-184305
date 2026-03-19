@@ -1,0 +1,9 @@
+**Setup:** no-trade
+
+- **Entry:** solo si recupera y sostiene **75,350**
+- **Invalidación:** **75,100**
+- **TP:** **76,050**
+- **Convicción:** alta
+
+**Escenario base:** el setup sigue **roto por contexto**.
+BTC está **bajista** y muy lejos de **75.3k**. **No trade** hasta nueva recuperación real.

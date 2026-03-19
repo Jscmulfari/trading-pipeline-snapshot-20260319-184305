@@ -1,0 +1,5 @@
+**Error principal:** convicción alta aunque el long sigue **sin activarse**.
+
+**Mejora principal:** alinear convicción y estado operativo.
+
+**Regla accionable:** si un trade **no está activado**, su convicción operativa debe ser **0** y su estado **BLOCK** hasta trigger confirmado.

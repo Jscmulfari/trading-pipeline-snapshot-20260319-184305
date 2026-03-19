@@ -1,0 +1,5 @@
+**Error principal:** seguir manteniendo Execution cuando **no cambió nada** y el long sigue fuera de contexto.
+
+**Mejora principal:** cerrar el review al repetir el mismo estado.
+
+**Regla accionable:** si **no cambió nada** y el long sigue **fuera de contexto**, el flujo termina en **BLOCK / no-trade** sin Execution.

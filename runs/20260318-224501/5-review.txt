@@ -1,0 +1,5 @@
+**Error principal:** mantener Execution pese a que el rebote **no cambia nada**.
+
+**Mejora principal:** cerrar el análisis al confirmar que sigue siendo no-long.
+
+**Regla accionable:** si el update **no cambia nada**, el review termina en **BLOCK / no-trade** y no incluye Execution.

@@ -1,0 +1,14 @@
+No ejecuto real.
+
+Ejecutaría así:
+- verificar sostén/aceptación rápida en 74,317
+- confirmar entry, stop, TP y size ~0.40 BTC con riesgo 100 USD
+- validar coincidencia 1:1 con la aprobación
+- enviar solo si 74,317 aguanta; si no, bloquear
+
+Después confirmaría:
+- ejecutada o bloqueada
+- entry/fill exacto
+- size exacto
+- stop y TP activos
+- fallo real si aplica
